@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:48:09.950Z",
+  "updatedAt": "2026-12-05T23:31:45.281Z",
   "players": [
     {
       "id": 11,
@@ -29,19 +29,19 @@
       "name": "Eric García",
       "position": 2,
       "price": 6150000,
-      "points": 61,
+      "points": 67,
       "trend": 30000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 7,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        6,
         5,
         4,
         4,
-        3,
-        null
+        3
       ],
       "clausula": null
     },
@@ -51,18 +51,18 @@
       "name": "Álvaro García",
       "position": 4,
       "price": 3070000,
-      "points": 61,
+      "points": 71,
       "trend": 10000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 6,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        10,
         3,
         2,
         null,
-        4,
         4
       ],
       "clausula": null
@@ -139,9 +139,9 @@
       "name": "Rodri",
       "position": 3,
       "price": 14040000,
-      "points": 91,
+      "points": 98,
       "trend": 160000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 5,
       "teamName": "Barcelona",
       "teamId": 3,
@@ -149,9 +149,9 @@
       "jForm": [
         7,
         7,
+        7,
         null,
-        null,
-        5
+        null
       ],
       "clausula": null
     },
@@ -249,19 +249,19 @@
       "name": "Sergio Canales",
       "position": 3,
       "price": 3940000,
-      "points": 56,
+      "points": 71,
       "trend": 20000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        15,
         3,
         8,
         4,
-        3,
-        8
+        3
       ],
       "clausula": null
     },
@@ -381,19 +381,19 @@
       "name": "Iago Aspas",
       "position": 4,
       "price": 1230000,
-      "points": 41,
+      "points": 42,
       "trend": -20000,
       "playedHome": 7,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        1,
         2,
         0,
         4,
-        -1,
-        5
+        -1
       ],
       "clausula": null
     },
@@ -412,10 +412,10 @@
       "status": "ok",
       "jForm": [
         4,
+        null,
         5,
         5,
-        3,
-        -4
+        3
       ],
       "clausula": null
     },
@@ -491,19 +491,19 @@
       "name": "Giménez",
       "position": 2,
       "price": 2690000,
-      "points": 47,
+      "points": 54,
       "trend": -20000,
       "playedHome": 6,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        7,
         0,
         3,
         4,
-        4,
-        6
+        4
       ],
       "clausula": null
     },
@@ -566,10 +566,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         3,
         null,
-        null,
-        3
+        null
       ],
       "clausula": null
     },
@@ -698,10 +698,10 @@
       "status": "ok",
       "jForm": [
         3,
+        null,
         4,
         11,
-        null,
-        0
+        null
       ],
       "clausula": null
     },
@@ -733,19 +733,19 @@
       "name": "Gerard Moreno",
       "position": 4,
       "price": 2800000,
-      "points": 44,
+      "points": 49,
       "trend": 10000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 6,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        5,
         1,
         null,
         null,
-        2,
-        3
+        2
       ],
       "clausula": null
     },
@@ -755,9 +755,9 @@
       "name": "Cancelo",
       "position": 2,
       "price": 4380000,
-      "points": 49,
+      "points": 51,
       "trend": 10000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 5,
       "teamName": "Barcelona",
       "teamId": 3,
@@ -765,9 +765,9 @@
       "jForm": [
         2,
         2,
-        6,
         2,
-        6
+        6,
+        2
       ],
       "clausula": null
     },
@@ -777,19 +777,19 @@
       "name": "Unai López",
       "position": 3,
       "price": 3370000,
-      "points": 66,
+      "points": 72,
       "trend": -20000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 7,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        6,
         3,
         6,
         4,
-        14,
-        5
+        14
       ],
       "clausula": null
     },
@@ -821,19 +821,19 @@
       "name": "Ayoze",
       "position": 4,
       "price": 3070000,
-      "points": 52,
+      "points": 61,
       "trend": -40000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 8,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        9,
         2,
         2,
         7,
-        0,
-        2
+        0
       ],
       "clausula": null
     },
@@ -851,8 +851,8 @@
       "teamId": 5,
       "status": "ok",
       "jForm": [
-        1,
         null,
+        1,
         null,
         null,
         null
@@ -953,19 +953,19 @@
       "name": "Ryan",
       "position": 1,
       "price": 2690000,
-      "points": 70,
+      "points": 75,
       "trend": -20000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        5,
         3,
         3,
         12,
-        3,
-        1
+        3
       ],
       "clausula": null
     },
@@ -1041,19 +1041,19 @@
       "name": "Lejeune",
       "position": 2,
       "price": 3830000,
-      "points": 44,
+      "points": 50,
       "trend": 40000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 7,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        6,
         7,
         7,
         5,
-        7,
-        -1
+        7
       ],
       "clausula": null
     },
@@ -1063,19 +1063,19 @@
       "name": "Mandi",
       "position": 2,
       "price": 1340000,
-      "points": 46,
+      "points": 49,
       "trend": -20000,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        3,
         2,
         4,
         8,
-        3,
-        2
+        3
       ],
       "clausula": null
     },
@@ -1140,8 +1140,8 @@
         null,
         null,
         null,
-        7,
-        3
+        null,
+        7
       ],
       "clausula": null
     },
@@ -1151,19 +1151,19 @@
       "name": "Oyarzabal",
       "position": 4,
       "price": 10740000,
-      "points": 76,
+      "points": 83,
       "trend": 30000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        7,
         2,
         6,
         12,
-        null,
-        3
+        null
       ],
       "clausula": null
     },
@@ -1181,11 +1181,11 @@
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        null,
         9,
         1,
         null,
-        1,
-        2
+        1
       ],
       "clausula": null
     },
@@ -1273,7 +1273,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -1283,19 +1283,19 @@
       "name": "Isi Palazón",
       "position": 4,
       "price": 2440000,
-      "points": 30,
+      "points": 35,
       "trend": 50000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 4,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        5,
         6,
         4,
         5,
-        5,
-        2
+        5
       ],
       "clausula": null
     },
@@ -1327,19 +1327,19 @@
       "name": "Óscar Valentín",
       "position": 3,
       "price": 720000,
-      "points": 33,
+      "points": 35,
       "trend": -10000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 6,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        2,
         1,
         null,
         null,
-        5,
-        null
+        5
       ],
       "clausula": null
     },
@@ -1481,19 +1481,19 @@
       "name": "Aarón Martín",
       "position": 2,
       "price": 180000,
-      "points": 5,
+      "points": 9,
       "trend": 0,
-      "playedHome": 2,
+      "playedHome": 3,
       "playedAway": 5,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        4,
         null,
         null,
         2,
-        0,
-        null
+        0
       ],
       "clausula": null
     },
@@ -1525,16 +1525,16 @@
       "name": "Villalibre",
       "position": 4,
       "price": 550000,
-      "points": 20,
+      "points": 22,
       "trend": -10000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 5,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        2,
         3,
-        null,
         null,
         null,
         null
@@ -1555,11 +1555,11 @@
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        null,
         2,
         4,
         4,
-        6,
-        5
+        6
       ],
       "clausula": null
     },
@@ -1591,19 +1591,19 @@
       "name": "Remiro",
       "position": 1,
       "price": 2610000,
-      "points": 56,
+      "points": 58,
       "trend": -40000,
       "playedHome": 8,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
         2,
+        2,
         -4,
         -2,
-        8,
-        1
+        8
       ],
       "clausula": null
     },
@@ -1613,19 +1613,19 @@
       "name": "Zubeldia",
       "position": 2,
       "price": 780000,
-      "points": 26,
+      "points": 27,
       "trend": -20000,
       "playedHome": 5,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        1,
         -2,
         null,
         2,
-        7,
-        null
+        7
       ],
       "clausula": null
     },
@@ -1638,11 +1638,12 @@
       "points": 11,
       "trend": -10000,
       "playedHome": 1,
-      "playedAway": 0,
+      "playedAway": 1,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        0,
         null,
         11
       ],
@@ -1811,16 +1812,16 @@
       "points": 23,
       "trend": -10000,
       "playedHome": 5,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        0,
         null,
         2,
         null,
-        0,
-        null
+        0
       ],
       "clausula": null
     },
@@ -1896,19 +1897,19 @@
       "name": "Comesaña",
       "position": 3,
       "price": 1480000,
-      "points": 33,
+      "points": 38,
       "trend": -20000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 8,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        5,
         4,
         2,
         3,
-        4,
-        2
+        4
       ],
       "clausula": null
     },
@@ -1996,7 +1997,7 @@
         null,
         null,
         null,
-        5
+        null
       ],
       "clausula": null
     },
@@ -2182,19 +2183,19 @@
       "name": "Carreira",
       "position": 2,
       "price": 1780000,
-      "points": 50,
+      "points": 53,
       "trend": -20000,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        3,
         null,
         4,
         5,
-        3,
-        2
+        3
       ],
       "clausula": null
     },
@@ -2226,19 +2227,19 @@
       "name": "Guedes",
       "position": 4,
       "price": 3930000,
-      "points": 57,
+      "points": 61,
       "trend": -50000,
       "playedHome": 8,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        4,
         1,
         2,
         13,
-        1,
-        2
+        1
       ],
       "clausula": null
     },
@@ -2468,19 +2469,19 @@
       "name": "Iván Martín",
       "position": 3,
       "price": 2220000,
-      "points": 53,
+      "points": 57,
       "trend": 20000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 6,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        4,
         6,
         4,
         1,
-        3,
-        5
+        3
       ],
       "clausula": null
     },
@@ -2544,8 +2545,8 @@
       "jForm": [
         8,
         null,
+        null,
         13,
-        2,
         2
       ],
       "clausula": null
@@ -2669,16 +2670,16 @@
       "points": 13,
       "trend": 0,
       "playedHome": 8,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
         0,
         0,
-        1,
         0,
-        1
+        1,
+        0
       ],
       "clausula": null
     },
@@ -2688,19 +2689,19 @@
       "name": "Leo Román",
       "position": 1,
       "price": 2740000,
-      "points": 59,
+      "points": 64,
       "trend": 10000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        5,
         3,
         6,
         11,
-        -1,
-        4
+        -1
       ],
       "clausula": null
     },
@@ -2719,10 +2720,10 @@
       "status": "ok",
       "jForm": [
         2,
+        null,
         5,
         1,
-        4,
-        2
+        4
       ],
       "clausula": null
     },
@@ -2754,19 +2755,19 @@
       "name": "Brugué",
       "position": 4,
       "price": 3710000,
-      "points": 78,
+      "points": 80,
       "trend": -40000,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
         2,
         2,
+        2,
         5,
-        3,
-        2
+        3
       ],
       "clausula": null
     },
@@ -2798,19 +2799,19 @@
       "name": "Joan García",
       "position": 1,
       "price": 5580000,
-      "points": 68,
+      "points": 73,
       "trend": 0,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 6,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        5,
         3,
         10,
         -2,
-        4,
-        5
+        4
       ],
       "clausula": null
     },
@@ -3018,9 +3019,9 @@
       "name": "Pedrosa",
       "position": 2,
       "price": 2500000,
-      "points": 48,
+      "points": 51,
       "trend": -30000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 6,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
@@ -3028,9 +3029,9 @@
       "jForm": [
         3,
         3,
+        3,
         6,
-        6,
-        2
+        6
       ],
       "clausula": null
     },
@@ -3106,18 +3107,18 @@
       "name": "Víctor García",
       "position": 3,
       "price": 550000,
-      "points": 32,
+      "points": 33,
       "trend": -10000,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        1,
+        null,
         2,
         null,
-        3,
-        3,
         3
       ],
       "clausula": null
@@ -3158,11 +3159,11 @@
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        null,
         1,
         null,
         4,
-        3,
-        null
+        3
       ],
       "clausula": null
     },
@@ -3260,19 +3261,19 @@
       "name": "Galán",
       "position": 2,
       "price": 1230000,
-      "points": 40,
+      "points": 36,
       "trend": 0,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        -4,
         5,
         4,
         3,
-        1,
-        4
+        1
       ],
       "clausula": null
     },
@@ -3334,11 +3335,11 @@
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        null,
         4,
         1,
         3,
-        6,
-        3
+        6
       ],
       "clausula": null
     },
@@ -3348,19 +3349,19 @@
       "name": "Iván Romero",
       "position": 4,
       "price": 4540000,
-      "points": 80,
+      "points": 83,
       "trend": 20000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        3,
         10,
         4,
         1,
-        4,
-        3
+        4
       ],
       "clausula": null
     },
@@ -3423,10 +3424,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         6,
         7,
-        6,
-        10
+        6
       ],
       "clausula": null
     },
@@ -3524,19 +3525,19 @@
       "name": "De Frutos",
       "position": 4,
       "price": 4780000,
-      "points": 56,
+      "points": 70,
       "trend": 70000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 6,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        14,
+        null,
         11,
         5,
-        5,
-        17,
-        -1
+        5
       ],
       "clausula": null
     },
@@ -3568,19 +3569,19 @@
       "name": "Iñigo Vicente",
       "position": 4,
       "price": 6230000,
-      "points": 85,
+      "points": 91,
       "trend": 50000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        6,
         8,
         11,
         3,
-        3,
-        7
+        3
       ],
       "clausula": null
     },
@@ -3634,18 +3635,18 @@
       "name": "Koundé",
       "position": 2,
       "price": 3150000,
-      "points": 45,
+      "points": 49,
       "trend": 50000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 4,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        4,
         6,
         6,
         3,
-        null,
         null
       ],
       "clausula": null
@@ -3678,19 +3679,19 @@
       "name": "Agirrezabala",
       "position": 1,
       "price": 2200000,
-      "points": 58,
+      "points": 62,
       "trend": 0,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        4,
         6,
         0,
         9,
-        5,
-        1
+        5
       ],
       "clausula": null
     },
@@ -3700,9 +3701,9 @@
       "name": "Hansi Flick",
       "position": 5,
       "price": 4460000,
-      "points": 42,
+      "points": 45,
       "trend": 20000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 7,
       "teamName": "Barcelona",
       "teamId": 3,
@@ -3722,18 +3723,18 @@
       "name": "Sergio Gómez",
       "position": 2,
       "price": 2260000,
-      "points": 52,
+      "points": 55,
       "trend": -30000,
       "playedHome": 8,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        3,
         2,
         2,
         8,
-        3,
         3
       ],
       "clausula": null
@@ -3744,19 +3745,19 @@
       "name": "Pedri",
       "position": 3,
       "price": 16910000,
-      "points": 111,
+      "points": 115,
       "trend": 120000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 7,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        4,
         7,
         11,
         10,
-        7,
-        6
+        7
       ],
       "clausula": null
     },
@@ -3973,10 +3974,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         2,
         null,
-        0,
-        6
+        0
       ],
       "clausula": null
     },
@@ -4017,10 +4018,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         3,
         2,
-        4,
-        2
+        4
       ],
       "clausula": null
     },
@@ -4108,7 +4109,7 @@
         null,
         null,
         null,
-        3
+        null
       ],
       "clausula": null
     },
@@ -4118,19 +4119,19 @@
       "name": "Ilaix Moriba",
       "position": 3,
       "price": 2940000,
-      "points": 57,
+      "points": 60,
       "trend": 50000,
       "playedHome": 8,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        3,
         6,
         6,
         4,
-        -2,
-        6
+        -2
       ],
       "clausula": null
     },
@@ -4262,7 +4263,7 @@
         null,
         null,
         null,
-        3
+        null
       ],
       "clausula": null
     },
@@ -4404,18 +4405,18 @@
       "name": "Antañón",
       "position": 3,
       "price": 150000,
-      "points": 12,
+      "points": 13,
       "trend": 0,
       "playedHome": 3,
-      "playedAway": 1,
+      "playedAway": 2,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        1,
         3,
         null,
         6,
-        null,
         null
       ],
       "clausula": null
@@ -4426,19 +4427,19 @@
       "name": "Fariñas",
       "position": 3,
       "price": 700000,
-      "points": 9,
+      "points": 13,
       "trend": -10000,
-      "playedHome": 1,
+      "playedHome": 2,
       "playedAway": 1,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        4,
         null,
         null,
         null,
-        1,
-        8
+        1
       ],
       "clausula": null
     },
@@ -4448,19 +4449,19 @@
       "name": "Pathé Ciss",
       "position": 3,
       "price": 2410000,
-      "points": 45,
+      "points": 50,
       "trend": 30000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 7,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
         5,
+        5,
         7,
         3,
-        null,
-        -1
+        null
       ],
       "clausula": null
     },
@@ -4470,18 +4471,18 @@
       "name": "Nteka",
       "position": 4,
       "price": 240000,
-      "points": 14,
+      "points": 15,
       "trend": 0,
-      "playedHome": 2,
+      "playedHome": 3,
       "playedAway": 4,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        1,
         2,
         2,
         3,
-        null,
         null
       ],
       "clausula": null
@@ -4558,19 +4559,19 @@
       "name": "Gavi",
       "position": 3,
       "price": 1220000,
-      "points": 24,
+      "points": 38,
       "trend": 40000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 4,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        14,
         4,
         5,
         0,
-        3,
-        null
+        3
       ],
       "clausula": null
     },
@@ -4624,19 +4625,19 @@
       "name": "Turrientes",
       "position": 3,
       "price": 860000,
-      "points": 40,
+      "points": 44,
       "trend": 0,
       "playedHome": 6,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
         4,
+        4,
         3,
         2,
-        4,
-        2
+        4
       ],
       "clausula": null
     },
@@ -4655,10 +4656,10 @@
       "status": "ok",
       "jForm": [
         1,
+        null,
         3,
         3,
-        1,
-        0
+        1
       ],
       "clausula": null
     },
@@ -4702,7 +4703,7 @@
         null,
         null,
         null,
-        4
+        null
       ],
       "clausula": null
     },
@@ -4832,9 +4833,9 @@
       "jForm": [
         null,
         null,
-        0,
         null,
-        null
+        null,
+        0
       ],
       "clausula": null
     },
@@ -4874,11 +4875,11 @@
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        null,
         3,
         3,
         3,
-        8,
-        5
+        8
       ],
       "clausula": null
     },
@@ -4888,19 +4889,19 @@
       "name": "Aubameyang",
       "position": 4,
       "price": 12620000,
-      "points": 93,
+      "points": 106,
       "trend": 170000,
       "playedHome": 6,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        13,
         12,
         4,
         3,
-        5,
-        null
+        5
       ],
       "clausula": null
     },
@@ -4910,19 +4911,19 @@
       "name": "Luismi Cruz",
       "position": 4,
       "price": 1900000,
-      "points": 58,
+      "points": 60,
       "trend": -20000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
         2,
         2,
+        2,
         3,
-        7,
-        2
+        7
       ],
       "clausula": null
     },
@@ -4932,19 +4933,19 @@
       "name": "Nacho Pérez",
       "position": 2,
       "price": 1120000,
-      "points": 49,
+      "points": 51,
       "trend": 10000,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        2,
         5,
         2,
         4,
-        2,
-        14
+        2
       ],
       "clausula": null
     },
@@ -5094,11 +5095,11 @@
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        null,
         14,
         16,
         8,
-        8,
-        19
+        8
       ],
       "clausula": null
     },
@@ -5108,19 +5109,19 @@
       "name": "Ratiu",
       "position": 2,
       "price": 3900000,
-      "points": 48,
+      "points": 56,
       "trend": 30000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        8,
+        null,
         7,
         5,
-        4,
-        10,
-        null
+        4
       ],
       "clausula": null
     },
@@ -5196,19 +5197,19 @@
       "name": "Carlos Romero",
       "position": 2,
       "price": 2790000,
-      "points": 39,
+      "points": 53,
       "trend": -10000,
-      "playedHome": 3,
+      "playedHome": 4,
       "playedAway": 7,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        14,
         3,
         -1,
         16,
-        2,
-        null
+        2
       ],
       "clausula": null
     },
@@ -5270,11 +5271,11 @@
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        null,
         2,
         3,
         null,
-        3,
-        null
+        3
       ],
       "clausula": null
     },
@@ -5284,19 +5285,19 @@
       "name": "Íñigo Pérez",
       "position": 5,
       "price": 1110000,
-      "points": 18,
+      "points": 21,
       "trend": 10000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 8,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
         3,
-        0,
         3,
         0,
-        3
+        3,
+        0
       ],
       "clausula": null
     },
@@ -5328,19 +5329,19 @@
       "name": "Swedberg",
       "position": 3,
       "price": 1180000,
-      "points": 38,
+      "points": 49,
       "trend": 10000,
       "playedHome": 8,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        11,
         5,
         7,
         3,
-        1,
-        3
+        1
       ],
       "clausula": null
     },
@@ -5350,19 +5351,19 @@
       "name": "Raphinha",
       "position": 4,
       "price": 24890000,
-      "points": 179,
+      "points": 196,
       "trend": 130000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 7,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        17,
         9,
         21,
         4,
-        1,
-        16
+        1
       ],
       "clausula": null
     },
@@ -5438,19 +5439,19 @@
       "name": "Almeida",
       "position": 3,
       "price": 760000,
-      "points": 24,
+      "points": 28,
       "trend": 0,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        4,
         6,
         2,
         4,
-        2,
-        3
+        2
       ],
       "clausula": null
     },
@@ -5504,15 +5505,15 @@
       "name": "Fran Pérez",
       "position": 4,
       "price": 240000,
-      "points": 10,
+      "points": 13,
       "trend": 0,
-      "playedHome": 3,
+      "playedHome": 4,
       "playedAway": 3,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
-        null,
+        3,
         null,
         null,
         null,
@@ -5548,19 +5549,19 @@
       "name": "Marcos Alonso",
       "position": 2,
       "price": 2530000,
-      "points": 46,
+      "points": 47,
       "trend": -40000,
       "playedHome": 6,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        1,
         3,
         5,
         8,
-        null,
-        4
+        null
       ],
       "clausula": null
     },
@@ -5636,16 +5637,16 @@
       "name": "Pablo Marín",
       "position": 3,
       "price": 260000,
-      "points": -2,
+      "points": 0,
       "trend": 0,
       "playedHome": 2,
-      "playedAway": 0,
+      "playedAway": 1,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        2,
         3,
-        null,
         null,
         null,
         null
@@ -5680,19 +5681,19 @@
       "name": "Pablo Durán",
       "position": 4,
       "price": 1070000,
-      "points": 48,
+      "points": 52,
       "trend": -10000,
       "playedHome": 5,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        4,
         2,
         9,
         5,
-        1,
-        3
+        1
       ],
       "clausula": null
     },
@@ -5724,19 +5725,19 @@
       "name": "Olasagasti",
       "position": 3,
       "price": 3210000,
-      "points": 73,
+      "points": 76,
       "trend": 30000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        3,
+        null,
         9,
         6,
-        4,
-        4,
-        3
+        4
       ],
       "clausula": null
     },
@@ -5746,19 +5747,19 @@
       "name": "Pape Gueye",
       "position": 3,
       "price": 7190000,
-      "points": 78,
+      "points": 90,
       "trend": 40000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 8,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        12,
         3,
         7,
         10,
-        null,
-        -1
+        null
       ],
       "clausula": null
     },
@@ -5843,10 +5844,10 @@
       "status": "ok",
       "jForm": [
         6,
+        null,
         9,
         12,
-        8,
-        11
+        8
       ],
       "clausula": null
     },
@@ -5900,9 +5901,9 @@
       "name": "Sergi Cardona",
       "position": 2,
       "price": 1280000,
-      "points": 31,
+      "points": 34,
       "trend": -10000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 5,
       "teamName": "Villarreal",
       "teamId": 19,
@@ -5910,9 +5911,9 @@
       "jForm": [
         3,
         3,
-        null,
         3,
-        8
+        null,
+        3
       ],
       "clausula": null
     },
@@ -5922,19 +5923,19 @@
       "name": "Moleiro",
       "position": 3,
       "price": 7280000,
-      "points": 72,
+      "points": 81,
       "trend": -60000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 8,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        9,
         3,
         1,
         3,
-        1,
-        6
+        1
       ],
       "clausula": null
     },
@@ -6019,10 +6020,10 @@
       "status": "ok",
       "jForm": [
         3,
+        null,
         5,
         3,
-        3,
-        4
+        3
       ],
       "clausula": null
     },
@@ -6076,19 +6077,19 @@
       "name": "Santiago Mouriño",
       "position": 2,
       "price": 1280000,
-      "points": 34,
+      "points": 40,
       "trend": -10000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 7,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        6,
         4,
         2,
         7,
-        4,
-        3
+        4
       ],
       "clausula": null
     },
@@ -6186,19 +6187,19 @@
       "name": "Fermín",
       "position": 3,
       "price": 15900000,
-      "points": 114,
+      "points": 122,
       "trend": 150000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 6,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        8,
         null,
         null,
         5,
-        19,
-        17
+        19
       ],
       "clausula": null
     },
@@ -6262,9 +6263,9 @@
       "jForm": [
         null,
         null,
+        null,
         2,
-        -1,
-        4
+        -1
       ],
       "clausula": null
     },
@@ -6274,18 +6275,18 @@
       "name": "Zakharyan",
       "position": 3,
       "price": 310000,
-      "points": 24,
+      "points": 26,
       "trend": 0,
       "playedHome": 5,
-      "playedAway": 3,
+      "playedAway": 4,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
         2,
         2,
+        2,
         3,
-        null,
         null
       ],
       "clausula": null
@@ -6340,18 +6341,18 @@
       "name": "Adrià Altimira",
       "position": 2,
       "price": 1230000,
-      "points": 32,
+      "points": 37,
       "trend": -10000,
       "playedHome": 6,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        5,
         3,
         null,
         6,
-        5,
         5
       ],
       "clausula": null
@@ -6362,19 +6363,19 @@
       "name": "Aramburu",
       "position": 2,
       "price": 1450000,
-      "points": 44,
+      "points": 48,
       "trend": -10000,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        4,
         null,
         0,
         4,
-        6,
-        2
+        6
       ],
       "clausula": null
     },
@@ -6428,19 +6429,19 @@
       "name": "Hugo Álvarez",
       "position": 3,
       "price": 1070000,
-      "points": 39,
+      "points": 41,
       "trend": 0,
       "playedHome": 8,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        2,
         5,
         -1,
         7,
-        -1,
-        3
+        -1
       ],
       "clausula": null
     },
@@ -6494,19 +6495,19 @@
       "name": "Etta Eyong",
       "position": 4,
       "price": 1040000,
-      "points": 20,
+      "points": 30,
       "trend": -10000,
       "playedHome": 5,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        10,
+        null,
         2,
         2,
-        -1,
-        1,
-        2
+        -1
       ],
       "clausula": null
     },
@@ -6516,19 +6517,19 @@
       "name": "Cubarsí",
       "position": 2,
       "price": 8130000,
-      "points": 66,
+      "points": 71,
       "trend": 20000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 6,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        5,
         7,
         3,
         null,
-        6,
-        7
+        6
       ],
       "clausula": null
     },
@@ -6538,19 +6539,19 @@
       "name": "Héctor Fort",
       "position": 2,
       "price": 1110000,
-      "points": 28,
+      "points": 30,
       "trend": -20000,
       "playedHome": 5,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        2,
         3,
         2,
         3,
-        4,
-        1
+        4
       ],
       "clausula": null
     },
@@ -6582,18 +6583,18 @@
       "name": "Marc Casadó",
       "position": 3,
       "price": 2590000,
-      "points": 21,
+      "points": 26,
       "trend": -10000,
       "playedHome": 2,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
         5,
+        5,
         3,
         3,
-        null,
         null
       ],
       "clausula": null
@@ -6626,19 +6627,19 @@
       "name": "Jon Martín",
       "position": 2,
       "price": 3300000,
-      "points": 49,
+      "points": 51,
       "trend": -60000,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
         2,
+        2,
         4,
         null,
-        4,
-        3
+        4
       ],
       "clausula": null
     },
@@ -6648,19 +6649,19 @@
       "name": "Rueda",
       "position": 2,
       "price": 1200000,
-      "points": 41,
+      "points": 47,
       "trend": -10000,
       "playedHome": 8,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        6,
         2,
         -1,
         5,
-        6,
-        2
+        6
       ],
       "clausula": null
     },
@@ -6679,10 +6680,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         5,
         null,
-        2,
-        7
+        2
       ],
       "clausula": null
     },
@@ -6846,19 +6847,19 @@
       "name": "Javi Rodríguez",
       "position": 2,
       "price": 1990000,
-      "points": 42,
+      "points": 43,
       "trend": -40000,
       "playedHome": 5,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        1,
         null,
         5,
         6,
-        2,
-        4
+        2
       ],
       "clausula": null
     },
@@ -6868,19 +6869,19 @@
       "name": "Pedro Felipe",
       "position": 2,
       "price": 710000,
-      "points": 18,
+      "points": 22,
       "trend": -10000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 3,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        4,
         2,
         5,
         5,
-        4,
-        3
+        4
       ],
       "clausula": null
     },
@@ -6966,9 +6967,9 @@
       "jForm": [
         null,
         null,
+        null,
         3,
-        4,
-        5
+        4
       ],
       "clausula": null
     },
@@ -7000,19 +7001,19 @@
       "name": "Gerard Martín",
       "position": 2,
       "price": 5620000,
-      "points": 80,
+      "points": 85,
       "trend": 90000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 7,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        5,
         7,
         6,
         14,
-        6,
-        4
+        6
       ],
       "clausula": null
     },
@@ -7110,19 +7111,19 @@
       "name": "Luka Sucic",
       "position": 3,
       "price": 7360000,
-      "points": 84,
+      "points": 95,
       "trend": 70000,
       "playedHome": 8,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        11,
         1,
         9,
         7,
-        7,
-        10
+        7
       ],
       "clausula": null
     },
@@ -7141,10 +7142,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         0,
         5,
-        3,
-        null
+        3
       ],
       "clausula": null
     },
@@ -7154,19 +7155,19 @@
       "name": "Pedro Díaz",
       "position": 3,
       "price": 840000,
-      "points": 38,
+      "points": 39,
       "trend": -10000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 7,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        1,
+        null,
         3,
         3,
-        4,
-        4,
-        0
+        4
       ],
       "clausula": null
     },
@@ -7176,18 +7177,18 @@
       "name": "Dani Olmo",
       "position": 3,
       "price": 10730000,
-      "points": 92,
+      "points": 97,
       "trend": 200000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 6,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        5,
         9,
         13,
         6,
-        null,
         null
       ],
       "clausula": null
@@ -7286,18 +7287,18 @@
       "name": "Logan Costa",
       "position": 2,
       "price": 780000,
-      "points": 24,
+      "points": 30,
       "trend": 30000,
-      "playedHome": 3,
+      "playedHome": 4,
       "playedAway": 1,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        6,
         5,
         null,
         11,
-        null,
         null
       ],
       "clausula": null
@@ -7317,8 +7318,8 @@
       "status": "ok",
       "jForm": [
         9,
+        null,
         10,
-        2,
         2,
         2
       ],
@@ -7352,19 +7353,19 @@
       "name": "Óskarsson",
       "position": 4,
       "price": 3650000,
-      "points": 45,
+      "points": 48,
       "trend": -120000,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        3,
         null,
         2,
         1,
-        9,
-        3
+        9
       ],
       "clausula": null
     },
@@ -7405,10 +7406,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         -3,
         null,
-        3,
-        2
+        3
       ],
       "clausula": null
     },
@@ -7484,19 +7485,19 @@
       "name": "Buchanan",
       "position": 3,
       "price": 3990000,
-      "points": 52,
+      "points": 57,
       "trend": 30000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 7,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        5,
         1,
         10,
         12,
-        0,
-        5
+        0
       ],
       "clausula": null
     },
@@ -7506,19 +7507,19 @@
       "name": "Pablo Ramón",
       "position": 2,
       "price": 1290000,
-      "points": 42,
+      "points": 46,
       "trend": 0,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 6,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        4,
         3,
         4,
         6,
-        2,
-        5
+        2
       ],
       "clausula": null
     },
@@ -7558,8 +7559,8 @@
       "teamId": 5,
       "status": "ok",
       "jForm": [
-        1,
         null,
+        1,
         null,
         null,
         null
@@ -7594,7 +7595,7 @@
       "name": "Roberto Fernández",
       "position": 4,
       "price": 6840000,
-      "points": 95,
+      "points": 97,
       "trend": 40000,
       "playedHome": 7,
       "playedAway": 8,
@@ -7602,7 +7603,7 @@
       "teamId": 7,
       "status": "ok",
       "jForm": [
-        9,
+        11,
         3,
         10,
         4,
@@ -7646,11 +7647,11 @@
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        null,
         17,
         5,
         7,
-        3,
-        4
+        3
       ],
       "clausula": null
     },
@@ -7792,18 +7793,18 @@
       "name": "Alemão",
       "position": 4,
       "price": 390000,
-      "points": 26,
+      "points": 27,
       "trend": 0,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 6,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        1,
         null,
         2,
         1,
-        2,
         2
       ],
       "clausula": null
@@ -7814,19 +7815,19 @@
       "name": "Requena",
       "position": 3,
       "price": 3190000,
-      "points": 58,
+      "points": 60,
       "trend": -40000,
       "playedHome": 6,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        2,
         3,
         14,
         0,
-        7,
-        4
+        7
       ],
       "clausula": null
     },
@@ -7889,10 +7890,10 @@
       "status": "ok",
       "jForm": [
         2,
+        null,
         2,
         3,
-        4,
-        0
+        4
       ],
       "clausula": null
     },
@@ -7924,19 +7925,19 @@
       "name": "Radu",
       "position": 1,
       "price": 3210000,
-      "points": 73,
+      "points": 74,
       "trend": -30000,
       "playedHome": 8,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
         1,
+        1,
         5,
         2,
-        5,
-        4
+        5
       ],
       "clausula": null
     },
@@ -7955,10 +7956,10 @@
       "status": "ok",
       "jForm": [
         2,
+        null,
         3,
         null,
-        2,
-        null
+        2
       ],
       "clausula": null
     },
@@ -8078,16 +8079,16 @@
       "name": "Álvaro Núñez",
       "position": 2,
       "price": 450000,
-      "points": 22,
+      "points": 24,
       "trend": -10000,
       "playedHome": 3,
-      "playedAway": 2,
+      "playedAway": 3,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
         2,
-        null,
+        2,
         null,
         null,
         null
@@ -8174,11 +8175,11 @@
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        null,
+        null,
         6,
         3,
-        3,
-        4,
-        null
+        3
       ],
       "clausula": null
     },
@@ -8210,19 +8211,19 @@
       "name": "De la Fuente",
       "position": 2,
       "price": 3900000,
-      "points": 72,
+      "points": 79,
       "trend": -20000,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        7,
         3,
         7,
         1,
-        3,
-        null
+        3
       ],
       "clausula": null
     },
@@ -8262,11 +8263,11 @@
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        null,
         1,
         null,
         null,
-        null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -8298,19 +8299,19 @@
       "name": "Gorrotxategi",
       "position": 3,
       "price": 1300000,
-      "points": 36,
+      "points": 40,
       "trend": -30000,
       "playedHome": 6,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        4,
         null,
         3,
         4,
-        3,
-        4
+        3
       ],
       "clausula": null
     },
@@ -8417,10 +8418,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         3,
         4,
-        2,
-        null
+        2
       ],
       "clausula": null
     },
@@ -8505,10 +8506,10 @@
       "status": "ok",
       "jForm": [
         1,
+        null,
         1,
         3,
-        1,
-        3
+        1
       ],
       "clausula": null
     },
@@ -8549,10 +8550,10 @@
       "status": "ok",
       "jForm": [
         1,
+        null,
         5,
         5,
-        6,
-        null
+        6
       ],
       "clausula": null
     },
@@ -8638,9 +8639,9 @@
       "jForm": [
         null,
         null,
+        null,
         3,
-        3,
-        2
+        3
       ],
       "clausula": null
     },
@@ -8694,19 +8695,19 @@
       "name": "Gulácsi",
       "position": 1,
       "price": 1750000,
-      "points": 44,
+      "points": 46,
       "trend": -20000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
         2,
+        2,
         7,
         4,
-        2,
-        3
+        2
       ],
       "clausula": null
     },
@@ -8768,11 +8769,11 @@
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        null,
         3,
         1,
         7,
-        6,
-        2
+        6
       ],
       "clausula": null
     },
@@ -8804,19 +8805,19 @@
       "name": "Oluwaseyi",
       "position": 4,
       "price": 1220000,
-      "points": 25,
+      "points": 28,
       "trend": 10000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 4,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        3,
         1,
         9,
         5,
-        1,
-        null
+        1
       ],
       "clausula": null
     },
@@ -8870,19 +8871,19 @@
       "name": "Mikautadze",
       "position": 4,
       "price": 6540000,
-      "points": 76,
+      "points": 89,
       "trend": 60000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 8,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        13,
         16,
         1,
         2,
-        3,
-        10
+        3
       ],
       "clausula": null
     },
@@ -8958,19 +8959,19 @@
       "name": "Maciá",
       "position": 3,
       "price": 750000,
-      "points": 31,
+      "points": 36,
       "trend": -10000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 6,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        5,
         2,
         2,
         4,
-        3,
-        4
+        3
       ],
       "clausula": null
     },
@@ -9005,15 +9006,15 @@
       "points": 12,
       "trend": -10000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
         0,
-        1,
-        1,
         0,
+        1,
+        1,
         0
       ],
       "clausula": null
@@ -9027,7 +9028,7 @@
       "points": 22,
       "trend": -20000,
       "playedHome": 8,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
@@ -9035,8 +9036,8 @@
         0,
         0,
         0,
-        3,
-        0
+        0,
+        3
       ],
       "clausula": null
     },
@@ -9046,19 +9047,19 @@
       "name": "Thiago Fernández",
       "position": 4,
       "price": 1330000,
-      "points": 46,
+      "points": 51,
       "trend": -10000,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        5,
         3,
         4,
         1,
-        2,
-        7
+        2
       ],
       "clausula": null
     },
@@ -9090,19 +9091,19 @@
       "name": "Paco Cortés",
       "position": 4,
       "price": 150000,
-      "points": 10,
+      "points": 12,
       "trend": 0,
       "playedHome": 3,
-      "playedAway": 3,
+      "playedAway": 4,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        2,
         null,
         null,
         null,
-        null,
-        3
+        null
       ],
       "clausula": null
     },
@@ -9178,19 +9179,19 @@
       "name": "Hugo Burcio",
       "position": 3,
       "price": 380000,
-      "points": 27,
+      "points": 30,
       "trend": -10000,
       "playedHome": 6,
-      "playedAway": 2,
+      "playedAway": 3,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        3,
         5,
         3,
         3,
-        null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -9244,19 +9245,19 @@
       "name": "Freeman",
       "position": 2,
       "price": 2970000,
-      "points": 56,
+      "points": 61,
       "trend": -30000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 7,
       "teamName": "Villarreal",
       "teamId": 19,
       "status": "ok",
       "jForm": [
+        5,
         3,
         2,
         3,
-        3,
-        13
+        3
       ],
       "clausula": null
     },
@@ -9384,11 +9385,11 @@
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        null,
         0,
         null,
         null,
-        3,
-        1
+        3
       ],
       "clausula": null
     },
@@ -9420,19 +9421,19 @@
       "name": "Iker Luque",
       "position": 4,
       "price": 2280000,
-      "points": 39,
+      "points": 43,
       "trend": 10000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 4,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        4,
         1,
         8,
         12,
-        2,
-        5
+        2
       ],
       "clausula": null
     },
@@ -9464,19 +9465,19 @@
       "name": "Nsongo",
       "position": 4,
       "price": 3760000,
-      "points": 71,
+      "points": 74,
       "trend": 20000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        3,
         6,
         3,
         3,
-        9,
-        2
+        9
       ],
       "clausula": null
     },
@@ -9508,19 +9509,19 @@
       "name": "Quagliata",
       "position": 2,
       "price": 1770000,
-      "points": 46,
+      "points": 62,
       "trend": -20000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        16,
         1,
         2,
         3,
-        4,
-        3
+        4
       ],
       "clausula": null
     },
@@ -9552,19 +9553,19 @@
       "name": "Loureiro",
       "position": 2,
       "price": 1510000,
-      "points": 39,
+      "points": 45,
       "trend": -20000,
       "playedHome": 5,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        6,
         0,
         2,
         6,
-        8,
-        5
+        8
       ],
       "clausula": null
     },
@@ -9574,19 +9575,19 @@
       "name": "Mario Soriano",
       "position": 3,
       "price": 6210000,
-      "points": 79,
+      "points": 83,
       "trend": -60000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        4,
         2,
         4,
         6,
-        15,
-        5
+        15
       ],
       "clausula": null
     },
@@ -9604,8 +9605,8 @@
       "teamId": 6,
       "status": "ok",
       "jForm": [
-        5,
         null,
+        5,
         null,
         null,
         null
@@ -9618,19 +9619,19 @@
       "name": "Villares",
       "position": 3,
       "price": 670000,
-      "points": 35,
+      "points": 38,
       "trend": -10000,
       "playedHome": 4,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        3,
         2,
         null,
         4,
-        null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -9640,19 +9641,19 @@
       "name": "David Mella",
       "position": 4,
       "price": 470000,
-      "points": 22,
+      "points": 30,
       "trend": -10000,
       "playedHome": 4,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        8,
         2,
         null,
         3,
-        4,
-        2
+        4
       ],
       "clausula": null
     },
@@ -9687,16 +9688,16 @@
       "points": 21,
       "trend": 0,
       "playedHome": 5,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        0,
         null,
         2,
         0,
-        0,
-        2
+        0
       ],
       "clausula": null
     },
@@ -9706,18 +9707,18 @@
       "name": "Yeremay",
       "position": 4,
       "price": 6270000,
-      "points": 61,
+      "points": 63,
       "trend": -60000,
       "playedHome": 6,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        2,
         1,
         2,
         2,
-        7,
         7
       ],
       "clausula": null
@@ -9737,8 +9738,8 @@
       "status": "ok",
       "jForm": [
         null,
-        2,
         null,
+        2,
         null,
         null
       ],
@@ -9794,18 +9795,18 @@
       "name": "San José",
       "position": 5,
       "price": 410000,
-      "points": 15,
+      "points": 18,
       "trend": 0,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 7,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
         3,
-        0,
-        0,
+        null,
         3,
+        0,
         0
       ],
       "clausula": null
@@ -10036,19 +10037,19 @@
       "name": "Gordon",
       "position": 4,
       "price": 12040000,
-      "points": 90,
+      "points": 101,
       "trend": 90000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 7,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        11,
         3,
         10,
         6,
-        3,
-        13
+        3
       ],
       "clausula": null
     },
@@ -10090,9 +10091,9 @@
       "jForm": [
         null,
         null,
+        null,
         4,
-        1,
-        null
+        1
       ],
       "clausula": null
     },
@@ -10104,13 +10105,13 @@
       "price": 240000,
       "points": 1,
       "trend": 0,
-      "playedHome": 0,
+      "playedHome": 1,
       "playedAway": 3,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
-        null,
+        0,
         null,
         null,
         null,
@@ -10157,8 +10158,8 @@
         null,
         null,
         null,
-        1,
-        3
+        null,
+        1
       ],
       "clausula": null
     },
@@ -10178,9 +10179,9 @@
       "jForm": [
         null,
         null,
+        null,
         3,
-        4,
-        null
+        4
       ],
       "clausula": null
     },
@@ -10202,7 +10203,7 @@
         null,
         null,
         null,
-        5
+        null
       ],
       "clausula": null
     },
@@ -10234,19 +10235,19 @@
       "name": "Jorge Salinas",
       "position": 2,
       "price": 1420000,
-      "points": 40,
+      "points": 43,
       "trend": -10000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        3,
         4,
         2,
         3,
-        null,
-        7
+        null
       ],
       "clausula": null
     },
@@ -10265,8 +10266,8 @@
       "status": "ok",
       "jForm": [
         null,
-        1,
         null,
+        1,
         null,
         null
       ],
@@ -10278,17 +10279,17 @@
       "name": "Bardeli",
       "position": 3,
       "price": 750000,
-      "points": 31,
+      "points": 33,
       "trend": -10000,
       "playedHome": 3,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        2,
+        null,
         0,
-        null,
-        null,
         null,
         null
       ],
@@ -10529,8 +10530,8 @@
       "status": "ok",
       "jForm": [
         null,
-        2,
         null,
+        2,
         null,
         null
       ],
@@ -10598,7 +10599,7 @@
         null,
         null,
         null,
-        -1
+        null
       ],
       "clausula": null
     },
@@ -10727,10 +10728,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         5,
         null,
-        6,
-        null
+        6
       ],
       "clausula": null
     },
@@ -10828,18 +10829,18 @@
       "name": "Tsitaishvili",
       "position": 4,
       "price": 1320000,
-      "points": 39,
+      "points": 41,
       "trend": -20000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        2,
         3,
         3,
         6,
-        5,
         5
       ],
       "clausula": null
@@ -10883,8 +10884,8 @@
         6,
         null,
         null,
-        0,
-        5
+        null,
+        0
       ],
       "clausula": null
     },
@@ -10982,19 +10983,19 @@
       "name": "Marc Santos",
       "position": 2,
       "price": 550000,
-      "points": 18,
+      "points": 22,
       "trend": 40000,
       "playedHome": 3,
-      "playedAway": 2,
+      "playedAway": 3,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        4,
         6,
         4,
         3,
-        3,
-        null
+        3
       ],
       "clausula": null
     },
@@ -11224,19 +11225,19 @@
       "name": "Amatucci",
       "position": 3,
       "price": 2890000,
-      "points": 53,
+      "points": 61,
       "trend": -20000,
       "playedHome": 5,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        8,
         3,
         2,
         7,
-        6,
-        5
+        6
       ],
       "clausula": null
     },
@@ -11277,10 +11278,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         2,
         null,
-        null,
-        3
+        null
       ],
       "clausula": null
     },
@@ -11290,19 +11291,19 @@
       "name": "Gabriel Jesus",
       "position": 4,
       "price": 3330000,
-      "points": 50,
+      "points": 49,
       "trend": -20000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 3,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        -1,
         2,
         null,
         null,
-        null,
-        6
+        null
       ],
       "clausula": null
     },
@@ -11312,19 +11313,19 @@
       "name": "Adeyemi",
       "position": 4,
       "price": 6290000,
-      "points": 78,
+      "points": 85,
       "trend": 70000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 7,
       "teamName": "Barcelona",
       "teamId": 3,
       "status": "ok",
       "jForm": [
+        7,
         4,
         2,
         3,
-        1,
-        4
+        1
       ],
       "clausula": null
     },
@@ -11334,19 +11335,19 @@
       "name": "Hidalgo",
       "position": 5,
       "price": 570000,
-      "points": 15,
+      "points": 18,
       "trend": -10000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Deportivo",
       "teamId": 6,
       "status": "ok",
       "jForm": [
+        3,
         0,
         0,
         1,
-        3,
-        0
+        3
       ],
       "clausula": null
     },
@@ -11358,17 +11359,17 @@
       "price": 450000,
       "points": 20,
       "trend": 10000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
-        3,
-        3,
-        3,
         0,
-        3
+        3,
+        3,
+        3,
+        0
       ],
       "clausula": null
     },
@@ -11446,17 +11447,17 @@
       "price": 11690000,
       "points": 117,
       "trend": 170000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        0,
         11,
         17,
         12,
-        0,
-        11
+        0
       ],
       "clausula": null
     },
@@ -11564,9 +11565,9 @@
       "jForm": [
         null,
         null,
-        4,
-        6,
-        2
+        null,
+        null,
+        4
       ],
       "clausula": null
     },
@@ -11608,8 +11609,8 @@
       "jForm": [
         null,
         null,
-        2,
         null,
+        2,
         null
       ],
       "clausula": null
@@ -11620,19 +11621,19 @@
       "name": "Driouech",
       "position": 4,
       "price": 240000,
-      "points": 17,
+      "points": 20,
       "trend": 0,
       "playedHome": 3,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        3,
         null,
         0,
         3,
-        3,
-        null
+        3
       ],
       "clausula": null
     },
@@ -11642,19 +11643,19 @@
       "name": "Prati",
       "position": 3,
       "price": 830000,
-      "points": 31,
+      "points": 33,
       "trend": -10000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 5,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
         2,
+        2,
         4,
         7,
-        -1,
-        3
+        -1
       ],
       "clausula": null
     },
@@ -11686,18 +11687,18 @@
       "name": "Bouare",
       "position": 3,
       "price": 620000,
-      "points": 35,
+      "points": 41,
       "trend": 10000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        6,
         5,
         3,
         3,
-        4,
         4
       ],
       "clausula": null
@@ -11708,19 +11709,19 @@
       "name": "Mamadou Sarr",
       "position": 2,
       "price": 2640000,
-      "points": 41,
+      "points": 43,
       "trend": -50000,
       "playedHome": 5,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Real Sociedad",
       "teamId": 13,
       "status": "ok",
       "jForm": [
+        2,
         1,
         3,
         7,
-        null,
-        6
+        null
       ],
       "clausula": null
     },
@@ -11742,7 +11743,7 @@
         null,
         null,
         null,
-        3
+        null
       ],
       "clausula": null
     },
@@ -11752,19 +11753,19 @@
       "name": "Belocian",
       "position": 2,
       "price": 2030000,
-      "points": 39,
+      "points": 45,
       "trend": 120000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
         6,
+        6,
         8,
         5,
-        1,
-        11
+        1
       ],
       "clausula": null
     },
@@ -11893,10 +11894,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         4,
         3,
-        6,
-        3
+        6
       ],
       "clausula": null
     },
@@ -11928,19 +11929,19 @@
       "name": "Cáceres",
       "position": 2,
       "price": 500000,
-      "points": 21,
+      "points": 22,
       "trend": -10000,
       "playedHome": 5,
-      "playedAway": 1,
+      "playedAway": 2,
       "teamName": "Celta",
       "teamId": 5,
       "status": "ok",
       "jForm": [
+        1,
         2,
         null,
         4,
-        -1,
-        null
+        -1
       ],
       "clausula": null
     },
@@ -11950,19 +11951,19 @@
       "name": "Ratkov",
       "position": 4,
       "price": 250000,
-      "points": 21,
+      "points": 23,
       "trend": 0,
       "playedHome": 5,
-      "playedAway": 3,
+      "playedAway": 4,
       "teamName": "Levante",
       "teamId": 10,
       "status": "ok",
       "jForm": [
+        2,
         null,
         2,
         null,
-        3,
-        2
+        3
       ],
       "clausula": null
     },
@@ -12038,19 +12039,19 @@
       "name": "Audero",
       "position": 1,
       "price": 1620000,
-      "points": 40,
+      "points": 44,
       "trend": 10000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 5,
       "teamName": "Rayo Vallecano",
       "teamId": 70,
       "status": "ok",
       "jForm": [
+        4,
         7,
         4,
         3,
-        3,
-        6
+        3
       ],
       "clausula": null
     },
@@ -12141,6 +12142,25 @@
         6
       ],
       "clausula": null
+    },
+    {
+      "id": 43473,
+      "slug": "hugo-perez-2",
+      "name": "Hugo Pérez",
+      "position": 2,
+      "price": 200000,
+      "points": 8,
+      "trend": 0,
+      "playedHome": 1,
+      "playedAway": 1,
+      "teamName": "Racing",
+      "teamId": 812,
+      "status": "ok",
+      "jForm": [
+        5,
+        3
+      ],
+      "clausula": null
     }
   ],
   "league": null,
@@ -12163,15 +12183,15 @@
           "tla": "FCB",
           "crest": "https://crests.football-data.org/81.png"
         },
-        "playedGames": 15,
+        "playedGames": 16,
         "form": null,
-        "won": 14,
+        "won": 15,
         "draw": 0,
         "lost": 1,
-        "points": 42,
-        "goalsFor": 58,
-        "goalsAgainst": 17,
-        "goalDifference": 41
+        "points": 45,
+        "goalsFor": 62,
+        "goalsAgainst": 18,
+        "goalDifference": 44
       },
       {
         "position": 2,
@@ -12258,18 +12278,37 @@
           "tla": "RSO",
           "crest": "https://crests.football-data.org/92.png"
         },
-        "playedGames": 15,
+        "playedGames": 16,
         "form": null,
         "won": 7,
         "draw": 1,
-        "lost": 7,
+        "lost": 8,
         "points": 22,
-        "goalsFor": 25,
-        "goalsAgainst": 31,
-        "goalDifference": -6
+        "goalsFor": 26,
+        "goalsAgainst": 34,
+        "goalDifference": -8
       },
       {
         "position": 7,
+        "team": {
+          "id": 94,
+          "name": "Villarreal CF",
+          "shortName": "Villarreal",
+          "tla": "VIL",
+          "crest": "https://crests.football-data.org/94.png"
+        },
+        "playedGames": 15,
+        "form": null,
+        "won": 6,
+        "draw": 3,
+        "lost": 6,
+        "points": 21,
+        "goalsFor": 24,
+        "goalsAgainst": 20,
+        "goalDifference": 4
+      },
+      {
+        "position": 8,
         "team": {
           "id": 263,
           "name": "Deportivo Alavés",
@@ -12288,7 +12327,7 @@
         "goalDifference": 1
       },
       {
-        "position": 8,
+        "position": 9,
         "team": {
           "id": 5335,
           "name": "Real Racing Club de Santander",
@@ -12307,7 +12346,7 @@
         "goalDifference": -11
       },
       {
-        "position": 9,
+        "position": 10,
         "team": {
           "id": 77,
           "name": "Athletic Club",
@@ -12324,25 +12363,6 @@
         "goalsFor": 19,
         "goalsAgainst": 15,
         "goalDifference": 4
-      },
-      {
-        "position": 10,
-        "team": {
-          "id": 94,
-          "name": "Villarreal CF",
-          "shortName": "Villarreal",
-          "tla": "VIL",
-          "crest": "https://crests.football-data.org/94.png"
-        },
-        "playedGames": 14,
-        "form": null,
-        "won": 5,
-        "draw": 3,
-        "lost": 6,
-        "points": 18,
-        "goalsFor": 21,
-        "goalsAgainst": 19,
-        "goalDifference": 2
       },
       {
         "position": 11,
@@ -12366,6 +12386,25 @@
       {
         "position": 12,
         "team": {
+          "id": 87,
+          "name": "Rayo Vallecano de Madrid",
+          "shortName": "Rayo Vallecano",
+          "tla": "RAY",
+          "crest": "https://crests.football-data.org/87.png"
+        },
+        "playedGames": 14,
+        "form": null,
+        "won": 5,
+        "draw": 3,
+        "lost": 6,
+        "points": 18,
+        "goalsFor": 18,
+        "goalsAgainst": 23,
+        "goalDifference": -5
+      },
+      {
+        "position": 13,
+        "team": {
           "id": 80,
           "name": "RCD Espanyol de Barcelona",
           "shortName": "Espanyol",
@@ -12383,7 +12422,7 @@
         "goalDifference": 0
       },
       {
-        "position": 13,
+        "position": 14,
         "team": {
           "id": 79,
           "name": "CA Osasuna",
@@ -12402,25 +12441,6 @@
         "goalDifference": -10
       },
       {
-        "position": 14,
-        "team": {
-          "id": 87,
-          "name": "Rayo Vallecano de Madrid",
-          "shortName": "Rayo Vallecano",
-          "tla": "RAY",
-          "crest": "https://crests.football-data.org/87.png"
-        },
-        "playedGames": 13,
-        "form": null,
-        "won": 4,
-        "draw": 3,
-        "lost": 6,
-        "points": 15,
-        "goalsFor": 16,
-        "goalsAgainst": 22,
-        "goalDifference": -6
-      },
-      {
         "position": 15,
         "team": {
           "id": 558,
@@ -12429,15 +12449,15 @@
           "tla": "CEL",
           "crest": "https://crests.football-data.org/558.png"
         },
-        "playedGames": 14,
+        "playedGames": 15,
         "form": null,
         "won": 2,
         "draw": 7,
-        "lost": 5,
+        "lost": 6,
         "points": 13,
-        "goalsFor": 12,
-        "goalsAgainst": 14,
-        "goalDifference": -2
+        "goalsFor": 13,
+        "goalsAgainst": 18,
+        "goalDifference": -5
       },
       {
         "position": 16,
@@ -12486,15 +12506,15 @@
           "tla": "LEV",
           "crest": "https://crests.football-data.org/88.png"
         },
-        "playedGames": 14,
+        "playedGames": 15,
         "form": null,
         "won": 2,
         "draw": 6,
-        "lost": 6,
+        "lost": 7,
         "points": 12,
-        "goalsFor": 18,
-        "goalsAgainst": 25,
-        "goalDifference": -7
+        "goalsFor": 19,
+        "goalsAgainst": 27,
+        "goalDifference": -8
       },
       {
         "position": 19,
@@ -12956,78 +12976,6 @@
     ]
   },
   "odds": {
-    "Real Racing Club de Santander": {
-      "winProb": 0.14716112394356454,
-      "drawProb": 0.17379540414541625,
-      "loseProb": 0.6790434719110192,
-      "over25Prob": 0.7633587786259541,
-      "isHome": false,
-      "opponent": "Real Betis",
-      "matchDate": "2026-12-12T20:00:00Z"
-    },
-    "Deportivo La Coruña": {
-      "winProb": 0.3039528755231747,
-      "drawProb": 0.2774453573089444,
-      "loseProb": 0.41860176716788094,
-      "over25Prob": 0.5128205128205129,
-      "isHome": true,
-      "opponent": "Athletic Bilbao",
-      "matchDate": "2026-12-13T15:15:00Z"
-    },
-    "Rayo Vallecano": {
-      "winProb": 0.19689206784017313,
-      "drawProb": 0.22323678114273152,
-      "loseProb": 0.5798711510170953,
-      "over25Prob": 0.6451612903225806,
-      "isHome": false,
-      "opponent": "Villarreal",
-      "matchDate": "2026-12-12T15:15:00Z"
-    },
-    "Levante": {
-      "winProb": 0.3732248538348722,
-      "drawProb": 0.28184531735022794,
-      "loseProb": 0.3449298288148999,
-      "over25Prob": 0.5263157894736842,
-      "isHome": true,
-      "opponent": "Alavés",
-      "matchDate": "2026-12-12T13:00:00Z"
-    },
-    "Villarreal": {
-      "winProb": 0.5798711510170953,
-      "drawProb": 0.22323678114273152,
-      "loseProb": 0.19689206784017313,
-      "over25Prob": 0.6451612903225806,
-      "isHome": true,
-      "opponent": "Rayo Vallecano",
-      "matchDate": "2026-12-12T15:15:00Z"
-    },
-    "Real Sociedad": {
-      "winProb": 0.5969295581309119,
-      "drawProb": 0.23205819008023226,
-      "loseProb": 0.17101225178885585,
-      "over25Prob": 0.5555555555555556,
-      "isHome": true,
-      "opponent": "Getafe",
-      "matchDate": "2026-12-13T17:30:00Z"
-    },
-    "Barcelona": {
-      "winProb": 0.8167046440972223,
-      "drawProb": 0.10253002025462964,
-      "loseProb": 0.08076533564814815,
-      "over25Prob": 0.819672131147541,
-      "isHome": false,
-      "opponent": "Málaga",
-      "matchDate": "2026-12-12T17:30:00Z"
-    },
-    "Celta Vigo": {
-      "winProb": 0.33651263410161975,
-      "drawProb": 0.30148135042542584,
-      "loseProb": 0.3620060154729545,
-      "over25Prob": 0.48780487804878053,
-      "isHome": false,
-      "opponent": "Espanyol",
-      "matchDate": "2026-12-14T20:00:00Z"
-    },
     "CA Osasuna": {
       "winProb": 0.07068569706369579,
       "drawProb": 0.10751624229142352,
@@ -13095,7 +13043,7 @@
       "winProb": 0.6790434719110192,
       "drawProb": 0.17379540414541625,
       "loseProb": 0.14716112394356454,
-      "over25Prob": 0.7633587786259541,
+      "over25Prob": 0.7692307692307692,
       "isHome": true,
       "opponent": "Real Racing Club de Santander",
       "matchDate": "2026-12-12T20:00:00Z"
@@ -13110,13 +13058,22 @@
       "matchDate": "2026-12-11T20:00:00Z"
     },
     "Málaga": {
-      "winProb": 0.08076533564814815,
-      "drawProb": 0.10253002025462964,
-      "loseProb": 0.8167046440972223,
-      "over25Prob": 0.819672131147541,
+      "winProb": 0.08100129205815929,
+      "drawProb": 0.10270120435573557,
+      "loseProb": 0.8162975035861052,
+      "over25Prob": 0.8264462809917356,
       "isHome": true,
       "opponent": "Barcelona",
       "matchDate": "2026-12-12T17:30:00Z"
+    },
+    "Levante": {
+      "winProb": 0.3732248538348722,
+      "drawProb": 0.28184531735022794,
+      "loseProb": 0.3449298288148999,
+      "over25Prob": 0.5263157894736842,
+      "isHome": true,
+      "opponent": "Alavés",
+      "matchDate": "2026-12-12T13:00:00Z"
     },
     "Alavés": {
       "winProb": 0.3449298288148999,
@@ -13127,6 +13084,60 @@
       "opponent": "Levante",
       "matchDate": "2026-12-12T13:00:00Z"
     },
+    "Villarreal": {
+      "winProb": 0.5798711510170953,
+      "drawProb": 0.22323678114273152,
+      "loseProb": 0.19689206784017313,
+      "over25Prob": 0.6451612903225806,
+      "isHome": true,
+      "opponent": "Rayo Vallecano",
+      "matchDate": "2026-12-12T15:15:00Z"
+    },
+    "Rayo Vallecano": {
+      "winProb": 0.19689206784017313,
+      "drawProb": 0.22323678114273152,
+      "loseProb": 0.5798711510170953,
+      "over25Prob": 0.6451612903225806,
+      "isHome": false,
+      "opponent": "Villarreal",
+      "matchDate": "2026-12-12T15:15:00Z"
+    },
+    "Barcelona": {
+      "winProb": 0.8162975035861052,
+      "drawProb": 0.10270120435573557,
+      "loseProb": 0.08100129205815929,
+      "over25Prob": 0.8264462809917356,
+      "isHome": false,
+      "opponent": "Málaga",
+      "matchDate": "2026-12-12T17:30:00Z"
+    },
+    "Real Racing Club de Santander": {
+      "winProb": 0.14716112394356454,
+      "drawProb": 0.17379540414541625,
+      "loseProb": 0.6790434719110192,
+      "over25Prob": 0.7692307692307692,
+      "isHome": false,
+      "opponent": "Real Betis",
+      "matchDate": "2026-12-12T20:00:00Z"
+    },
+    "Deportivo La Coruña": {
+      "winProb": 0.3039528755231747,
+      "drawProb": 0.2774453573089444,
+      "loseProb": 0.41860176716788094,
+      "over25Prob": 0.5128205128205129,
+      "isHome": true,
+      "opponent": "Athletic Bilbao",
+      "matchDate": "2026-12-13T15:15:00Z"
+    },
+    "Real Sociedad": {
+      "winProb": 0.5969295581309119,
+      "drawProb": 0.23205819008023226,
+      "loseProb": 0.17101225178885585,
+      "over25Prob": 0.5555555555555556,
+      "isHome": true,
+      "opponent": "Getafe",
+      "matchDate": "2026-12-13T17:30:00Z"
+    },
     "Espanyol": {
       "winProb": 0.3620060154729545,
       "drawProb": 0.30148135042542584,
@@ -13135,9 +13146,50 @@
       "isHome": true,
       "opponent": "Celta Vigo",
       "matchDate": "2026-12-14T20:00:00Z"
+    },
+    "Celta Vigo": {
+      "winProb": 0.33651263410161975,
+      "drawProb": 0.30148135042542584,
+      "loseProb": 0.3620060154729545,
+      "over25Prob": 0.48780487804878053,
+      "isHome": false,
+      "opponent": "Espanyol",
+      "matchDate": "2026-12-14T20:00:00Z"
     }
   },
   "news": [
+    {
+      "title": "Moscardo sufre una rotura del ligamento cruzado anterior de la rodilla derecha",
+      "link": "https://www.jornadaperfecta.com/blog/moscardo-lesion-rodilla-espanyol/",
+      "date": "Sat, 05 Dec 2026 19:02:26 +0000",
+      "img": "https://cdn.biwenger.com/i/t/7.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Luckia lanza una mejora de cuota del 30% para el Atlético de Madrid &#8211; Betis",
+      "link": "https://www.jornadaperfecta.com/blog/luckia-atletico-vs-betis-cuota-mejorada/",
+      "date": "Sat, 05 Dec 2026 16:00:18 +0000",
+      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/12/luckia-atletico-vs-betis.webp",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Pablo Ramón sufre una lesión y provoca la quinta amarilla por protestar",
+      "link": "https://www.jornadaperfecta.com/blog/pablo-ramon-lesion-muscular-racing/",
+      "date": "Sat, 05 Dec 2026 15:14:03 +0000",
+      "img": "https://cdn.biwenger.com/i/t/812.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Mourinho recupera a Endrick y Bellingham, pero Konaté es baja",
+      "link": "https://www.jornadaperfecta.com/blog/mourinho-previa-athletic-real-madrid-j15-26-27/",
+      "date": "Sat, 05 Dec 2026 14:52:26 +0000",
+      "img": "https://cdn.biwenger.com/i/t/15.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
     {
       "title": "Terzic sigue sin recuperar a Dani Vivian y habla de Yuri",
       "link": "https://www.jornadaperfecta.com/blog/terzic-previa-athletic-real-madrid-j15-26-27/",
@@ -13185,45 +13237,13 @@
       "img": "https://cdn.biwenger.com/i/t/8.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Simeone confirma la vuelta del Cuti Romero y habla de Grimaldo",
-      "link": "https://www.jornadaperfecta.com/blog/simeone-previa-atletico-betis-j15-26-27/",
-      "date": "Sat, 05 Dec 2026 11:44:33 +0000",
-      "img": "https://cdn.biwenger.com/i/t/2.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Antony, Ez Abde y Firpo repiten con el grupo tras gestionar cargas",
-      "link": "https://www.jornadaperfecta.com/blog/antony-ez-abde-estado-betis-j15/",
-      "date": "Sat, 05 Dec 2026 11:01:00 +0000",
-      "img": "https://cdn.biwenger.com/i/t/87.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Cuti Romero repite con el grupo: disponible para la jornada 15",
-      "link": "https://www.jornadaperfecta.com/blog/cuti-romero-estado-j15-atleti/",
-      "date": "Sat, 05 Dec 2026 10:01:14 +0000",
-      "img": "https://cdn.biwenger.com/i/t/2.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Moscardo podría sufrir una rotura del ligamento cruzado",
-      "link": "https://www.jornadaperfecta.com/blog/moscardo-lesion-rodilla-espanyol/",
-      "date": "Sat, 05 Dec 2026 09:22:26 +0000",
-      "img": "https://cdn.biwenger.com/i/t/7.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
     }
   ],
   "playerStats": {
     "source": "football-data",
     "league": "LaLiga",
     "season": "2025/26",
-    "updatedAt": "2026-12-05T14:48:09.949Z",
+    "updatedAt": "2026-12-05T23:31:43.732Z",
     "players": [
       {
         "id": "37428",
@@ -13231,11 +13251,11 @@
         "team": "FC Barcelona",
         "position": "",
         "nationality": "Brazil",
-        "appearances": 14,
-        "goals": 19,
+        "appearances": 15,
+        "goals": 21,
         "assists": 2,
         "penalties": 4,
-        "minutesPerGoal": 66
+        "minutesPerGoal": 64
       },
       {
         "id": "3374",
@@ -13303,11 +13323,11 @@
         "team": "FC Barcelona",
         "position": "",
         "nationality": "Spain",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 8,
-        "assists": 5,
+        "assists": 6,
         "penalties": 0,
-        "minutesPerGoal": 146
+        "minutesPerGoal": 158
       },
       {
         "id": "7801",
@@ -13370,6 +13390,30 @@
         "minutesPerGoal": 225
       },
       {
+        "id": "136646",
+        "name": "Georges Mikautadze",
+        "team": "Villarreal CF",
+        "position": "",
+        "nationality": "Georgia",
+        "appearances": 15,
+        "goals": 6,
+        "assists": 1,
+        "penalties": 2,
+        "minutesPerGoal": 225
+      },
+      {
+        "id": "82516",
+        "name": "Luka Sučić",
+        "team": "Real Sociedad de Fútbol",
+        "position": "",
+        "nationality": "Croatia",
+        "appearances": 16,
+        "goals": 6,
+        "assists": 0,
+        "penalties": 0,
+        "minutesPerGoal": 240
+      },
+      {
         "id": "214497",
         "name": "Fer Niño",
         "team": "Elche CF",
@@ -13406,30 +13450,6 @@
         "minutesPerGoal": 252
       },
       {
-        "id": "136646",
-        "name": "Georges Mikautadze",
-        "team": "Villarreal CF",
-        "position": "",
-        "nationality": "Georgia",
-        "appearances": 14,
-        "goals": 5,
-        "assists": 1,
-        "penalties": 2,
-        "minutesPerGoal": 252
-      },
-      {
-        "id": "82516",
-        "name": "Luka Sučić",
-        "team": "Real Sociedad de Fútbol",
-        "position": "",
-        "nationality": "Croatia",
-        "appearances": 15,
-        "goals": 5,
-        "assists": 0,
-        "penalties": 0,
-        "minutesPerGoal": 270
-      },
-      {
         "id": "180282",
         "name": "Brugui",
         "team": "Levante UD",
@@ -13464,6 +13484,18 @@
         "assists": 5,
         "penalties": 0,
         "minutesPerGoal": 338
+      },
+      {
+        "id": "32312",
+        "name": "Álvaro García",
+        "team": "Rayo Vallecano de Madrid",
+        "position": "",
+        "nationality": "Spain",
+        "appearances": 14,
+        "goals": 4,
+        "assists": 2,
+        "penalties": 0,
+        "minutesPerGoal": 315
       },
       {
         "id": "213043",
@@ -13507,11 +13539,11 @@
         "team": "Real Sociedad de Fútbol",
         "position": "",
         "nationality": "Iceland",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 4,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 293
+        "minutesPerGoal": 315
       },
       {
         "id": "169162",
@@ -13550,16 +13582,16 @@
         "minutesPerGoal": 270
       },
       {
-        "id": "32312",
-        "name": "Álvaro García",
+        "id": "133276",
+        "name": "Jorge de Frutos",
         "team": "Rayo Vallecano de Madrid",
         "position": "",
         "nationality": "Spain",
-        "appearances": 14,
-        "goals": 3,
+        "appearances": 13,
+        "goals": 4,
         "assists": 2,
         "penalties": 0,
-        "minutesPerGoal": 420
+        "minutesPerGoal": 293
       },
       {
         "id": "633",
@@ -13567,11 +13599,11 @@
         "team": "Villarreal CF",
         "position": "",
         "nationality": "Senegal",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 3,
-        "assists": 0,
+        "assists": 1,
         "penalties": 1,
-        "minutesPerGoal": 390
+        "minutesPerGoal": 420
       },
       {
         "id": "213217",
@@ -13675,11 +13707,11 @@
         "team": "RC Celta de Vigo",
         "position": "",
         "nationality": "Spain",
-        "appearances": 14,
+        "appearances": 15,
         "goals": 3,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 420
+        "minutesPerGoal": 450
       },
       {
         "id": "3236",
@@ -13687,11 +13719,11 @@
         "team": "FC Barcelona",
         "position": "",
         "nationality": "Brazil",
-        "appearances": 12,
+        "appearances": 13,
         "goals": 3,
         "assists": 1,
         "penalties": 0,
-        "minutesPerGoal": 360
+        "minutesPerGoal": 390
       },
       {
         "id": "175941",
@@ -13711,11 +13743,23 @@
         "team": "RC Celta de Vigo",
         "position": "",
         "nationality": "Spain",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 3,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 390
+        "minutesPerGoal": 420
+      },
+      {
+        "id": "7848",
+        "name": "Anthony Gordon",
+        "team": "FC Barcelona",
+        "position": "",
+        "nationality": "England",
+        "appearances": 16,
+        "goals": 3,
+        "assists": 5,
+        "penalties": 0,
+        "minutesPerGoal": 480
       },
       {
         "id": "277484",
@@ -13735,11 +13779,11 @@
         "team": "Real Sociedad de Fútbol",
         "position": "",
         "nationality": "Portugal",
-        "appearances": 14,
+        "appearances": 15,
         "goals": 3,
         "assists": 1,
         "penalties": 0,
-        "minutesPerGoal": 420
+        "minutesPerGoal": 450
       },
       {
         "id": "127657",
@@ -13759,23 +13803,11 @@
         "team": "Real Sociedad de Fútbol",
         "position": "",
         "nationality": "Spain",
-        "appearances": 14,
+        "appearances": 15,
         "goals": 3,
-        "assists": 4,
+        "assists": 5,
         "penalties": 0,
-        "minutesPerGoal": 420
-      },
-      {
-        "id": "133276",
-        "name": "Jorge de Frutos",
-        "team": "Rayo Vallecano de Madrid",
-        "position": "",
-        "nationality": "Spain",
-        "appearances": 13,
-        "goals": 3,
-        "assists": 2,
-        "penalties": 0,
-        "minutesPerGoal": 390
+        "minutesPerGoal": 450
       },
       {
         "id": "8412",
@@ -13783,11 +13815,11 @@
         "team": "Villarreal CF",
         "position": "",
         "nationality": "Ivory Coast",
-        "appearances": 11,
+        "appearances": 12,
         "goals": 2,
         "assists": 1,
         "penalties": 0,
-        "minutesPerGoal": 495
+        "minutesPerGoal": 540
       },
       {
         "id": "151439",
@@ -13807,11 +13839,11 @@
         "team": "Villarreal CF",
         "position": "",
         "nationality": "Spain",
-        "appearances": 12,
+        "appearances": 13,
         "goals": 2,
         "assists": 0,
         "penalties": 1,
-        "minutesPerGoal": 540
+        "minutesPerGoal": 585
       },
       {
         "id": "33132",
@@ -13831,11 +13863,11 @@
         "team": "FC Barcelona",
         "position": "",
         "nationality": "Germany",
-        "appearances": 15,
+        "appearances": 16,
         "goals": 2,
-        "assists": 2,
+        "assists": 3,
         "penalties": 0,
-        "minutesPerGoal": 675
+        "minutesPerGoal": 720
       },
       {
         "id": "1556",
@@ -13869,7 +13901,7 @@
         "nationality": "Spain",
         "appearances": 13,
         "goals": 2,
-        "assists": 0,
+        "assists": 1,
         "penalties": 0,
         "minutesPerGoal": 585
       },
@@ -13963,11 +13995,11 @@
         "team": "Villarreal CF",
         "position": "",
         "nationality": "Spain",
-        "appearances": 14,
+        "appearances": 15,
         "goals": 2,
-        "assists": 5,
+        "assists": 6,
         "penalties": 0,
-        "minutesPerGoal": 630
+        "minutesPerGoal": 675
       },
       {
         "id": "137485",
@@ -14006,14 +14038,14 @@
         "minutesPerGoal": 675
       },
       {
-        "id": "7848",
-        "name": "Anthony Gordon",
-        "team": "FC Barcelona",
+        "id": "7936",
+        "name": "Ayoze Pérez",
+        "team": "Villarreal CF",
         "position": "",
-        "nationality": "England",
+        "nationality": "Spain",
         "appearances": 15,
         "goals": 2,
-        "assists": 5,
+        "assists": 3,
         "penalties": 0,
         "minutesPerGoal": 675
       },
@@ -14071,11 +14103,23 @@
         "team": "FC Barcelona",
         "position": "",
         "nationality": "Spain",
-        "appearances": 12,
+        "appearances": 13,
         "goals": 2,
         "assists": 4,
         "penalties": 0,
-        "minutesPerGoal": 540
+        "minutesPerGoal": 585
+      },
+      {
+        "id": "203439",
+        "name": "Karl Etta Eyong",
+        "team": "Levante UD",
+        "position": "",
+        "nationality": "Cameroon",
+        "appearances": 10,
+        "goals": 2,
+        "assists": 1,
+        "penalties": 0,
+        "minutesPerGoal": 450
       },
       {
         "id": "98571",
@@ -14107,11 +14151,23 @@
         "team": "Villarreal CF",
         "position": "",
         "nationality": "Canada",
-        "appearances": 12,
+        "appearances": 13,
         "goals": 2,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 540
+        "minutesPerGoal": 585
+      },
+      {
+        "id": "186564",
+        "name": "Carlos Romero",
+        "team": "Villarreal CF",
+        "position": "",
+        "nationality": "Spain",
+        "appearances": 13,
+        "goals": 2,
+        "assists": 0,
+        "penalties": 0,
+        "minutesPerGoal": 585
       },
       {
         "id": "226202",
@@ -14299,11 +14355,11 @@
         "team": "RC Celta de Vigo",
         "position": "",
         "nationality": "Spain",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 1,
         "assists": 1,
         "penalties": 0,
-        "minutesPerGoal": 1170
+        "minutesPerGoal": 1260
       },
       {
         "id": "32004",
@@ -14373,7 +14429,7 @@
         "nationality": "Romania",
         "appearances": 12,
         "goals": 1,
-        "assists": 1,
+        "assists": 2,
         "penalties": 0,
         "minutesPerGoal": 1080
       },
@@ -14386,42 +14442,6 @@
         "appearances": 15,
         "goals": 1,
         "assists": 2,
-        "penalties": 0,
-        "minutesPerGoal": 1350
-      },
-      {
-        "id": "114100",
-        "name": "Zakaria Eddahchouri",
-        "team": "RC Deportivo La Coruña",
-        "position": "",
-        "nationality": "Netherlands",
-        "appearances": 9,
-        "goals": 1,
-        "assists": 0,
-        "penalties": 0,
-        "minutesPerGoal": 810
-      },
-      {
-        "id": "133860",
-        "name": "Pedri",
-        "team": "FC Barcelona",
-        "position": "",
-        "nationality": "Spain",
-        "appearances": 15,
-        "goals": 1,
-        "assists": 4,
-        "penalties": 0,
-        "minutesPerGoal": 1350
-      },
-      {
-        "id": "173617",
-        "name": "Pablo Ibáñez Tébar",
-        "team": "Deportivo Alavés",
-        "position": "",
-        "nationality": "Spain",
-        "appearances": 15,
-        "goals": 1,
-        "assists": 0,
         "penalties": 0,
         "minutesPerGoal": 1350
       }
