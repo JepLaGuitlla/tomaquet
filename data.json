@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:31:45.281Z",
+  "updatedAt": "2026-12-06T04:31:59.814Z",
   "players": [
     {
       "id": 11,
@@ -2545,8 +2545,8 @@
       "jForm": [
         8,
         null,
-        null,
         13,
+        2,
         2
       ],
       "clausula": null
@@ -3116,9 +3116,9 @@
       "status": "ok",
       "jForm": [
         1,
-        null,
         2,
         null,
+        3,
         3
       ],
       "clausula": null
@@ -3534,10 +3534,10 @@
       "status": "ok",
       "jForm": [
         14,
-        null,
         11,
         5,
-        5
+        5,
+        17
       ],
       "clausula": null
     },
@@ -4834,8 +4834,8 @@
         null,
         null,
         null,
-        null,
-        0
+        0,
+        null
       ],
       "clausula": null
     },
@@ -5118,10 +5118,10 @@
       "status": "ok",
       "jForm": [
         8,
-        null,
         7,
         5,
-        4
+        4,
+        10
       ],
       "clausula": null
     },
@@ -6504,10 +6504,10 @@
       "status": "ok",
       "jForm": [
         10,
-        null,
         2,
         2,
-        -1
+        -1,
+        1
       ],
       "clausula": null
     },
@@ -7956,10 +7956,10 @@
       "status": "ok",
       "jForm": [
         2,
-        null,
         3,
         null,
-        2
+        2,
+        null
       ],
       "clausula": null
     },
@@ -8550,10 +8550,10 @@
       "status": "ok",
       "jForm": [
         1,
-        null,
         5,
         5,
-        6
+        6,
+        null
       ],
       "clausula": null
     },
@@ -10288,8 +10288,8 @@
       "status": "ok",
       "jForm": [
         2,
-        null,
         0,
+        null,
         null,
         null
       ],
@@ -10884,8 +10884,8 @@
         6,
         null,
         null,
-        null,
-        0
+        0,
+        5
       ],
       "clausula": null
     },
@@ -11566,8 +11566,8 @@
         null,
         null,
         null,
-        null,
-        4
+        4,
+        6
       ],
       "clausula": null
     },
@@ -12616,7 +12616,7 @@
           "W",
           "W"
         ],
-        "gf": 18,
+        "gf": 16,
         "ga": 6,
         "crest": "https://crests.football-data.org/81.png",
         "name": "FC Barcelona"
@@ -12663,22 +12663,22 @@
       "87": {
         "results": [
           "W",
-          "L",
-          "L",
           "W",
-          "L"
+          "L",
+          "L",
+          "W"
         ],
-        "gf": 4,
-        "ga": 5,
+        "gf": 6,
+        "ga": 3,
         "crest": "https://crests.football-data.org/87.png",
         "name": "Rayo Vallecano de Madrid"
       },
       "88": {
         "results": [
           "L",
-          "D",
-          "D",
           "L",
+          "D",
+          "D",
           "L"
         ],
         "gf": 3,
@@ -12704,23 +12704,23 @@
           "L",
           "L",
           "L",
-          "W",
-          "L"
+          "L",
+          "W"
         ],
         "gf": 6,
-        "ga": 13,
+        "ga": 14,
         "crest": "https://crests.football-data.org/92.png",
         "name": "Real Sociedad de Fútbol"
       },
       "94": {
         "results": [
           "W",
-          "L",
           "W",
           "L",
-          "W"
+          "W",
+          "L"
         ],
-        "gf": 8,
+        "gf": 9,
         "ga": 6,
         "crest": "https://crests.football-data.org/94.png",
         "name": "Villarreal CF"
@@ -12768,12 +12768,12 @@
         "results": [
           "L",
           "L",
-          "D",
           "L",
-          "D"
+          "D",
+          "L"
         ],
-        "gf": 2,
-        "ga": 7,
+        "gf": 3,
+        "ga": 11,
         "crest": "https://crests.football-data.org/558.png",
         "name": "RC Celta de Vigo"
       },
@@ -12792,27 +12792,27 @@
       },
       "560": {
         "results": [
+          "W",
           "L",
           "L",
           "D",
-          "W",
-          "L"
+          "W"
         ],
-        "gf": 4,
+        "gf": 6,
         "ga": 10,
         "crest": "https://crests.football-data.org/560.png",
         "name": "RC Deportivo La Coruña"
       },
       "5335": {
         "results": [
-          "W",
-          "W",
-          "W",
           "L",
-          "W"
+          "W",
+          "W",
+          "W",
+          "L"
         ],
-        "gf": 10,
-        "ga": 8,
+        "gf": 9,
+        "ga": 9,
         "crest": "https://crests.football-data.org/5335.png",
         "name": "Real Racing Club de Santander"
       }
@@ -12837,6 +12837,74 @@
       }
     ],
     "recentResults": [
+      {
+        "date": "2026-12-05T20:00:00Z",
+        "home": {
+          "name": "FC Barcelona",
+          "short": "Barça",
+          "crest": "https://crests.football-data.org/81.png"
+        },
+        "away": {
+          "name": "RC Celta de Vigo",
+          "short": "Celta",
+          "crest": "https://crests.football-data.org/558.png"
+        },
+        "score": {
+          "home": 4,
+          "away": 1
+        }
+      },
+      {
+        "date": "2026-12-05T17:30:00Z",
+        "home": {
+          "name": "Villarreal CF",
+          "short": "Villarreal",
+          "crest": "https://crests.football-data.org/94.png"
+        },
+        "away": {
+          "name": "Real Sociedad de Fútbol",
+          "short": "Real Sociedad",
+          "crest": "https://crests.football-data.org/92.png"
+        },
+        "score": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      {
+        "date": "2026-12-05T15:15:00Z",
+        "home": {
+          "name": "Rayo Vallecano de Madrid",
+          "short": "Rayo Vallecano",
+          "crest": "https://crests.football-data.org/87.png"
+        },
+        "away": {
+          "name": "Levante UD",
+          "short": "Levante",
+          "crest": "https://crests.football-data.org/88.png"
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      {
+        "date": "2026-12-05T13:00:00Z",
+        "home": {
+          "name": "Real Racing Club de Santander",
+          "short": "Santander",
+          "crest": "https://crests.football-data.org/5335.png"
+        },
+        "away": {
+          "name": "RC Deportivo La Coruña",
+          "short": "Deportivo",
+          "crest": "https://crests.football-data.org/560.png"
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        }
+      },
       {
         "date": "2026-12-04T20:00:00Z",
         "home": {
@@ -12903,74 +12971,6 @@
         "score": {
           "home": 0,
           "away": 0
-        }
-      },
-      {
-        "date": "2026-11-29T20:00:00Z",
-        "home": {
-          "name": "Real Sociedad de Fútbol",
-          "short": "Real Sociedad",
-          "crest": "https://crests.football-data.org/92.png"
-        },
-        "away": {
-          "name": "Sevilla FC",
-          "short": "Sevilla FC",
-          "crest": "https://crests.football-data.org/559.png"
-        },
-        "score": {
-          "home": 2,
-          "away": 4
-        }
-      },
-      {
-        "date": "2026-11-29T17:30:00Z",
-        "home": {
-          "name": "RC Celta de Vigo",
-          "short": "Celta",
-          "crest": "https://crests.football-data.org/558.png"
-        },
-        "away": {
-          "name": "Villarreal CF",
-          "short": "Villarreal",
-          "crest": "https://crests.football-data.org/94.png"
-        },
-        "score": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      {
-        "date": "2026-11-29T15:15:00Z",
-        "home": {
-          "name": "RC Deportivo La Coruña",
-          "short": "Deportivo",
-          "crest": "https://crests.football-data.org/560.png"
-        },
-        "away": {
-          "name": "FC Barcelona",
-          "short": "Barça",
-          "crest": "https://crests.football-data.org/81.png"
-        },
-        "score": {
-          "home": 1,
-          "away": 5
-        }
-      },
-      {
-        "date": "2026-11-29T13:00:00Z",
-        "home": {
-          "name": "Valencia CF",
-          "short": "Valencia",
-          "crest": "https://crests.football-data.org/95.png"
-        },
-        "away": {
-          "name": "CA Osasuna",
-          "short": "Osasuna",
-          "crest": "https://crests.football-data.org/79.png"
-        },
-        "score": {
-          "home": 1,
-          "away": 1
         }
       }
     ]
@@ -13058,9 +13058,9 @@
       "matchDate": "2026-12-11T20:00:00Z"
     },
     "Málaga": {
-      "winProb": 0.08100129205815929,
-      "drawProb": 0.10270120435573557,
-      "loseProb": 0.8162975035861052,
+      "winProb": 0.07976506840107951,
+      "drawProb": 0.101955350587846,
+      "loseProb": 0.8182795810110745,
       "over25Prob": 0.8264462809917356,
       "isHome": true,
       "opponent": "Barcelona",
@@ -13103,9 +13103,9 @@
       "matchDate": "2026-12-12T15:15:00Z"
     },
     "Barcelona": {
-      "winProb": 0.8162975035861052,
-      "drawProb": 0.10270120435573557,
-      "loseProb": 0.08100129205815929,
+      "winProb": 0.8182795810110745,
+      "drawProb": 0.101955350587846,
+      "loseProb": 0.07976506840107951,
       "over25Prob": 0.8264462809917356,
       "isHome": false,
       "opponent": "Málaga",
@@ -13243,7 +13243,7 @@
     "source": "football-data",
     "league": "LaLiga",
     "season": "2025/26",
-    "updatedAt": "2026-12-05T23:31:43.732Z",
+    "updatedAt": "2026-12-06T04:31:58.400Z",
     "players": [
       {
         "id": "37428",
