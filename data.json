@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:41:10.500Z",
+  "updatedAt": "2026-12-07T04:52:35.478Z",
   "players": [
     {
       "id": 11,
@@ -324,9 +324,9 @@
       "status": "ok",
       "jForm": [
         -1,
-        null,
         3,
         5,
+        13,
         13
       ],
       "clausula": null
@@ -346,10 +346,10 @@
       "status": "ok",
       "jForm": [
         12,
-        null,
         7,
         6,
-        8
+        8,
+        7
       ],
       "clausula": null
     },
@@ -876,8 +876,8 @@
         6,
         null,
         null,
-        null,
-        8
+        8,
+        4
       ],
       "clausula": null
     },
@@ -984,10 +984,10 @@
       "status": "ok",
       "jForm": [
         4,
-        null,
         4,
         2,
-        8
+        8,
+        4
       ],
       "clausula": null
     },
@@ -1094,10 +1094,10 @@
       "status": "ok",
       "jForm": [
         6,
-        null,
         2,
         3,
-        5
+        5,
+        13
       ],
       "clausula": null
     },
@@ -1314,10 +1314,10 @@
       "status": "ok",
       "jForm": [
         1,
-        null,
         2,
         2,
-        5
+        5,
+        6
       ],
       "clausula": null
     },
@@ -1358,8 +1358,8 @@
       "status": "ok",
       "jForm": [
         2,
-        null,
         1,
+        null,
         null,
         null
       ],
@@ -1468,10 +1468,10 @@
       "status": "ok",
       "jForm": [
         3,
-        null,
         7,
         5,
-        3
+        3,
+        8
       ],
       "clausula": null
     },
@@ -1709,9 +1709,9 @@
       "jForm": [
         null,
         null,
-        null,
         2,
-        10
+        10,
+        2
       ],
       "clausula": null
     },
@@ -2148,9 +2148,9 @@
       "status": "ok",
       "jForm": [
         10,
-        null,
         2,
         0,
+        null,
         null
       ],
       "clausula": null
@@ -2566,9 +2566,9 @@
       "status": "ok",
       "jForm": [
         null,
-        null,
         3,
         0,
+        null,
         null
       ],
       "clausula": null
@@ -3666,10 +3666,10 @@
       "status": "ok",
       "jForm": [
         null,
-        null,
         4,
         2,
-        6
+        6,
+        3
       ],
       "clausula": null
     },
@@ -3864,9 +3864,9 @@
       "status": "ok",
       "jForm": [
         3,
-        null,
         0,
         1,
+        3,
         3
       ],
       "clausula": null
@@ -3930,10 +3930,10 @@
       "status": "ok",
       "jForm": [
         -1,
-        null,
         3,
         6,
-        8
+        8,
+        4
       ],
       "clausula": null
     },
@@ -4678,10 +4678,10 @@
       "status": "ok",
       "jForm": [
         15,
-        null,
         3,
         4,
-        3
+        3,
+        7
       ],
       "clausula": null
     },
@@ -5888,10 +5888,10 @@
       "status": "ok",
       "jForm": [
         1,
-        null,
         4,
         0,
-        4
+        4,
+        3
       ],
       "clausula": null
     },
@@ -7384,10 +7384,10 @@
       "status": "ok",
       "jForm": [
         null,
-        null,
         2,
         null,
-        2
+        2,
+        null
       ],
       "clausula": null
     },
@@ -7673,7 +7673,7 @@
         null,
         null,
         null,
-        null
+        3
       ],
       "clausula": null
     },
@@ -7692,10 +7692,10 @@
       "status": "ok",
       "jForm": [
         5,
-        null,
         3,
         10,
-        1
+        1,
+        4
       ],
       "clausula": null
     },
@@ -7780,8 +7780,8 @@
       "status": "ok",
       "jForm": [
         11,
-        null,
         3,
+        2,
         2,
         2
       ],
@@ -8836,10 +8836,10 @@
       "status": "ok",
       "jForm": [
         3,
-        null,
         5,
         0,
-        6
+        6,
+        3
       ],
       "clausula": null
     },
@@ -11542,10 +11542,10 @@
       "status": "ok",
       "jForm": [
         9,
-        null,
         -1,
         1,
-        -1
+        -1,
+        3
       ],
       "clausula": null
     },
@@ -12977,72 +12977,72 @@
   },
   "odds": {
     "Sevilla": {
-      "winProb": 0.6301008161305809,
-      "drawProb": 0.20103216514642344,
-      "loseProb": 0.1688670187229957,
-      "over25Prob": 0.6060606060606061,
+      "winProb": 0.6339341205717837,
+      "drawProb": 0.2007458048477315,
+      "loseProb": 0.1653200745804848,
+      "over25Prob": 0.5,
       "isHome": true,
       "opponent": "Real Racing Club de Santander",
       "matchDate": "2026-12-19T13:00:00Z"
     },
     "Málaga": {
-      "winProb": 0.1839016981913572,
-      "drawProb": 0.22863454369736294,
-      "loseProb": 0.5874637581112798,
-      "over25Prob": 0.5494505494505494,
+      "winProb": 0.18464980209946655,
+      "drawProb": 0.22956461882636375,
+      "loseProb": 0.5857855790741697,
+      "over25Prob": 0.5464480874316939,
       "isHome": false,
       "opponent": "Rayo Vallecano",
       "matchDate": "2026-12-20T13:00:00Z"
     },
     "Elche CF": {
-      "winProb": 0.2076157673172599,
-      "drawProb": 0.24320704171450439,
-      "loseProb": 0.5491771909682357,
+      "winProb": 0.21167420096756287,
+      "drawProb": 0.24902847172654455,
+      "loseProb": 0.5392973273058926,
       "over25Prob": 0.5319148936170213,
       "isHome": false,
       "opponent": "Alavés",
       "matchDate": "2026-12-20T17:30:00Z"
     },
     "Levante": {
-      "winProb": 0.2955375836446487,
-      "drawProb": 0.28043023112607246,
-      "loseProb": 0.4240321852292787,
-      "over25Prob": 0.44052863436123346,
+      "winProb": 0.29211568066857263,
+      "drawProb": 0.2845282603914669,
+      "loseProb": 0.4233560589399604,
+      "over25Prob": 0.45248868778280543,
       "isHome": false,
       "opponent": "Getafe",
       "matchDate": "2026-12-20T17:30:00Z"
     },
     "Alavés": {
-      "winProb": 0.5491771909682357,
-      "drawProb": 0.24320704171450439,
-      "loseProb": 0.2076157673172599,
+      "winProb": 0.5392973273058926,
+      "drawProb": 0.24902847172654455,
+      "loseProb": 0.21167420096756287,
       "over25Prob": 0.5319148936170213,
       "isHome": true,
       "opponent": "Elche CF",
       "matchDate": "2026-12-20T17:30:00Z"
     },
     "Villarreal": {
-      "winProb": 0.41547861507128314,
-      "drawProb": 0.25050916496945014,
-      "loseProb": 0.33401221995926683,
+      "winProb": 0.42100098135426894,
+      "drawProb": 0.25515210991167814,
+      "loseProb": 0.323846908734053,
       "over25Prob": 0.5813953488372093,
       "isHome": false,
       "opponent": "CA Osasuna",
       "matchDate": "2026-12-19T17:30:00Z"
     },
     "Rayo Vallecano": {
-      "winProb": 0.5874637581112798,
-      "drawProb": 0.22863454369736294,
-      "loseProb": 0.1839016981913572,
-      "over25Prob": 0.5494505494505494,
+      "winProb": 0.5857855790741697,
+      "drawProb": 0.22956461882636375,
+      "loseProb": 0.18464980209946655,
+      "over25Prob": 0.5464480874316939,
       "isHome": true,
       "opponent": "Málaga",
       "matchDate": "2026-12-20T13:00:00Z"
     },
     "Barcelona": {
-      "winProb": 0.8588882412264875,
-      "drawProb": 0.08360858985390587,
-      "loseProb": 0.05750316891960659,
+      "winProb": 0.8461391669413457,
+      "drawProb": 0.08974203285741547,
+      "loseProb": 0.06411880020123865,
       "over25Prob": 0.5,
       "isHome": true,
       "opponent": "Real Sociedad",
@@ -13052,16 +13052,16 @@
       "winProb": 0.27824600065596244,
       "drawProb": 0.26291564249309957,
       "loseProb": 0.4588383568509381,
-      "over25Prob": 0.5714285714285714,
+      "over25Prob": 0.5681818181818182,
       "isHome": false,
       "opponent": "Athletic Bilbao",
       "matchDate": "2026-12-21T20:00:00Z"
     },
     "Real Racing Club de Santander": {
-      "winProb": 0.1688670187229957,
-      "drawProb": 0.20103216514642344,
-      "loseProb": 0.6301008161305809,
-      "over25Prob": 0.6060606060606061,
+      "winProb": 0.1653200745804848,
+      "drawProb": 0.2007458048477315,
+      "loseProb": 0.6339341205717837,
+      "over25Prob": 0.5,
       "isHome": false,
       "opponent": "Sevilla",
       "matchDate": "2026-12-19T13:00:00Z"
@@ -13076,18 +13076,18 @@
       "matchDate": "2026-12-20T15:15:00Z"
     },
     "Valencia": {
-      "winProb": 0.45979142526071837,
-      "drawProb": 0.2743916570104287,
-      "loseProb": 0.26581691772885285,
+      "winProb": 0.45588235294117646,
+      "drawProb": 0.2720588235294118,
+      "loseProb": 0.2720588235294118,
       "over25Prob": 0.48780487804878053,
       "isHome": true,
       "opponent": "Espanyol",
       "matchDate": "2026-12-19T15:15:00Z"
     },
     "Deportivo La Coruña": {
-      "winProb": 0.14079472983390565,
-      "drawProb": 0.1724017100007008,
-      "loseProb": 0.6868035601653935,
+      "winProb": 0.14157889831298348,
+      "drawProb": 0.17336191630161243,
+      "loseProb": 0.6850591853854041,
       "over25Prob": 0.5,
       "isHome": true,
       "opponent": "Real Madrid",
@@ -13097,51 +13097,51 @@
       "winProb": 0.4588383568509381,
       "drawProb": 0.26291564249309957,
       "loseProb": 0.27824600065596244,
-      "over25Prob": 0.5714285714285714,
+      "over25Prob": 0.5681818181818182,
       "isHome": true,
       "opponent": "Real Betis",
       "matchDate": "2026-12-21T20:00:00Z"
     },
     "Real Sociedad": {
-      "winProb": 0.05750316891960659,
-      "drawProb": 0.08360858985390587,
-      "loseProb": 0.8588882412264875,
+      "winProb": 0.06411880020123865,
+      "drawProb": 0.08974203285741547,
+      "loseProb": 0.8461391669413457,
       "over25Prob": 0.5,
       "isHome": false,
       "opponent": "Barcelona",
       "matchDate": "2026-12-19T20:00:00Z"
     },
     "Getafe": {
-      "winProb": 0.4240321852292787,
-      "drawProb": 0.28043023112607246,
-      "loseProb": 0.2955375836446487,
-      "over25Prob": 0.44052863436123346,
+      "winProb": 0.4233560589399604,
+      "drawProb": 0.2845282603914669,
+      "loseProb": 0.29211568066857263,
+      "over25Prob": 0.45248868778280543,
       "isHome": true,
       "opponent": "Levante",
       "matchDate": "2026-12-20T17:30:00Z"
     },
     "Real Madrid": {
-      "winProb": 0.6868035601653935,
-      "drawProb": 0.1724017100007008,
-      "loseProb": 0.14079472983390565,
+      "winProb": 0.6850591853854041,
+      "drawProb": 0.17336191630161243,
+      "loseProb": 0.14157889831298348,
       "over25Prob": 0.5,
       "isHome": false,
       "opponent": "Deportivo La Coruña",
       "matchDate": "2026-12-20T20:00:00Z"
     },
     "CA Osasuna": {
-      "winProb": 0.33401221995926683,
-      "drawProb": 0.25050916496945014,
-      "loseProb": 0.41547861507128314,
+      "winProb": 0.323846908734053,
+      "drawProb": 0.25515210991167814,
+      "loseProb": 0.42100098135426894,
       "over25Prob": 0.5813953488372093,
       "isHome": true,
       "opponent": "Villarreal",
       "matchDate": "2026-12-19T17:30:00Z"
     },
     "Espanyol": {
-      "winProb": 0.26581691772885285,
-      "drawProb": 0.2743916570104287,
-      "loseProb": 0.45979142526071837,
+      "winProb": 0.2720588235294118,
+      "drawProb": 0.2720588235294118,
+      "loseProb": 0.45588235294117646,
       "over25Prob": 0.48780487804878053,
       "isHome": false,
       "opponent": "Valencia",
@@ -13243,7 +13243,7 @@
     "source": "football-data",
     "league": "LaLiga",
     "season": "2025/26",
-    "updatedAt": "2026-12-06T23:41:09.153Z",
+    "updatedAt": "2026-12-07T04:52:34.194Z",
     "players": [
       {
         "id": "37428",
