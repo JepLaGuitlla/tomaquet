@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:41:21.926Z",
+  "updatedAt": "2026-12-18T16:59:19.241Z",
   "players": [
     {
       "id": 11,
@@ -1229,7 +1229,7 @@
         null,
         null,
         null,
-        null
+        -1
       ],
       "clausula": null
     },
@@ -1249,9 +1249,9 @@
       "jForm": [
         3,
         1,
-        null,
         4,
-        4
+        4,
+        2
       ],
       "clausula": null
     },
@@ -2284,7 +2284,7 @@
         null,
         null,
         null,
-        null
+        2
       ],
       "clausula": null
     },
@@ -3602,8 +3602,8 @@
       "jForm": [
         4,
         1,
-        null,
         4,
+        3,
         3
       ],
       "clausula": null
@@ -3863,13 +3863,7 @@
       "teamName": "Málaga",
       "teamId": 65,
       "status": "ok",
-      "jForm": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
+      "jForm": [],
       "clausula": null
     },
     {
@@ -5648,9 +5642,9 @@
       "jForm": [
         2,
         3,
-        null,
         3,
-        3
+        3,
+        null
       ],
       "clausula": null
     },
@@ -6177,8 +6171,8 @@
         null,
         null,
         null,
-        null,
-        3
+        3,
+        11
       ],
       "clausula": null
     },
@@ -7650,9 +7644,9 @@
       "jForm": [
         2,
         3,
-        null,
         14,
-        2
+        2,
+        4
       ],
       "clausula": null
     },
@@ -7740,7 +7734,7 @@
         null,
         null,
         null,
-        null
+        -4
       ],
       "clausula": null
     },
@@ -8156,8 +8150,8 @@
       "jForm": [
         null,
         1,
-        null,
         -1,
+        3,
         3
       ],
       "clausula": null
@@ -9872,9 +9866,9 @@
       "jForm": [
         2,
         null,
-        null,
         4,
-        3
+        3,
+        4
       ],
       "clausula": null
     },
@@ -9896,7 +9890,7 @@
         null,
         null,
         null,
-        null
+        3
       ],
       "clausula": null
     },
@@ -9960,8 +9954,8 @@
       "jForm": [
         2,
         2,
-        null,
         0,
+        null,
         null
       ],
       "clausula": null
@@ -9983,8 +9977,8 @@
         null,
         null,
         null,
-        null,
-        1
+        1,
+        -1
       ],
       "clausula": null
     },
@@ -10004,9 +9998,9 @@
       "jForm": [
         -2,
         -2,
-        null,
         3,
-        1
+        1,
+        3
       ],
       "clausula": null
     },
@@ -10378,9 +10372,9 @@
       "jForm": [
         null,
         0,
-        null,
         3,
-        1
+        1,
+        3
       ],
       "clausula": null
     },
@@ -10400,9 +10394,9 @@
       "jForm": [
         3,
         -1,
-        null,
         3,
-        2
+        2,
+        5
       ],
       "clausula": null
     },
@@ -10422,9 +10416,9 @@
       "jForm": [
         null,
         -3,
-        null,
         5,
-        6
+        6,
+        null
       ],
       "clausula": null
     },
@@ -10444,9 +10438,9 @@
       "jForm": [
         -2,
         -1,
-        null,
         2,
-        6
+        6,
+        null
       ],
       "clausula": null
     },
@@ -10466,9 +10460,9 @@
       "jForm": [
         1,
         2,
-        null,
         -1,
-        3
+        3,
+        4
       ],
       "clausula": null
     },
@@ -10488,9 +10482,9 @@
       "jForm": [
         2,
         0,
-        null,
         1,
-        3
+        3,
+        null
       ],
       "clausula": null
     },
@@ -10510,9 +10504,9 @@
       "jForm": [
         3,
         5,
-        null,
         2,
-        3
+        3,
+        2
       ],
       "clausula": null
     },
@@ -12006,8 +12000,8 @@
       "jForm": [
         2,
         8,
-        null,
         9,
+        null,
         null
       ],
       "clausula": null
@@ -12180,11 +12174,7 @@
       "teamId": 65,
       "status": "ok",
       "jForm": [
-        null,
-        null,
-        null,
-        null,
-        null
+        2
       ],
       "clausula": null
     },
@@ -13582,82 +13572,82 @@
   },
   "news": [
     {
-      "title": "Julián Alvarez sigue sin entrenar con el grupo; Grimaldo, disponible",
-      "link": "https://www.jornadaperfecta.com/blog/julian-alvarez-estado-atleti-j17/",
-      "date": "Fri, 18 Dec 2026 10:48:39 +0000",
-      "img": "https://cdn.biwenger.com/i/t/2.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Iván Romero no entrena con el grupo, ¿preocupa su estado?",
-      "link": "https://www.jornadaperfecta.com/blog/ivan-romero-estado-levante-j17/",
-      "date": "Fri, 18 Dec 2026 10:21:00 +0000",
-      "img": "https://cdn.biwenger.com/i/t/10.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Pedri sigue con el grupo y apunta a la J17: ¿lo alineamos en Fantasy?",
-      "link": "https://www.jornadaperfecta.com/blog/pedri-vuelta-j17/",
-      "date": "Fri, 18 Dec 2026 10:15:36 +0000",
-      "img": "https://cdn.biwenger.com/i/t/3.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Endrick pide salir del Real Madrid, ¿se quedará en LaLiga?",
-      "link": "https://www.jornadaperfecta.com/blog/endrick-salida-real-madrid/",
-      "date": "Fri, 18 Dec 2026 10:08:47 +0000",
+      "title": "¡5 mayores riesgos fantasy para la jornada 17 de LaLiga!",
+      "link": "https://www.jornadaperfecta.com/blog/5-riesgos-fantasy-j17-26-27/",
+      "date": "Fri, 18 Dec 2026 16:55:58 +0000",
       "img": "https://cdn.biwenger.com/i/t/15.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Isaac Romero y Marcao repiten entrenamiento con el grupo",
-      "link": "https://www.jornadaperfecta.com/blog/isaac-romero-estado-sevilla-j17/",
-      "date": "Fri, 18 Dec 2026 10:01:02 +0000",
-      "img": "https://cdn.biwenger.com/i/t/17.png",
+      "title": "Fornals no entrena con el grupo, ¿alineamos en la Jornada 17?",
+      "link": "https://www.jornadaperfecta.com/blog/fornals-estado-j17/",
+      "date": "Fri, 18 Dec 2026 16:31:20 +0000",
+      "img": "https://cdn.biwenger.com/i/t/87.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Sarabia, sobre Urko, Javi Puado y el lanzador de penaltis",
-      "link": "https://www.jornadaperfecta.com/blog/sarabia-previa-valencia-espanyol-j17-26-27/",
-      "date": "Fri, 18 Dec 2026 09:47:44 +0000",
-      "img": "https://cdn.biwenger.com/i/t/7.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Akieme, muy cerca de convertirse en el primer fichaje invernal del Málaga",
-      "link": "https://www.jornadaperfecta.com/blog/akieme-fichaje-invernal-malaga/",
-      "date": "Fri, 18 Dec 2026 09:34:30 +0000",
+      "title": "Fantasy Clan: los mejores concursos de la jornada 17, ¿cuál elegir?",
+      "link": "https://www.jornadaperfecta.com/blog/fantasy-clan-concursos-j17/",
+      "date": "Fri, 18 Dec 2026 16:02:35 +0000",
       "img": "",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "El All In de Victorius para la Jornada 17 de LaLiga",
-      "link": "https://www.jornadaperfecta.com/blog/all-in-fantasy-j17-26-27/",
-      "date": "Fri, 18 Dec 2026 08:42:42 +0000",
-      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/09/kike-salas-sevilla-fc-fantasy-1024x682.webp",
+      "title": "Quique sigue con la duda de Boyé y confirma la baja de Guevara",
+      "link": "https://www.jornadaperfecta.com/blog/quique-previa-alaves-elche-j17-26-27/",
+      "date": "Fri, 18 Dec 2026 14:17:16 +0000",
+      "img": "https://cdn.biwenger.com/i/t/91.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Conecta 5 de Sportium: 5 preguntas para ganar hasta 5€ con el Deportivo vs Real Madrid",
-      "link": "https://www.jornadaperfecta.com/blog/sportium-conecta-5-deportivo-vs-real-madrid/",
-      "date": "Fri, 18 Dec 2026 07:13:53 +0000",
-      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/12/sportium-conecta-5-deportivo-vs-real-madrid.webp",
+      "title": "Matarazzo recupera a Soler y Guedes, pero pierde a Ochieng",
+      "link": "https://www.jornadaperfecta.com/blog/matarazzo-previa-barcelona-real-sociedad-j17-26-27/",
+      "date": "Fri, 18 Dec 2026 13:56:55 +0000",
+      "img": "https://cdn.biwenger.com/i/t/13.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Cinco noticias fantasy para antes de irte a dormir",
-      "link": "https://www.jornadaperfecta.com/blog/noticias-fantasy-17-12-26/",
-      "date": "Thu, 17 Dec 2026 22:00:35 +0000",
-      "img": "https://cdn.biwenger.com/i/t/3.png",
+      "title": "Movistar Plus+ amplía su Promo Flash: disfruta de un mes de cine, series y deporte por solo 1 euro",
+      "link": "https://www.jornadaperfecta.com/blog/movistar-plus-promo-flash-1-euro/",
+      "date": "Fri, 18 Dec 2026 13:54:49 +0000",
+      "img": "",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Beñat confirma la lesión de Lejeune: tiempo de baja y recomendación fantasy",
+      "link": "https://www.jornadaperfecta.com/blog/lejeune-lesion-muscular/",
+      "date": "Fri, 18 Dec 2026 13:41:54 +0000",
+      "img": "https://cdn.biwenger.com/i/t/70.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "José Alberto habla de André Almeida y el posible once",
+      "link": "https://www.jornadaperfecta.com/blog/jose-alberto-previa-sevilla-racing-j17-26-27/",
+      "date": "Fri, 18 Dec 2026 13:20:42 +0000",
+      "img": "https://cdn.biwenger.com/i/t/17.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Aguirre, sobre Danjuma, Javi Guerra, Pepelu y Ugrinic",
+      "link": "https://www.jornadaperfecta.com/blog/aguirre-previa-valencia-espanyol-j17-26-27/",
+      "date": "Fri, 18 Dec 2026 13:02:23 +0000",
+      "img": "https://cdn.biwenger.com/i/t/18.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Locura en bwin con las increíbles cuotas para el partidazo Celta vs Atlético de Madrid",
+      "link": "https://www.jornadaperfecta.com/blog/bwin-cuotas-celta-atletico-superpartido/",
+      "date": "Fri, 18 Dec 2026 12:48:39 +0000",
+      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/12/super-cuotas-bwin-celta-vs-atletico-de-madrid.webp",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     }
@@ -13666,7 +13656,7 @@
     "source": "football-data",
     "league": "LaLiga",
     "season": "2025/26",
-    "updatedAt": "2026-12-18T11:41:21.698Z",
+    "updatedAt": "2026-12-18T16:59:19.240Z",
     "players": [
       {
         "id": "37428",
