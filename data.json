@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:08:13.192Z",
+  "updatedAt": "2026-12-19T16:08:22.477Z",
   "players": [
     {
       "id": 11,
@@ -249,19 +249,19 @@
       "name": "Sergio Canales",
       "position": 3,
       "price": 4740000,
-      "points": 74,
+      "points": 77,
       "trend": 40000,
       "playedHome": 8,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
         3,
-        15,
         3,
-        8,
-        4
+        15,
+        null,
+        3
       ],
       "clausula": null
     },
@@ -1481,19 +1481,19 @@
       "name": "Aarón Martín",
       "position": 2,
       "price": 180000,
-      "points": 12,
+      "points": 13,
       "trend": 0,
       "playedHome": 3,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        1,
         3,
         4,
         null,
-        null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -1528,16 +1528,16 @@
       "points": 22,
       "trend": 0,
       "playedHome": 5,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
         0,
+        0,
         2,
-        3,
         null,
-        null
+        3
       ],
       "clausula": null
     },
@@ -2074,19 +2074,19 @@
       "name": "Guridi",
       "position": 3,
       "price": 880000,
-      "points": 37,
+      "points": 45,
       "trend": 0,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 6,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        8,
         3,
         null,
-        4,
-        5,
-        null
+        null,
+        4
       ],
       "clausula": null
     },
@@ -2470,19 +2470,19 @@
       "name": "Iván Martín",
       "position": 3,
       "price": 2130000,
-      "points": 60,
+      "points": 65,
       "trend": -20000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        5,
         3,
         4,
-        6,
-        4,
-        1
+        null,
+        6
       ],
       "clausula": null
     },
@@ -3570,19 +3570,19 @@
       "name": "Iñigo Vicente",
       "position": 4,
       "price": 7190000,
-      "points": 101,
+      "points": 105,
       "trend": 80000,
       "playedHome": 8,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        4,
         10,
         6,
-        8,
-        11,
-        3
+        null,
+        8
       ],
       "clausula": null
     },
@@ -3680,19 +3680,19 @@
       "name": "Agirrezabala",
       "position": 1,
       "price": 2670000,
-      "points": 68,
+      "points": 74,
       "trend": 30000,
       "playedHome": 8,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
         6,
-        4,
         6,
-        0,
-        9
+        4,
+        null,
+        6
       ],
       "clausula": null
     },
@@ -4180,19 +4180,19 @@
       "name": "Luis García",
       "position": 5,
       "price": 970000,
-      "points": 26,
+      "points": 29,
       "trend": 10000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 8,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
-        1,
-        3,
         3,
         1,
-        1
+        3,
+        null,
+        3
       ],
       "clausula": null
     },
@@ -4378,19 +4378,19 @@
       "name": "Juan Iglesias",
       "position": 2,
       "price": 4850000,
-      "points": 86,
+      "points": 94,
       "trend": 30000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 8,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        8,
         5,
         7,
-        7,
-        5,
-        6
+        null,
+        7
       ],
       "clausula": null
     },
@@ -4412,7 +4412,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -5148,15 +5148,15 @@
       "name": "Manu Bueno",
       "position": 3,
       "price": 280000,
-      "points": 20,
+      "points": 22,
       "trend": 0,
-      "playedHome": 2,
+      "playedHome": 3,
       "playedAway": 3,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
-        null,
+        2,
         null,
         null,
         null,
@@ -5456,19 +5456,19 @@
       "name": "Almeida",
       "position": 3,
       "price": 900000,
-      "points": 32,
+      "points": 35,
       "trend": 20000,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        3,
         4,
         4,
-        6,
-        2,
-        4
+        null,
+        6
       ],
       "clausula": null
     },
@@ -5610,19 +5610,19 @@
       "name": "Kike Salas",
       "position": 2,
       "price": 6890000,
-      "points": 85,
+      "points": 95,
       "trend": 70000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 7,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        10,
         6,
         5,
-        4,
-        17,
-        6
+        null,
+        4
       ],
       "clausula": null
     },
@@ -6468,19 +6468,19 @@
       "name": "Agoumé",
       "position": 3,
       "price": 4500000,
-      "points": 84,
+      "points": 91,
       "trend": 20000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 8,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        7,
         5,
         7,
-        7,
-        4,
-        5
+        null,
+        7
       ],
       "clausula": null
     },
@@ -6490,19 +6490,19 @@
       "name": "Isaac Romero",
       "position": 4,
       "price": 2350000,
-      "points": 69,
+      "points": 73,
       "trend": 0,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 6,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        4,
         2,
         9,
-        10,
-        3,
-        2
+        null,
+        10
       ],
       "clausula": null
     },
@@ -6732,19 +6732,19 @@
       "name": "Ejuke",
       "position": 4,
       "price": 2690000,
-      "points": 67,
+      "points": 71,
       "trend": 20000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 6,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        4,
         2,
         9,
-        2,
-        6,
-        5
+        null,
+        2
       ],
       "clausula": null
     },
@@ -6886,19 +6886,19 @@
       "name": "Pedro Felipe",
       "position": 2,
       "price": 880000,
-      "points": 26,
+      "points": 28,
       "trend": 10000,
       "playedHome": 6,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
-        4,
-        4,
         2,
-        5,
-        5
+        4,
+        4,
+        null,
+        2
       ],
       "clausula": null
     },
@@ -7048,11 +7048,11 @@
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        null,
         1,
         10,
-        4,
-        2,
-        null
+        null,
+        4
       ],
       "clausula": null
     },
@@ -7533,10 +7533,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         4,
-        3,
-        4,
-        6
+        null,
+        3
       ],
       "clausula": null
     },
@@ -7590,19 +7590,19 @@
       "name": "Rubén Vargas",
       "position": 4,
       "price": 3730000,
-      "points": 40,
+      "points": 50,
       "trend": 70000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 4,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        10,
         5,
         17,
-        10,
-        0,
-        2
+        null,
+        10
       ],
       "clausula": null
     },
@@ -7666,9 +7666,9 @@
       "jForm": [
         null,
         null,
-        17,
-        5,
-        7
+        null,
+        null,
+        17
       ],
       "clausula": null
     },
@@ -8206,19 +8206,19 @@
       "name": "Kochorashvili",
       "position": 3,
       "price": 1370000,
-      "points": 41,
+      "points": 53,
       "trend": 40000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 6,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        12,
         3,
         8,
-        2,
-        6,
-        null
+        null,
+        2
       ],
       "clausula": null
     },
@@ -8382,19 +8382,19 @@
       "name": "Castrín",
       "position": 2,
       "price": 2250000,
-      "points": 61,
+      "points": 67,
       "trend": 60000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 8,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        6,
         8,
         5,
-        2,
-        6,
-        4
+        null,
+        2
       ],
       "clausula": null
     },
@@ -8470,19 +8470,19 @@
       "name": "Suazo",
       "position": 2,
       "price": 4000000,
-      "points": 78,
+      "points": 86,
       "trend": 40000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 8,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        8,
         6,
         14,
-        4,
-        6,
-        8
+        null,
+        4
       ],
       "clausula": null
     },
@@ -8668,19 +8668,19 @@
       "name": "Odysseas",
       "position": 1,
       "price": 1930000,
-      "points": 53,
+      "points": 60,
       "trend": 20000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 8,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        7,
         4,
         2,
-        2,
-        4,
-        4
+        null,
+        2
       ],
       "clausula": null
     },
@@ -9438,19 +9438,19 @@
       "name": "Iker Luque",
       "position": 4,
       "price": 2910000,
-      "points": 50,
+      "points": 52,
       "trend": 50000,
       "playedHome": 5,
-      "playedAway": 5,
+      "playedAway": 6,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        2,
         7,
         4,
-        1,
-        8,
-        12
+        null,
+        1
       ],
       "clausula": null
     },
@@ -9469,10 +9469,10 @@
       "status": "ok",
       "jForm": [
         null,
-        2,
-        1,
         null,
-        2
+        2,
+        null,
+        1
       ],
       "clausula": null
     },
@@ -10110,7 +10110,7 @@
         null,
         null,
         null,
-        4
+        null
       ],
       "clausula": null
     },
@@ -10120,17 +10120,17 @@
       "name": "Arana",
       "position": 4,
       "price": 240000,
-      "points": 1,
+      "points": 3,
       "trend": 0,
       "playedHome": 1,
-      "playedAway": 3,
+      "playedAway": 4,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        2,
         null,
         0,
-        null,
         null,
         null
       ],
@@ -10194,11 +10194,11 @@
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        null,
         0,
         null,
         null,
-        null,
-        3
+        null
       ],
       "clausula": null
     },
@@ -10252,19 +10252,19 @@
       "name": "Jorge Salinas",
       "position": 2,
       "price": 1430000,
-      "points": 50,
+      "points": 48,
       "trend": 10000,
       "playedHome": 7,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        -2,
         7,
         3,
-        4,
-        2,
-        3
+        null,
+        4
       ],
       "clausula": null
     },
@@ -10274,18 +10274,18 @@
       "name": "Facundo González",
       "position": 2,
       "price": 460000,
-      "points": 15,
+      "points": 14,
       "trend": 0,
       "playedHome": 3,
-      "playedAway": 4,
+      "playedAway": 5,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        -1,
         3,
         null,
         null,
-        1,
         null
       ],
       "clausula": null
@@ -10802,19 +10802,19 @@
       "name": "Robbie Ure",
       "position": 4,
       "price": 1090000,
-      "points": 44,
+      "points": 52,
       "trend": -20000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 6,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        8,
         null,
         2,
         null,
-        2,
-        2
+        null
       ],
       "clausula": null
     },
@@ -11377,15 +11377,15 @@
       "points": 21,
       "trend": 0,
       "playedHome": 8,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        0,
         1,
         0,
-        3,
-        3,
+        null,
         3
       ],
       "clausula": null
@@ -11462,19 +11462,19 @@
       "name": "Zabiri",
       "position": 4,
       "price": 13450000,
-      "points": 129,
+      "points": 132,
       "trend": 70000,
       "playedHome": 8,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        3,
         12,
         0,
-        11,
-        17,
-        12
+        null,
+        11
       ],
       "clausula": null
     },
@@ -11660,19 +11660,19 @@
       "name": "Prati",
       "position": 3,
       "price": 730000,
-      "points": 36,
+      "points": 38,
       "trend": 0,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        2,
         3,
         2,
-        2,
-        4,
-        7
+        null,
+        2
       ],
       "clausula": null
     },
@@ -11773,16 +11773,16 @@
       "points": 45,
       "trend": -50000,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Racing",
       "teamId": 812,
       "status": "ok",
       "jForm": [
         0,
+        0,
         6,
-        6,
-        8,
-        5
+        null,
+        6
       ],
       "clausula": null
     },
@@ -11836,19 +11836,19 @@
       "name": "Félix Correia",
       "position": 4,
       "price": 5310000,
-      "points": 64,
+      "points": 74,
       "trend": 0,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 6,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        10,
         2,
         4,
-        10,
-        3,
-        8
+        null,
+        10
       ],
       "clausula": null
     },
@@ -11888,10 +11888,10 @@
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        null,
         3,
         5,
-        1,
-        2,
+        null,
         1
       ],
       "clausula": null
@@ -12012,19 +12012,19 @@
       "name": "Fofana",
       "position": 3,
       "price": 6590000,
-      "points": 82,
+      "points": 90,
       "trend": 40000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 7,
       "teamName": "Sevilla",
       "teamId": 17,
       "status": "ok",
       "jForm": [
+        8,
         3,
         11,
-        11,
-        3,
-        2
+        null,
+        11
       ],
       "clausula": null
     },
@@ -12192,8 +12192,10 @@
       "teamId": 812,
       "status": "ok",
       "jForm": [
+        null,
         0,
         5,
+        null,
         3
       ],
       "clausula": null
@@ -12349,15 +12351,15 @@
           "tla": "SEV",
           "crest": "https://crests.football-data.org/559.png"
         },
-        "playedGames": 16,
+        "playedGames": 17,
         "form": null,
-        "won": 7,
+        "won": 8,
         "draw": 5,
         "lost": 4,
-        "points": 26,
-        "goalsFor": 28,
+        "points": 29,
+        "goalsFor": 32,
         "goalsAgainst": 23,
-        "goalDifference": 5
+        "goalDifference": 9
       },
       {
         "position": 6,
@@ -12438,24 +12440,43 @@
       {
         "position": 10,
         "team": {
+          "id": 80,
+          "name": "RCD Espanyol de Barcelona",
+          "shortName": "Espanyol",
+          "tla": "ESP",
+          "crest": "https://crests.football-data.org/80.png"
+        },
+        "playedGames": 17,
+        "form": null,
+        "won": 5,
+        "draw": 6,
+        "lost": 6,
+        "points": 21,
+        "goalsFor": 18,
+        "goalsAgainst": 17,
+        "goalDifference": 1
+      },
+      {
+        "position": 11,
+        "team": {
           "id": 5335,
           "name": "Real Racing Club de Santander",
           "shortName": "Santander",
           "tla": "SAN",
           "crest": "https://crests.football-data.org/5335.png"
         },
-        "playedGames": 16,
+        "playedGames": 17,
         "form": null,
         "won": 6,
         "draw": 3,
-        "lost": 7,
+        "lost": 8,
         "points": 21,
         "goalsFor": 25,
-        "goalsAgainst": 36,
-        "goalDifference": -11
+        "goalsAgainst": 40,
+        "goalDifference": -15
       },
       {
-        "position": 11,
+        "position": 12,
         "team": {
           "id": 560,
           "name": "RC Deportivo La Coruña",
@@ -12474,7 +12495,7 @@
         "goalDifference": -4
       },
       {
-        "position": 12,
+        "position": 13,
         "team": {
           "id": 79,
           "name": "CA Osasuna",
@@ -12491,25 +12512,6 @@
         "goalsFor": 16,
         "goalsAgainst": 29,
         "goalDifference": -13
-      },
-      {
-        "position": 13,
-        "team": {
-          "id": 80,
-          "name": "RCD Espanyol de Barcelona",
-          "shortName": "Espanyol",
-          "tla": "ESP",
-          "crest": "https://crests.football-data.org/80.png"
-        },
-        "playedGames": 16,
-        "form": null,
-        "won": 4,
-        "draw": 6,
-        "lost": 6,
-        "points": 18,
-        "goalsFor": 17,
-        "goalsAgainst": 17,
-        "goalDifference": 0
       },
       {
         "position": 14,
@@ -12539,15 +12541,15 @@
           "tla": "VAL",
           "crest": "https://crests.football-data.org/95.png"
         },
-        "playedGames": 16,
+        "playedGames": 17,
         "form": null,
         "won": 4,
         "draw": 5,
-        "lost": 7,
+        "lost": 8,
         "points": 17,
         "goalsFor": 15,
-        "goalsAgainst": 23,
-        "goalDifference": -8
+        "goalsAgainst": 24,
+        "goalDifference": -9
       },
       {
         "position": 16,
@@ -12869,13 +12871,13 @@
       },
       "559": {
         "results": [
+          "W",
           "D",
           "W",
           "W",
-          "D",
           "D"
         ],
-        "gf": 11,
+        "gf": 15,
         "ga": 4,
         "crest": "https://crests.football-data.org/559.png",
         "name": "Sevilla FC"
@@ -12895,53 +12897,19 @@
       },
       "5335": {
         "results": [
+          "L",
           "D",
           "L",
           "W",
-          "W",
           "W"
         ],
-        "gf": 10,
-        "ga": 7,
+        "gf": 8,
+        "ga": 10,
         "crest": "https://crests.football-data.org/5335.png",
         "name": "Real Racing Club de Santander"
       }
     },
     "nextMatches": [
-      {
-        "id": 564797,
-        "matchday": 17,
-        "date": "2026-12-19T13:00:00Z",
-        "home": {
-          "id": 559,
-          "name": "Sevilla FC",
-          "short": "Sevilla FC",
-          "crest": "https://crests.football-data.org/559.png"
-        },
-        "away": {
-          "id": 5335,
-          "name": "Real Racing Club de Santander",
-          "short": "Santander",
-          "crest": "https://crests.football-data.org/5335.png"
-        }
-      },
-      {
-        "id": 564791,
-        "matchday": 17,
-        "date": "2026-12-19T15:15:00Z",
-        "home": {
-          "id": 95,
-          "name": "Valencia CF",
-          "short": "Valencia",
-          "crest": "https://crests.football-data.org/95.png"
-        },
-        "away": {
-          "id": 80,
-          "name": "RCD Espanyol de Barcelona",
-          "short": "Espanyol",
-          "crest": "https://crests.football-data.org/80.png"
-        }
-      },
       {
         "id": 564792,
         "matchday": 17,
@@ -13251,6 +13219,23 @@
     ],
     "recentResults": [
       {
+        "date": "2026-12-19T13:00:00Z",
+        "home": {
+          "name": "Sevilla FC",
+          "short": "Sevilla FC",
+          "crest": "https://crests.football-data.org/559.png"
+        },
+        "away": {
+          "name": "Real Racing Club de Santander",
+          "short": "Santander",
+          "crest": "https://crests.football-data.org/5335.png"
+        },
+        "score": {
+          "home": 4,
+          "away": 0
+        }
+      },
+      {
         "date": "2026-12-14T20:00:00Z",
         "home": {
           "name": "RCD Espanyol de Barcelona",
@@ -13368,45 +13353,10 @@
           "home": 0,
           "away": 6
         }
-      },
-      {
-        "date": "2026-12-12T15:15:00Z",
-        "home": {
-          "name": "Villarreal CF",
-          "short": "Villarreal",
-          "crest": "https://crests.football-data.org/94.png"
-        },
-        "away": {
-          "name": "Rayo Vallecano de Madrid",
-          "short": "Rayo Vallecano",
-          "crest": "https://crests.football-data.org/87.png"
-        },
-        "score": {
-          "home": 2,
-          "away": 0
-        }
       }
     ]
   },
   "odds": {
-    "Sevilla": {
-      "winProb": 0.25936656350826365,
-      "drawProb": 0.2527161388029236,
-      "loseProb": 0.48791729768881287,
-      "over25Prob": 0.5780346820809249,
-      "isHome": false,
-      "opponent": "Villarreal",
-      "matchDate": "2027-01-03T13:00:00Z"
-    },
-    "Real Racing Club de Santander": {
-      "winProb": 0.23232323232323232,
-      "drawProb": 0.23232323232323232,
-      "loseProb": 0.5353535353535354,
-      "over25Prob": 0.6451612903225806,
-      "isHome": true,
-      "opponent": "Athletic Bilbao",
-      "matchDate": "2027-01-03T17:30:00Z"
-    },
     "Valencia": {
       "winProb": 0.35400124231969526,
       "drawProb": 0.27878851378151637,
@@ -13420,7 +13370,7 @@
       "winProb": 0.10238008476115376,
       "drawProb": 0.1473536452334447,
       "loseProb": 0.7502662700054016,
-      "over25Prob": 0.78125,
+      "over25Prob": 0.7874015748031495,
       "isHome": true,
       "opponent": "Barcelona",
       "matchDate": "2027-01-02T20:00:00Z"
@@ -13447,7 +13397,7 @@
       "winProb": 0.7502662700054016,
       "drawProb": 0.1473536452334447,
       "loseProb": 0.10238008476115376,
-      "over25Prob": 0.78125,
+      "over25Prob": 0.7874015748031495,
       "isHome": false,
       "opponent": "Espanyol",
       "matchDate": "2027-01-02T20:00:00Z"
@@ -13568,86 +13518,104 @@
       "isHome": true,
       "opponent": "Alavés",
       "matchDate": "2027-01-04T20:00:00Z"
+    },
+    "Sevilla": {
+      "winProb": 0.25936656350826365,
+      "drawProb": 0.2527161388029236,
+      "loseProb": 0.48791729768881287,
+      "over25Prob": 0.5780346820809249,
+      "isHome": false,
+      "opponent": "Villarreal",
+      "matchDate": "2027-01-03T13:00:00Z"
+    },
+    "Real Racing Club de Santander": {
+      "winProb": 0.23232323232323232,
+      "drawProb": 0.23232323232323232,
+      "loseProb": 0.5353535353535354,
+      "over25Prob": 0.6451612903225806,
+      "isHome": true,
+      "opponent": "Athletic Bilbao",
+      "matchDate": "2027-01-03T17:30:00Z"
     }
   },
   "news": [
     {
-      "title": "Julián Alvarez se prueba sobre el césped, pero no está para jugar",
-      "link": "https://www.jornadaperfecta.com/blog/julian-alvarez-estado-atleti-j17/",
-      "date": "Sat, 19 Dec 2026 10:30:39 +0000",
-      "img": "https://cdn.biwenger.com/i/t/2.png",
+      "title": "Lucas Boyé entrena con el grupo, ¿disponible?",
+      "link": "https://www.jornadaperfecta.com/blog/lucas-boye-estado-j17/",
+      "date": "Sat, 19 Dec 2026 13:45:48 +0000",
+      "img": "https://cdn.biwenger.com/i/t/91.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
       "title": "Movistar Plus+ amplía su Promo Flash: disfruta de un mes de cine, series y deporte por solo 1 euro",
       "link": "https://www.jornadaperfecta.com/blog/movistar-plus-promo-flash-1-euro/",
-      "date": "Sat, 19 Dec 2026 10:25:49 +0000",
+      "date": "Sat, 19 Dec 2026 13:16:49 +0000",
       "img": "",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Lesionados que podrían llegar a la jornada 17 y descartados",
-      "link": "https://www.jornadaperfecta.com/blog/lesionados-j17-26-27/",
-      "date": "Sat, 19 Dec 2026 10:15:30 +0000",
-      "img": "https://cdn.biwenger.com/i/t/2.png",
+      "title": "Giráldez confirma que Borja Iglesias es baja para la jornada 17",
+      "link": "https://www.jornadaperfecta.com/blog/giraldez-previa-celta-atletico-j17-26-27/",
+      "date": "Sat, 19 Dec 2026 12:57:43 +0000",
+      "img": "https://cdn.biwenger.com/i/t/5.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Hidalgo desvela varios jugadores con molestias",
-      "link": "https://www.jornadaperfecta.com/blog/hidalgo-previa-deportivo-real-madrid-j17-26-27/",
-      "date": "Sat, 19 Dec 2026 10:09:48 +0000",
-      "img": "https://cdn.biwenger.com/i/t/6.png",
+      "title": "Paco López, sobre las bajas, la visita a Vallecas y un nuevo Málaga",
+      "link": "https://www.jornadaperfecta.com/blog/paco-lopez-previa-rayo-malaga-j17-26-27/",
+      "date": "Sat, 19 Dec 2026 12:51:31 +0000",
+      "img": "https://cdn.biwenger.com/i/t/65.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Onces en prensa del Sevilla &#8211; Racing",
-      "link": "https://www.jornadaperfecta.com/blog/onces-prensa-sevilla-racing/",
-      "date": "Sat, 19 Dec 2026 09:45:34 +0000",
-      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/12/previa-fantasy-sevilla-racing-jornada-17-26-27.webp",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Mourinho, sobre Endrick: »Si antes la puerta estaba cerrada, ahora más aún»",
-      "link": "https://www.jornadaperfecta.com/blog/mourinho-previa-deportivo-real-madrid-j17-26-27/",
-      "date": "Sat, 19 Dec 2026 09:30:44 +0000",
-      "img": "https://cdn.biwenger.com/i/t/15.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Onces en prensa del Barcelona &#8211; Real Sociedad",
-      "link": "https://www.jornadaperfecta.com/blog/onces-prensa-barcelona-real-sociedad/",
-      "date": "Sat, 19 Dec 2026 09:07:23 +0000",
-      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/12/previa-fantasy-barcelona-real-sociedad-jornada-17-26-27.webp",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Apuesta en LaLiga con Luckia y consigue un bono deportivo de 10€",
-      "link": "https://www.jornadaperfecta.com/blog/luckia-laliga-jornada-17-promocion/",
-      "date": "Sat, 19 Dec 2026 07:00:01 +0000",
-      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/12/luckia-laliga.webp",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Cinco noticias fantasy para antes de irte a dormir",
-      "link": "https://www.jornadaperfecta.com/blog/noticias-fantasy-18-12-26/",
-      "date": "Fri, 18 Dec 2026 22:00:20 +0000",
+      "title": "Pedri y Xavi Espart reciben el alta médica y entran en la convocatoria",
+      "link": "https://www.jornadaperfecta.com/blog/pedri-xavi-espart-alta-medica-barcelona/",
+      "date": "Sat, 19 Dec 2026 12:44:30 +0000",
       "img": "https://cdn.biwenger.com/i/t/3.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Fornals no entrena con el grupo, ¿alineamos en la Jornada 17?",
-      "link": "https://www.jornadaperfecta.com/blog/fornals-estado-j17/",
-      "date": "Fri, 18 Dec 2026 16:31:20 +0000",
-      "img": "https://cdn.biwenger.com/i/t/87.png",
+      "title": "Iván Romero se recupera y entra en la convocatoria del Levante",
+      "link": "https://www.jornadaperfecta.com/blog/ivan-romero-estado-levante-j17/",
+      "date": "Sat, 19 Dec 2026 12:40:00 +0000",
+      "img": "https://cdn.biwenger.com/i/t/10.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Simeone, sobre el Cuti Romero y la baja de Julián",
+      "link": "https://www.jornadaperfecta.com/blog/simeone-previa-celta-atletico-j17-26-27/",
+      "date": "Sat, 19 Dec 2026 12:30:14 +0000",
+      "img": "https://cdn.biwenger.com/i/t/2.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Bordalás, sobre la posible vuelta de Arambarri y las dudas de Terrats, Djené y Carvajal",
+      "link": "https://www.jornadaperfecta.com/blog/bordalas-previa-getafe-levante-j17-26-27/",
+      "date": "Sat, 19 Dec 2026 12:24:25 +0000",
+      "img": "https://cdn.biwenger.com/i/t/8.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Aimar Oroz, con unas décimas de fiebre: ¿alineamos en fantasy?",
+      "link": "https://www.jornadaperfecta.com/blog/aimar-oroz-alinear-j17-fantasy/",
+      "date": "Sat, 19 Dec 2026 12:05:23 +0000",
+      "img": "https://cdn.biwenger.com/i/t/93.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "¡Belocian, titular en el lateral izquierdo del Racing!",
+      "link": "https://www.jornadaperfecta.com/blog/once-racing-j17-26-27/",
+      "date": "Sat, 19 Dec 2026 11:56:06 +0000",
+      "img": "https://cdn.biwenger.com/i/t/812.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     }
@@ -13656,7 +13624,7 @@
     "source": "football-data",
     "league": "LaLiga",
     "season": "2025/26",
-    "updatedAt": "2026-12-19T11:08:12.893Z",
+    "updatedAt": "2026-12-19T16:08:21.803Z",
     "players": [
       {
         "id": "37428",
@@ -13688,11 +13656,11 @@
         "team": "Real Racing Club de Santander",
         "position": "",
         "nationality": "Morocco",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 13,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 111
+        "minutesPerGoal": 118
       },
       {
         "id": "202283",
@@ -13736,11 +13704,11 @@
         "team": "RCD Espanyol de Barcelona",
         "position": "",
         "nationality": "Spain",
-        "appearances": 16,
-        "goals": 8,
+        "appearances": 17,
+        "goals": 9,
         "assists": 1,
         "penalties": 0,
-        "minutesPerGoal": 180
+        "minutesPerGoal": 170
       },
       {
         "id": "16739",
@@ -13868,11 +13836,11 @@
         "team": "Sevilla FC",
         "position": "",
         "nationality": "Spain",
-        "appearances": 15,
+        "appearances": 16,
         "goals": 5,
         "assists": 2,
         "penalties": 0,
-        "minutesPerGoal": 270
+        "minutesPerGoal": 288
       },
       {
         "id": "125010",
@@ -14091,6 +14059,18 @@
         "minutesPerGoal": 315
       },
       {
+        "id": "31913",
+        "name": "Ruben Vargas",
+        "team": "Sevilla FC",
+        "position": "",
+        "nationality": "Switzerland",
+        "appearances": 11,
+        "goals": 4,
+        "assists": 0,
+        "penalties": 0,
+        "minutesPerGoal": 248
+      },
+      {
         "id": "8412",
         "name": "Nicolas Pépé",
         "team": "Villarreal CF",
@@ -14168,11 +14148,11 @@
         "team": "Valencia CF",
         "position": "",
         "nationality": "Nigeria",
-        "appearances": 9,
+        "appearances": 10,
         "goals": 3,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 270
+        "minutesPerGoal": 300
       },
       {
         "id": "157135",
@@ -14204,11 +14184,11 @@
         "team": "Real Racing Club de Santander",
         "position": "",
         "nationality": "Spain",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 3,
         "assists": 1,
         "penalties": 1,
-        "minutesPerGoal": 480
+        "minutesPerGoal": 510
       },
       {
         "id": "152458",
@@ -14276,11 +14256,11 @@
         "team": "Sevilla FC",
         "position": "",
         "nationality": "France",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 3,
-        "assists": 3,
+        "assists": 4,
         "penalties": 0,
-        "minutesPerGoal": 390
+        "minutesPerGoal": 420
       },
       {
         "id": "7848",
@@ -14324,11 +14304,11 @@
         "team": "Sevilla FC",
         "position": "",
         "nationality": "Portugal",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 3,
         "assists": 3,
         "penalties": 0,
-        "minutesPerGoal": 390
+        "minutesPerGoal": 420
       },
       {
         "id": "288836",
@@ -14343,28 +14323,16 @@
         "minutesPerGoal": 480
       },
       {
-        "id": "31913",
-        "name": "Ruben Vargas",
-        "team": "Sevilla FC",
-        "position": "",
-        "nationality": "Switzerland",
-        "appearances": 10,
-        "goals": 3,
-        "assists": 0,
-        "penalties": 0,
-        "minutesPerGoal": 300
-      },
-      {
         "id": "9870",
         "name": "Arnaut Danjuma",
         "team": "Valencia CF",
         "position": "",
         "nationality": "Netherlands",
-        "appearances": 15,
+        "appearances": 16,
         "goals": 3,
         "assists": 1,
         "penalties": 0,
-        "minutesPerGoal": 450
+        "minutesPerGoal": 480
       },
       {
         "id": "212769",
@@ -14607,6 +14575,18 @@
         "minutesPerGoal": 720
       },
       {
+        "id": "187311",
+        "name": "Robbie Ure",
+        "team": "Sevilla FC",
+        "position": "",
+        "nationality": "Scotland",
+        "appearances": 17,
+        "goals": 2,
+        "assists": 2,
+        "penalties": 0,
+        "minutesPerGoal": 765
+      },
+      {
         "id": "206721",
         "name": "Dani Requena",
         "team": "Levante UD",
@@ -14648,11 +14628,11 @@
         "team": "Valencia CF",
         "position": "",
         "nationality": "Spain",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 2,
         "assists": 0,
         "penalties": 2,
-        "minutesPerGoal": 720
+        "minutesPerGoal": 765
       },
       {
         "id": "98571",
@@ -14672,11 +14652,11 @@
         "team": "Sevilla FC",
         "position": "",
         "nationality": "Spain",
-        "appearances": 14,
+        "appearances": 15,
         "goals": 2,
         "assists": 1,
         "penalties": 0,
-        "minutesPerGoal": 630
+        "minutesPerGoal": 675
       },
       {
         "id": "113175",
@@ -14756,11 +14736,11 @@
         "team": "Sevilla FC",
         "position": "",
         "nationality": "Spain",
-        "appearances": 14,
+        "appearances": 15,
         "goals": 1,
-        "assists": 0,
+        "assists": 1,
         "penalties": 1,
-        "minutesPerGoal": 1260
+        "minutesPerGoal": 1350
       },
       {
         "id": "32679",
@@ -14792,11 +14772,11 @@
         "team": "RCD Espanyol de Barcelona",
         "position": "",
         "nationality": "England",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 1,
         "assists": 1,
         "penalties": 0,
-        "minutesPerGoal": 1440
+        "minutesPerGoal": 1530
       },
       {
         "id": "159647",
@@ -14828,11 +14808,11 @@
         "team": "Sevilla FC",
         "position": "",
         "nationality": "Nigeria",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 1,
-        "assists": 2,
+        "assists": 3,
         "penalties": 0,
-        "minutesPerGoal": 1440
+        "minutesPerGoal": 1530
       },
       {
         "id": "220538",
@@ -14845,18 +14825,6 @@
         "assists": 0,
         "penalties": 0,
         "minutesPerGoal": 990
-      },
-      {
-        "id": "264254",
-        "name": "Chupete",
-        "team": "Málaga CF",
-        "position": "",
-        "nationality": "Spain",
-        "appearances": 16,
-        "goals": 1,
-        "assists": 0,
-        "penalties": 1,
-        "minutesPerGoal": 1440
       }
     ]
   }
