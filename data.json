@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:40:43.215Z",
+  "updatedAt": "2026-12-21T23:52:16.806Z",
   "players": [
     {
       "id": 11,
@@ -235,11 +235,11 @@
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        null,
         5,
         13,
         3,
-        8,
-        3
+        8
       ],
       "clausula": null
     },
@@ -271,19 +271,19 @@
       "name": "Yuri",
       "position": 2,
       "price": 2690000,
-      "points": 59,
+      "points": 67,
       "trend": 0,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 6,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        8,
         5,
         2,
         3,
-        4,
-        3
+        4
       ],
       "clausula": null
     },
@@ -315,19 +315,19 @@
       "name": "Bartra",
       "position": 2,
       "price": 5870000,
-      "points": 77,
+      "points": 82,
       "trend": 30000,
       "playedHome": 5,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        5,
         7,
         -1,
         3,
-        5,
-        13
+        5
       ],
       "clausula": null
     },
@@ -340,16 +340,16 @@
       "points": 104,
       "trend": 130000,
       "playedHome": 7,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        0,
         13,
         14,
         7,
-        6,
-        8
+        6
       ],
       "clausula": null
     },
@@ -469,19 +469,19 @@
       "name": "Laporte",
       "position": 2,
       "price": 4480000,
-      "points": 75,
+      "points": 80,
       "trend": 40000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 8,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        5,
         3,
         13,
         14,
-        2,
-        3
+        2
       ],
       "clausula": null
     },
@@ -521,8 +521,8 @@
       "teamId": 87,
       "status": "ok",
       "jForm": [
-        6,
         null,
+        6,
         null,
         null,
         null
@@ -612,8 +612,8 @@
         3,
         6,
         7,
-        7,
-        6
+        null,
+        7
       ],
       "clausula": null
     },
@@ -799,19 +799,19 @@
       "name": "Iñaki Williams",
       "position": 4,
       "price": 5130000,
-      "points": 70,
+      "points": 66,
       "trend": -50000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 8,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        -4,
         2,
         6,
         2,
-        7,
-        3
+        7
       ],
       "clausula": null
     },
@@ -874,10 +874,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         6,
         null,
-        null,
-        8
+        null
       ],
       "clausula": null
     },
@@ -887,19 +887,19 @@
       "name": "De Galarreta",
       "position": 3,
       "price": 3200000,
-      "points": 63,
+      "points": 64,
       "trend": 70000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 7,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        1,
         8,
         10,
         null,
-        6,
-        3
+        6
       ],
       "clausula": null
     },
@@ -975,19 +975,19 @@
       "name": "Bellerín",
       "position": 2,
       "price": 2290000,
-      "points": 51,
+      "points": 54,
       "trend": -10000,
       "playedHome": 8,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
         3,
+        3,
         2,
         4,
-        2,
-        8
+        2
       ],
       "clausula": null
     },
@@ -1094,10 +1094,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         8,
         2,
-        3,
-        5
+        3
       ],
       "clausula": null
     },
@@ -1305,19 +1305,19 @@
       "name": "Fran García",
       "position": 2,
       "price": 3450000,
-      "points": 56,
+      "points": 59,
       "trend": 20000,
       "playedHome": 7,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        3,
         6,
         5,
         2,
-        2,
-        5
+        2
       ],
       "clausula": null
     },
@@ -1360,8 +1360,8 @@
         2,
         null,
         2,
-        1,
-        null
+        null,
+        1
       ],
       "clausula": null
     },
@@ -1446,10 +1446,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         2,
         null,
-        null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -1459,19 +1459,19 @@
       "name": "Marc Roca",
       "position": 3,
       "price": 3550000,
-      "points": 65,
+      "points": 69,
       "trend": -10000,
       "playedHome": 6,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        4,
         3,
         3,
         7,
-        5,
-        3
+        5
       ],
       "clausula": null
     },
@@ -1701,19 +1701,19 @@
       "name": "Roro Riquelme",
       "position": 3,
       "price": 1780000,
-      "points": 56,
+      "points": 59,
       "trend": -10000,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        3,
         5,
         null,
         null,
-        2,
-        10
+        2
       ],
       "clausula": null
     },
@@ -1723,18 +1723,18 @@
       "name": "Areso",
       "position": 2,
       "price": 810000,
-      "points": 28,
+      "points": 34,
       "trend": 0,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 4,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        6,
         2,
         5,
         2,
-        null,
         null
       ],
       "clausula": null
@@ -2141,19 +2141,19 @@
       "name": "Cucho",
       "position": 4,
       "price": 5700000,
-      "points": 59,
+      "points": 58,
       "trend": 20000,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        -1,
         3,
         10,
         2,
-        0,
-        null
+        0
       ],
       "clausula": null
     },
@@ -2307,7 +2307,7 @@
         null,
         3,
         null,
-        1
+        null
       ],
       "clausula": null
     },
@@ -2449,15 +2449,15 @@
       "name": "Vivian",
       "position": 2,
       "price": 2770000,
-      "points": 23,
+      "points": 29,
       "trend": -10000,
-      "playedHome": 2,
+      "playedHome": 3,
       "playedAway": 1,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
-        null,
+        6,
         null,
         null,
         null,
@@ -2559,19 +2559,19 @@
       "name": "Firpo",
       "position": 2,
       "price": 180000,
-      "points": 12,
+      "points": 14,
       "trend": 0,
       "playedHome": 2,
-      "playedAway": 2,
+      "playedAway": 3,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        2,
         null,
         null,
         3,
-        0,
-        null
+        0
       ],
       "clausula": null
     },
@@ -2592,8 +2592,8 @@
         3,
         5,
         2,
-        5,
-        6
+        null,
+        5
       ],
       "clausula": null
     },
@@ -3043,19 +3043,19 @@
       "name": "Unai Simón",
       "position": 1,
       "price": 3710000,
-      "points": 74,
+      "points": 82,
       "trend": -10000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 8,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        8,
         2,
         7,
         4,
-        -2,
-        5
+        -2
       ],
       "clausula": null
     },
@@ -3087,19 +3087,19 @@
       "name": "Sancet",
       "position": 3,
       "price": 5590000,
-      "points": 70,
+      "points": 77,
       "trend": 50000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 6,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        7,
         5,
         15,
         3,
-        12,
-        4
+        12
       ],
       "clausula": null
     },
@@ -3252,8 +3252,8 @@
         11,
         5,
         3,
-        -1,
-        3
+        null,
+        -1
       ],
       "clausula": null
     },
@@ -3659,19 +3659,19 @@
       "name": "Ruibal",
       "position": 3,
       "price": 1650000,
-      "points": 24,
+      "points": 31,
       "trend": 50000,
       "playedHome": 3,
-      "playedAway": 2,
+      "playedAway": 3,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        7,
         9,
         null,
         4,
-        2,
-        6
+        2
       ],
       "clausula": null
     },
@@ -3882,17 +3882,33 @@
       "points": 31,
       "trend": -20000,
       "playedHome": 8,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        0,
         1,
         3,
         0,
-        1,
-        3
+        1
       ],
+      "clausula": null
+    },
+    {
+      "id": 19515,
+      "slug": "oscar-garcia",
+      "name": "Eduardo Coudet",
+      "position": 5,
+      "price": 210000,
+      "points": 0,
+      "trend": 0,
+      "playedHome": 0,
+      "playedAway": 0,
+      "teamName": "Elche",
+      "teamId": 75,
+      "status": "ok",
+      "jForm": [],
       "clausula": null
     },
     {
@@ -3945,19 +3961,19 @@
       "name": "Natan",
       "position": 2,
       "price": 5070000,
-      "points": 72,
+      "points": 77,
       "trend": 20000,
       "playedHome": 6,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        5,
         null,
         -1,
         3,
-        6,
-        8
+        6
       ],
       "clausula": null
     },
@@ -4066,8 +4082,8 @@
         6,
         6,
         4,
-        6,
-        3
+        null,
+        6
       ],
       "clausula": null
     },
@@ -4077,19 +4093,19 @@
       "name": "Nico Williams",
       "position": 4,
       "price": 12920000,
-      "points": 95,
+      "points": 106,
       "trend": 50000,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 7,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        11,
         7,
         4,
         2,
-        13,
-        7
+        13
       ],
       "clausula": null
     },
@@ -4099,18 +4115,18 @@
       "name": "Beñat Prados",
       "position": 3,
       "price": 150000,
-      "points": 22,
+      "points": 25,
       "trend": 0,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 4,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        3,
         2,
         5,
         2,
-        3,
         3
       ],
       "clausula": null
@@ -4131,7 +4147,7 @@
       "jForm": [
         null,
         null,
-        null,
+        1,
         null,
         null
       ],
@@ -4176,8 +4192,8 @@
         2,
         3,
         2,
-        2,
-        3
+        null,
+        2
       ],
       "clausula": null
     },
@@ -4220,8 +4236,8 @@
         2,
         3,
         4,
-        3,
-        null
+        null,
+        3
       ],
       "clausula": null
     },
@@ -4243,7 +4259,7 @@
         6,
         null,
         null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -4517,18 +4533,18 @@
       "name": "Robert Navarro",
       "position": 4,
       "price": 3140000,
-      "points": 72,
+      "points": 86,
       "trend": -30000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 8,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        14,
         3,
         4,
         3,
-        2,
         2
       ],
       "clausula": null
@@ -4636,8 +4652,8 @@
       "status": "ok",
       "jForm": [
         null,
-        3,
         null,
+        3,
         null,
         null
       ],
@@ -4693,19 +4709,19 @@
       "name": "Ez Abde",
       "position": 4,
       "price": 12200000,
-      "points": 91,
+      "points": 93,
       "trend": 80000,
       "playedHome": 6,
-      "playedAway": 7,
+      "playedAway": 8,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        2,
         5,
         17,
         3,
-        4,
-        3
+        4
       ],
       "clausula": null
     },
@@ -4880,7 +4896,7 @@
         null,
         4,
         3,
-        3,
+        null,
         3
       ],
       "clausula": null
@@ -5431,7 +5447,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -5559,11 +5575,11 @@
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        null,
         4,
         4,
         3,
-        3,
-        null
+        3
       ],
       "clausula": null
     },
@@ -5837,17 +5853,17 @@
       "name": "Jauregizar",
       "position": 3,
       "price": 660000,
-      "points": 20,
+      "points": 23,
       "trend": -10000,
-      "playedHome": 3,
+      "playedHome": 4,
       "playedAway": 5,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
-        null,
         3,
         null,
+        3,
         null,
         null
       ],
@@ -5903,19 +5919,19 @@
       "name": "Álvaro Valles",
       "position": 1,
       "price": 5380000,
-      "points": 95,
+      "points": 97,
       "trend": 10000,
       "playedHome": 8,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        2,
         7,
         1,
         4,
-        0,
-        4
+        0
       ],
       "clausula": null
     },
@@ -6923,8 +6939,8 @@
       "teamId": 1,
       "status": "ok",
       "jForm": [
-        2,
         null,
+        2,
         null,
         null,
         null
@@ -7399,19 +7415,19 @@
       "name": "Morante",
       "position": 4,
       "price": 260000,
-      "points": 14,
+      "points": 16,
       "trend": 0,
       "playedHome": 2,
-      "playedAway": 1,
+      "playedAway": 2,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        2,
         null,
         null,
         2,
-        null,
-        2
+        null
       ],
       "clausula": null
     },
@@ -7443,18 +7459,18 @@
       "name": "Peio Canales",
       "position": 3,
       "price": 1720000,
-      "points": 51,
+      "points": 54,
       "trend": -20000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 8,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
         3,
+        3,
         2,
         5,
-        3,
         3
       ],
       "clausula": null
@@ -7693,9 +7709,9 @@
       "teamId": 87,
       "status": "ok",
       "jForm": [
-        3,
-        3,
         null,
+        3,
+        3,
         null,
         null
       ],
@@ -7716,10 +7732,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         5,
         3,
-        10,
-        1
+        10
       ],
       "clausula": null
     },
@@ -7795,18 +7811,18 @@
       "name": "Deossa",
       "position": 3,
       "price": 2930000,
-      "points": 66,
+      "points": 75,
       "trend": 50000,
       "playedHome": 8,
-      "playedAway": 8,
+      "playedAway": 9,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        9,
         5,
         13,
         3,
-        2,
         2
       ],
       "clausula": null
@@ -8345,19 +8361,19 @@
       "name": "Rincón",
       "position": 2,
       "price": 1060000,
-      "points": 43,
+      "points": 45,
       "trend": -20000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        2,
         null,
         null,
         4,
-        11,
-        2
+        11
       ],
       "clausula": null
     },
@@ -8620,8 +8636,8 @@
         3,
         2,
         3,
-        9,
-        3
+        null,
+        9
       ],
       "clausula": null
     },
@@ -8708,8 +8724,8 @@
         null,
         4,
         4,
-        -3,
-        7
+        null,
+        -3
       ],
       "clausula": null
     },
@@ -8741,18 +8757,18 @@
       "name": "Rego",
       "position": 3,
       "price": 200000,
-      "points": 22,
+      "points": 25,
       "trend": 0,
-      "playedHome": 2,
+      "playedHome": 3,
       "playedAway": 5,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
         3,
+        3,
         7,
         null,
-        2,
         2
       ],
       "clausula": null
@@ -8774,8 +8790,8 @@
         null,
         null,
         null,
-        2,
-        null
+        null,
+        2
       ],
       "clausula": null
     },
@@ -8862,8 +8878,8 @@
         3,
         2,
         3,
-        5,
-        0
+        null,
+        5
       ],
       "clausula": null
     },
@@ -9236,7 +9252,7 @@
         null,
         null,
         3,
-        3,
+        null,
         3
       ],
       "clausula": null
@@ -9338,13 +9354,13 @@
       "points": 12,
       "trend": 0,
       "playedHome": 4,
-      "playedAway": 1,
+      "playedAway": 2,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        0,
         3,
-        null,
         null,
         null,
         null
@@ -9390,8 +9406,8 @@
         2,
         6,
         1,
-        11,
-        3
+        null,
+        11
       ],
       "clausula": null
     },
@@ -10556,8 +10572,8 @@
         3,
         3,
         null,
-        1,
-        3
+        null,
+        1
       ],
       "clausula": null
     },
@@ -10567,19 +10583,19 @@
       "name": "Gerenabarrena",
       "position": 3,
       "price": 2300000,
-      "points": 61,
+      "points": 66,
       "trend": 120000,
-      "playedHome": 7,
+      "playedHome": 8,
       "playedAway": 6,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
+        5,
         null,
         13,
         6,
-        6,
-        2
+        6
       ],
       "clausula": null
     },
@@ -11403,19 +11419,19 @@
       "name": "Terzić",
       "position": 5,
       "price": 850000,
-      "points": 24,
+      "points": 27,
       "trend": 0,
-      "playedHome": 8,
+      "playedHome": 9,
       "playedAway": 8,
       "teamName": "Athletic",
       "teamId": 1,
       "status": "ok",
       "jForm": [
-        1,
         3,
         1,
         3,
-        0
+        1,
+        3
       ],
       "clausula": null
     },
@@ -11535,19 +11551,19 @@
       "name": "Parrott",
       "position": 4,
       "price": 1530000,
-      "points": 39,
+      "points": 38,
       "trend": -20000,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "teamName": "Betis",
       "teamId": 87,
       "status": "ok",
       "jForm": [
+        -1,
         2,
         9,
         -1,
-        1,
-        -1
+        1
       ],
       "clausula": null
     },
@@ -11676,10 +11692,10 @@
       "status": "ok",
       "jForm": [
         null,
+        null,
         4,
         null,
-        2,
-        null
+        2
       ],
       "clausula": null
     },
@@ -11920,8 +11936,8 @@
         2,
         4,
         -2,
-        1,
-        16
+        null,
+        1
       ],
       "clausula": null
     },
@@ -12195,8 +12211,8 @@
       "trend": -10000,
       "playedHome": 1,
       "playedAway": 1,
-      "teamName": "Elche",
-      "teamId": 75,
+      "teamName": "",
+      "teamId": null,
       "status": "ok",
       "jForm": [
         0,
@@ -12337,15 +12353,15 @@
           "tla": "BET",
           "crest": "https://crests.football-data.org/90.png"
         },
-        "playedGames": 16,
+        "playedGames": 17,
         "form": null,
         "won": 9,
         "draw": 4,
-        "lost": 3,
+        "lost": 4,
         "points": 31,
-        "goalsFor": 28,
-        "goalsAgainst": 23,
-        "goalDifference": 5
+        "goalsFor": 29,
+        "goalsAgainst": 25,
+        "goalDifference": 4
       },
       {
         "position": 5,
@@ -12369,6 +12385,25 @@
       {
         "position": 6,
         "team": {
+          "id": 77,
+          "name": "Athletic Club",
+          "shortName": "Athletic",
+          "tla": "ATH",
+          "crest": "https://crests.football-data.org/77.png"
+        },
+        "playedGames": 17,
+        "form": null,
+        "won": 7,
+        "draw": 6,
+        "lost": 4,
+        "points": 27,
+        "goalsFor": 28,
+        "goalsAgainst": 18,
+        "goalDifference": 10
+      },
+      {
+        "position": 7,
+        "team": {
           "id": 94,
           "name": "Villarreal CF",
           "shortName": "Villarreal",
@@ -12386,7 +12421,7 @@
         "goalDifference": 8
       },
       {
-        "position": 7,
+        "position": 8,
         "team": {
           "id": 92,
           "name": "Real Sociedad de Fútbol",
@@ -12403,25 +12438,6 @@
         "goalsFor": 28,
         "goalsAgainst": 37,
         "goalDifference": -9
-      },
-      {
-        "position": 8,
-        "team": {
-          "id": 77,
-          "name": "Athletic Club",
-          "shortName": "Athletic",
-          "tla": "ATH",
-          "crest": "https://crests.football-data.org/77.png"
-        },
-        "playedGames": 16,
-        "form": null,
-        "won": 6,
-        "draw": 6,
-        "lost": 4,
-        "points": 24,
-        "goalsFor": 26,
-        "goalsAgainst": 17,
-        "goalDifference": 9
       },
       {
         "position": 9,
@@ -12655,13 +12671,13 @@
     "forms": {
       "77": {
         "results": [
-          "D",
           "W",
           "D",
           "W",
-          "L"
+          "D",
+          "W"
         ],
-        "gf": 11,
+        "gf": 13,
         "ga": 6,
         "crest": "https://crests.football-data.org/77.png",
         "name": "Athletic Club"
@@ -12785,14 +12801,14 @@
       },
       "90": {
         "results": [
+          "L",
           "D",
           "W",
           "L",
-          "D",
-          "W"
+          "D"
         ],
-        "gf": 10,
-        "ga": 8,
+        "gf": 9,
+        "ga": 10,
         "crest": "https://crests.football-data.org/90.png",
         "name": "Real Betis Balompié"
       },
@@ -12915,23 +12931,6 @@
       }
     },
     "nextMatches": [
-      {
-        "id": 564788,
-        "matchday": 17,
-        "date": "2026-12-21T20:00:00Z",
-        "home": {
-          "id": 77,
-          "name": "Athletic Club",
-          "short": "Athletic",
-          "crest": "https://crests.football-data.org/77.png"
-        },
-        "away": {
-          "id": 90,
-          "name": "Real Betis Balompié",
-          "short": "Real Betis",
-          "crest": "https://crests.football-data.org/90.png"
-        }
-      },
       {
         "id": 564807,
         "matchday": 18,
@@ -13101,9 +13100,196 @@
           "short": "Alavés",
           "crest": "https://crests.football-data.org/263.png"
         }
+      },
+      {
+        "id": 564809,
+        "matchday": 19,
+        "date": "2027-01-08T20:00:00Z",
+        "home": {
+          "id": 285,
+          "name": "Elche CF",
+          "short": "Elche",
+          "crest": "https://crests.football-data.org/285.png"
+        },
+        "away": {
+          "id": 82,
+          "name": "Getafe CF",
+          "short": "Getafe",
+          "crest": "https://crests.football-data.org/82.png"
+        }
+      },
+      {
+        "id": 564813,
+        "matchday": 19,
+        "date": "2027-01-09T13:00:00Z",
+        "home": {
+          "id": 78,
+          "name": "Club Atlético de Madrid",
+          "short": "Atleti",
+          "crest": "https://crests.football-data.org/78.png"
+        },
+        "away": {
+          "id": 5335,
+          "name": "Real Racing Club de Santander",
+          "short": "Santander",
+          "crest": "https://crests.football-data.org/5335.png"
+        }
+      },
+      {
+        "id": 564812,
+        "matchday": 19,
+        "date": "2027-01-09T15:15:00Z",
+        "home": {
+          "id": 560,
+          "name": "RC Deportivo La Coruña",
+          "short": "Deportivo",
+          "crest": "https://crests.football-data.org/560.png"
+        },
+        "away": {
+          "id": 87,
+          "name": "Rayo Vallecano de Madrid",
+          "short": "Rayo Vallecano",
+          "crest": "https://crests.football-data.org/87.png"
+        }
+      },
+      {
+        "id": 564817,
+        "matchday": 19,
+        "date": "2027-01-09T17:30:00Z",
+        "home": {
+          "id": 95,
+          "name": "Valencia CF",
+          "short": "Valencia",
+          "crest": "https://crests.football-data.org/95.png"
+        },
+        "away": {
+          "id": 84,
+          "name": "Málaga CF",
+          "short": "Málaga",
+          "crest": "https://crests.football-data.org/84.png"
+        }
+      },
+      {
+        "id": 564810,
+        "matchday": 19,
+        "date": "2027-01-09T20:00:00Z",
+        "home": {
+          "id": 86,
+          "name": "Real Madrid CF",
+          "short": "Real Madrid",
+          "crest": "https://crests.football-data.org/86.png"
+        },
+        "away": {
+          "id": 88,
+          "name": "Levante UD",
+          "short": "Levante",
+          "crest": "https://crests.football-data.org/88.png"
+        }
+      },
+      {
+        "id": 564814,
+        "matchday": 19,
+        "date": "2027-01-10T13:00:00Z",
+        "home": {
+          "id": 263,
+          "name": "Deportivo Alavés",
+          "short": "Alavés",
+          "crest": "https://crests.football-data.org/263.png"
+        },
+        "away": {
+          "id": 92,
+          "name": "Real Sociedad de Fútbol",
+          "short": "Real Sociedad",
+          "crest": "https://crests.football-data.org/92.png"
+        }
+      },
+      {
+        "id": 564816,
+        "matchday": 19,
+        "date": "2027-01-10T15:15:00Z",
+        "home": {
+          "id": 80,
+          "name": "RCD Espanyol de Barcelona",
+          "short": "Espanyol",
+          "crest": "https://crests.football-data.org/80.png"
+        },
+        "away": {
+          "id": 90,
+          "name": "Real Betis Balompié",
+          "short": "Real Betis",
+          "crest": "https://crests.football-data.org/90.png"
+        }
+      },
+      {
+        "id": 564808,
+        "matchday": 19,
+        "date": "2027-01-10T17:30:00Z",
+        "home": {
+          "id": 77,
+          "name": "Athletic Club",
+          "short": "Athletic",
+          "crest": "https://crests.football-data.org/77.png"
+        },
+        "away": {
+          "id": 94,
+          "name": "Villarreal CF",
+          "short": "Villarreal",
+          "crest": "https://crests.football-data.org/94.png"
+        }
+      },
+      {
+        "id": 564811,
+        "matchday": 19,
+        "date": "2027-01-10T20:00:00Z",
+        "home": {
+          "id": 79,
+          "name": "CA Osasuna",
+          "short": "Osasuna",
+          "crest": "https://crests.football-data.org/79.png"
+        },
+        "away": {
+          "id": 81,
+          "name": "FC Barcelona",
+          "short": "Barça",
+          "crest": "https://crests.football-data.org/81.png"
+        }
+      },
+      {
+        "id": 564815,
+        "matchday": 19,
+        "date": "2027-01-11T20:00:00Z",
+        "home": {
+          "id": 559,
+          "name": "Sevilla FC",
+          "short": "Sevilla FC",
+          "crest": "https://crests.football-data.org/559.png"
+        },
+        "away": {
+          "id": 558,
+          "name": "RC Celta de Vigo",
+          "short": "Celta",
+          "crest": "https://crests.football-data.org/558.png"
+        }
       }
     ],
     "recentResults": [
+      {
+        "date": "2026-12-21T20:00:00Z",
+        "home": {
+          "name": "Athletic Club",
+          "short": "Athletic",
+          "crest": "https://crests.football-data.org/77.png"
+        },
+        "away": {
+          "name": "Real Betis Balompié",
+          "short": "Real Betis",
+          "crest": "https://crests.football-data.org/90.png"
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        }
+      },
       {
         "date": "2026-12-20T20:00:00Z",
         "home": {
@@ -13222,45 +13408,10 @@
           "home": 1,
           "away": 3
         }
-      },
-      {
-        "date": "2026-12-19T15:15:00Z",
-        "home": {
-          "name": "Valencia CF",
-          "short": "Valencia",
-          "crest": "https://crests.football-data.org/95.png"
-        },
-        "away": {
-          "name": "RCD Espanyol de Barcelona",
-          "short": "Espanyol",
-          "crest": "https://crests.football-data.org/80.png"
-        },
-        "score": {
-          "home": 0,
-          "away": 2
-        }
       }
     ]
   },
   "odds": {
-    "Athletic Bilbao": {
-      "winProb": 0.46505853139411135,
-      "drawProb": 0.25455835402625043,
-      "loseProb": 0.2803831145796382,
-      "over25Prob": 0.6369426751592356,
-      "isHome": true,
-      "opponent": "Villarreal",
-      "matchDate": "2027-01-10T17:30:00Z"
-    },
-    "Real Betis": {
-      "winProb": 0.4587521940322323,
-      "drawProb": 0.259347907026222,
-      "loseProb": 0.28189989894154566,
-      "over25Prob": 0.6134969325153374,
-      "isHome": false,
-      "opponent": "Espanyol",
-      "matchDate": "2027-01-10T15:15:00Z"
-    },
     "Rayo Vallecano": {
       "winProb": 0.322040468253353,
       "drawProb": 0.2883944491821071,
@@ -13274,7 +13425,7 @@
       "winProb": 0.8092485549132947,
       "drawProb": 0.1213872832369942,
       "loseProb": 0.06936416184971098,
-      "over25Prob": 0.5,
+      "over25Prob": 0.78125,
       "isHome": true,
       "opponent": "Real Racing Club de Santander",
       "matchDate": "2027-01-09T13:00:00Z"
@@ -13283,7 +13434,7 @@
       "winProb": 0.03369620420871332,
       "drawProb": 0.06979928014662044,
       "loseProb": 0.8965045156446663,
-      "over25Prob": 0.5,
+      "over25Prob": 0.8695652173913044,
       "isHome": false,
       "opponent": "Real Madrid",
       "matchDate": "2027-01-09T20:00:00Z"
@@ -13310,7 +13461,7 @@
       "winProb": 0.09678994263395582,
       "drawProb": 0.15867203710484562,
       "loseProb": 0.7445380202611985,
-      "over25Prob": 0.5,
+      "over25Prob": 0.7633587786259541,
       "isHome": true,
       "opponent": "Barcelona",
       "matchDate": "2027-01-10T20:00:00Z"
@@ -13328,7 +13479,7 @@
       "winProb": 0.7445380202611985,
       "drawProb": 0.15867203710484562,
       "loseProb": 0.09678994263395582,
-      "over25Prob": 0.5,
+      "over25Prob": 0.7633587786259541,
       "isHome": false,
       "opponent": "CA Osasuna",
       "matchDate": "2027-01-10T20:00:00Z"
@@ -13355,7 +13506,7 @@
       "winProb": 0.8965045156446663,
       "drawProb": 0.06979928014662044,
       "loseProb": 0.03369620420871332,
-      "over25Prob": 0.5,
+      "over25Prob": 0.8695652173913044,
       "isHome": true,
       "opponent": "Levante",
       "matchDate": "2027-01-09T20:00:00Z"
@@ -13373,10 +13524,19 @@
       "winProb": 0.06936416184971098,
       "drawProb": 0.1213872832369942,
       "loseProb": 0.8092485549132947,
-      "over25Prob": 0.5,
+      "over25Prob": 0.78125,
       "isHome": false,
       "opponent": "Atlético Madrid",
       "matchDate": "2027-01-09T13:00:00Z"
+    },
+    "Athletic Bilbao": {
+      "winProb": 0.46505853139411135,
+      "drawProb": 0.25455835402625043,
+      "loseProb": 0.2803831145796382,
+      "over25Prob": 0.6369426751592356,
+      "isHome": true,
+      "opponent": "Villarreal",
+      "matchDate": "2027-01-10T17:30:00Z"
     },
     "Málaga": {
       "winProb": 0.17916734164911713,
@@ -13414,6 +13574,15 @@
       "opponent": "Rayo Vallecano",
       "matchDate": "2027-01-09T15:15:00Z"
     },
+    "Real Betis": {
+      "winProb": 0.4587521940322323,
+      "drawProb": 0.259347907026222,
+      "loseProb": 0.28189989894154566,
+      "over25Prob": 0.6134969325153374,
+      "isHome": false,
+      "opponent": "Espanyol",
+      "matchDate": "2027-01-10T15:15:00Z"
+    },
     "Alavés": {
       "winProb": 0.3892918293926394,
       "drawProb": 0.27195598222359035,
@@ -13426,82 +13595,82 @@
   },
   "news": [
     {
-      "title": "Oficial: Akieme se convierte en el primer fichaje invernal de LaLiga",
-      "link": "https://www.jornadaperfecta.com/blog/akieme-fichaje-invernal-malaga/",
-      "date": "Mon, 21 Dec 2026 12:05:30 +0000",
+      "title": "Beñat Prados sufre una grave lesión de rodilla en el Athletic &#8211; Betis",
+      "link": "https://www.jornadaperfecta.com/blog/benat-prados-lesion-rodilla-athletic/",
+      "date": "Mon, 21 Dec 2026 22:07:08 +0000",
       "img": "",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "La vuelta de Lamine Yamal, el regalo de Navidad de Hansi Flick",
-      "link": "https://www.jornadaperfecta.com/blog/lamine-yamal-vuelta-lesion-barcelona/",
-      "date": "Mon, 21 Dec 2026 12:00:05 +0000",
+      "title": "Cinco noticias fantasy para antes de irte a dormir",
+      "link": "https://www.jornadaperfecta.com/blog/noticias-fantasy-21-12-26/",
+      "date": "Mon, 21 Dec 2026 22:00:00 +0000",
       "img": "https://cdn.biwenger.com/i/t/3.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Movistar Plus+ amplía su Promo Flash: disfruta de un mes de cine, series y deporte por solo 1 euro",
-      "link": "https://www.jornadaperfecta.com/blog/movistar-plus-promo-flash-1-euro/",
-      "date": "Mon, 21 Dec 2026 11:00:49 +0000",
-      "img": "",
+      "title": "Bellerín abandona el campo por un golpe en la cabeza",
+      "link": "https://www.jornadaperfecta.com/blog/bellerin-conmocion-golpe-cabeza-betis/",
+      "date": "Mon, 21 Dec 2026 21:44:11 +0000",
+      "img": "https://cdn.biwenger.com/i/t/87.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Omar Ouhdadi, el posible fichaje del Getafe en el mercado invernal",
-      "link": "https://www.jornadaperfecta.com/blog/omar-ouhdadi-fichaje-getafe/",
-      "date": "Mon, 21 Dec 2026 10:47:47 +0000",
-      "img": "",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Actualizadas las Alineaciones Probables para la Jornada 18",
-      "link": "https://www.jornadaperfecta.com/blog/alineaciones-probables-j18-laliga-26-27/",
-      "date": "Mon, 21 Dec 2026 10:00:07 +0000",
-      "img": "",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "10€ en apuestas gratis con Kirolbet por el Athletic vs Betis: promoción del 21 de diciembre",
-      "link": "https://www.jornadaperfecta.com/blog/kirolbet-athletic-vs-betis-j17/",
-      "date": "Mon, 21 Dec 2026 09:30:37 +0000",
-      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/12/kirolbet-athletic-vs-betis.webp",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Yuri entra en la convocatoria del Athletic y apunta a titular ante el Betis",
-      "link": "https://www.jornadaperfecta.com/blog/yuri-estado-j17-athletic/",
-      "date": "Mon, 21 Dec 2026 09:30:08 +0000",
+      "title": "Otra lesión en el Athletic: Gerenabarrena pide el cambio por molestias en la rodilla",
+      "link": "https://www.jornadaperfecta.com/blog/gerenabarrena-lesion-rodilla-athletic/",
+      "date": "Mon, 21 Dec 2026 21:31:07 +0000",
       "img": "https://cdn.biwenger.com/i/t/1.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     },
     {
-      "title": "Lesionados a recuperar en el parón de Navidad",
-      "link": "https://www.jornadaperfecta.com/blog/lesionados-paron-diciembre-26/",
-      "date": "Mon, 21 Dec 2026 08:00:38 +0000",
+      "title": "De Galarreta, sustituido por molestias en la primera parte ante el Betis",
+      "link": "https://www.jornadaperfecta.com/blog/de-galarreta-lesion-isquiotibiales-athletic/",
+      "date": "Mon, 21 Dec 2026 20:38:59 +0000",
+      "img": "https://cdn.biwenger.com/i/t/1.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "¡Llegó Papá Noel! Los mejores Chollos Fantasy para fichar en Navidad",
+      "link": "https://www.jornadaperfecta.com/blog/chollos-fantasy-biwenger-paron-navidad-26/",
+      "date": "Mon, 21 Dec 2026 20:00:07 +0000",
+      "img": "https://cdn.biwenger.com/i/t/91.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "OFICIAL: horario de los octavos de final de la Copa del Rey 2026/27",
+      "link": "https://www.jornadaperfecta.com/blog/copa-del-rey-octavos-26-27/",
+      "date": "Mon, 21 Dec 2026 18:47:13 +0000",
+      "img": "",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Akieme, primer fichaje de invierno en el Málaga: ¿interesante en fantasy?",
+      "link": "https://www.jornadaperfecta.com/blog/akieme-analisis-fichaje-fantasy-malaga/",
+      "date": "Mon, 21 Dec 2026 18:18:57 +0000",
+      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2023/01/Akieme-UD-Almeria.jpg",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Eduardo Coudet: beneficiados y perjudicados fantasy en el Elche",
+      "link": "https://www.jornadaperfecta.com/blog/eduardo-coudet-analisis-fantasy-elche/",
+      "date": "Mon, 21 Dec 2026 16:54:55 +0000",
+      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2024/12/Coudet-Alaves-fantasy.webp",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Gerard Martín, expulsado: ¿vender o mantener en fantasy?",
+      "link": "https://www.jornadaperfecta.com/blog/gerard-martin-expulsado-recomendacion-fantasy/",
+      "date": "Mon, 21 Dec 2026 14:00:08 +0000",
       "img": "https://cdn.biwenger.com/i/t/3.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "David Mella se marcha tocado del Deportivo &#8211; Real Madrid",
-      "link": "https://www.jornadaperfecta.com/blog/david-mella-herida-gemelo-deportivo/",
-      "date": "Sun, 20 Dec 2026 21:36:19 +0000",
-      "img": "https://cdn.biwenger.com/i/t/6.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Mario Martín, obligado a pedir el cambio en el Getafe &#8211; Levante",
-      "link": "https://www.jornadaperfecta.com/blog/mario-martin-lesion-getafe-2/",
-      "date": "Sun, 20 Dec 2026 19:27:23 +0000",
-      "img": "https://cdn.biwenger.com/i/t/8.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
     }
@@ -13510,7 +13679,7 @@
     "source": "football-data",
     "league": "LaLiga",
     "season": "2025/26",
-    "updatedAt": "2026-12-21T13:40:42.292Z",
+    "updatedAt": "2026-12-21T23:52:14.484Z",
     "players": [
       {
         "id": "37428",
@@ -13722,11 +13891,11 @@
         "team": "Athletic Club",
         "position": "",
         "nationality": "Spain",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 6,
         "assists": 6,
         "penalties": 2,
-        "minutesPerGoal": 240
+        "minutesPerGoal": 255
       },
       {
         "id": "11733",
@@ -13818,11 +13987,11 @@
         "team": "Real Betis Balompié",
         "position": "",
         "nationality": "Morocco",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 5,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 234
+        "minutesPerGoal": 252
       },
       {
         "id": "133276",
@@ -13909,6 +14078,18 @@
         "minutesPerGoal": 360
       },
       {
+        "id": "157135",
+        "name": "Nico Williams",
+        "team": "Athletic Club",
+        "position": "",
+        "nationality": "Spain",
+        "appearances": 16,
+        "goals": 4,
+        "assists": 2,
+        "penalties": 0,
+        "minutesPerGoal": 360
+      },
+      {
         "id": "156746",
         "name": "Iván Romero",
         "team": "Levante UD",
@@ -13926,11 +14107,11 @@
         "team": "Real Betis Balompié",
         "position": "",
         "nationality": "Spain",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 4,
         "assists": 2,
         "penalties": 1,
-        "minutesPerGoal": 360
+        "minutesPerGoal": 383
       },
       {
         "id": "180137",
@@ -13986,11 +14167,11 @@
         "team": "Real Betis Balompié",
         "position": "",
         "nationality": "Spain",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 3,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 480
+        "minutesPerGoal": 510
       },
       {
         "id": "33132",
@@ -14034,11 +14215,11 @@
         "team": "Real Betis Balompié",
         "position": "",
         "nationality": "Spain",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 3,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 480
+        "minutesPerGoal": 510
       },
       {
         "id": "7672",
@@ -14053,16 +14234,16 @@
         "minutesPerGoal": 300
       },
       {
-        "id": "157135",
-        "name": "Nico Williams",
+        "id": "101870",
+        "name": "Roberto Navarro",
         "team": "Athletic Club",
         "position": "",
         "nationality": "Spain",
-        "appearances": 15,
+        "appearances": 17,
         "goals": 3,
-        "assists": 2,
+        "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 450
+        "minutesPerGoal": 510
       },
       {
         "id": "126878",
@@ -14070,11 +14251,11 @@
         "team": "Athletic Club",
         "position": "",
         "nationality": "Spain",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 3,
-        "assists": 1,
+        "assists": 2,
         "penalties": 0,
-        "minutesPerGoal": 390
+        "minutesPerGoal": 420
       },
       {
         "id": "25",
@@ -14106,11 +14287,11 @@
         "team": "Athletic Club",
         "position": "",
         "nationality": "Ghana",
-        "appearances": 16,
+        "appearances": 17,
         "goals": 3,
         "assists": 4,
         "penalties": 0,
-        "minutesPerGoal": 480
+        "minutesPerGoal": 510
       },
       {
         "id": "83406",
@@ -14130,11 +14311,11 @@
         "team": "Real Betis Balompié",
         "position": "",
         "nationality": "Colombia",
-        "appearances": 13,
+        "appearances": 14,
         "goals": 3,
         "assists": 2,
         "penalties": 0,
-        "minutesPerGoal": 390
+        "minutesPerGoal": 420
       },
       {
         "id": "188859",
@@ -14274,11 +14455,11 @@
         "team": "Athletic Club",
         "position": "",
         "nationality": "Spain",
-        "appearances": 15,
+        "appearances": 16,
         "goals": 2,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 675
+        "minutesPerGoal": 720
       },
       {
         "id": "176745",
@@ -14353,28 +14534,16 @@
         "minutesPerGoal": 360
       },
       {
-        "id": "101870",
-        "name": "Roberto Navarro",
-        "team": "Athletic Club",
-        "position": "",
-        "nationality": "Spain",
-        "appearances": 16,
-        "goals": 2,
-        "assists": 0,
-        "penalties": 0,
-        "minutesPerGoal": 720
-      },
-      {
         "id": "131041",
         "name": "Troy Parrott",
         "team": "Real Betis Balompié",
         "position": "",
         "nationality": "Ireland",
-        "appearances": 15,
+        "appearances": 16,
         "goals": 2,
         "assists": 1,
         "penalties": 0,
-        "minutesPerGoal": 675
+        "minutesPerGoal": 720
       },
       {
         "id": "213280",
@@ -14622,11 +14791,23 @@
         "team": "Athletic Club",
         "position": "",
         "nationality": "Spain",
-        "appearances": 15,
+        "appearances": 16,
         "goals": 2,
         "assists": 0,
         "penalties": 0,
-        "minutesPerGoal": 675
+        "minutesPerGoal": 720
+      },
+      {
+        "id": "179141",
+        "name": "Nelson Deossa",
+        "team": "Real Betis Balompié",
+        "position": "",
+        "nationality": "Colombia",
+        "appearances": 17,
+        "goals": 2,
+        "assists": 2,
+        "penalties": 0,
+        "minutesPerGoal": 765
       },
       {
         "id": "46123",
@@ -14699,18 +14880,6 @@
         "assists": 1,
         "penalties": 0,
         "minutesPerGoal": 1530
-      },
-      {
-        "id": "159647",
-        "name": "Marc Aguado",
-        "team": "Elche CF",
-        "position": "",
-        "nationality": "Spain",
-        "appearances": 13,
-        "goals": 1,
-        "assists": 0,
-        "penalties": 0,
-        "minutesPerGoal": 1170
       }
     ]
   }
