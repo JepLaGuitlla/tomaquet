@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:03:47.278Z",
+  "updatedAt": "2026-12-22T22:34:00.895Z",
   "players": [
     {
       "id": 11,
@@ -13149,23 +13149,6 @@
         }
       },
       {
-        "id": 564817,
-        "matchday": 19,
-        "date": "2027-01-09T17:30:00Z",
-        "home": {
-          "id": 95,
-          "name": "Valencia CF",
-          "short": "Valencia",
-          "crest": "https://crests.football-data.org/95.png"
-        },
-        "away": {
-          "id": 84,
-          "name": "Málaga CF",
-          "short": "Málaga",
-          "crest": "https://crests.football-data.org/84.png"
-        }
-      },
-      {
         "id": 564810,
         "matchday": 19,
         "date": "2027-01-09T20:00:00Z",
@@ -13214,6 +13197,23 @@
           "name": "Real Betis Balompié",
           "short": "Real Betis",
           "crest": "https://crests.football-data.org/90.png"
+        }
+      },
+      {
+        "id": 564817,
+        "matchday": 19,
+        "date": "2027-01-10T15:15:00Z",
+        "home": {
+          "id": 95,
+          "name": "Valencia CF",
+          "short": "Valencia",
+          "crest": "https://crests.football-data.org/95.png"
+        },
+        "away": {
+          "id": 84,
+          "name": "Málaga CF",
+          "short": "Málaga",
+          "crest": "https://crests.football-data.org/84.png"
         }
       },
       {
@@ -13430,7 +13430,7 @@
       "winProb": 0.03369620420871332,
       "drawProb": 0.06979928014662044,
       "loseProb": 0.8965045156446663,
-      "over25Prob": 0.8771929824561404,
+      "over25Prob": 0.8695652173913044,
       "isHome": false,
       "opponent": "Real Madrid",
       "matchDate": "2027-01-09T20:00:00Z"
@@ -13502,7 +13502,7 @@
       "winProb": 0.8965045156446663,
       "drawProb": 0.06979928014662044,
       "loseProb": 0.03369620420871332,
-      "over25Prob": 0.8771929824561404,
+      "over25Prob": 0.8695652173913044,
       "isHome": true,
       "opponent": "Levante",
       "matchDate": "2027-01-09T20:00:00Z"
@@ -13591,6 +13591,70 @@
   },
   "news": [
     {
+      "title": "Cinco noticias fantasy para antes de irte a dormir",
+      "link": "https://www.jornadaperfecta.com/blog/noticias-fantasy-22-12-26/",
+      "date": "Tue, 22 Dec 2026 22:00:03 +0000",
+      "img": "https://cdn.biwenger.com/i/t/1.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "De Galarreta: Parte médico, tiempo de baja y recomendación fantasy",
+      "link": "https://www.jornadaperfecta.com/blog/de-galarreta-lesion-isquiotibiales-athletic/",
+      "date": "Tue, 22 Dec 2026 21:05:59 +0000",
+      "img": "https://cdn.biwenger.com/i/t/1.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Gerenabarrena: Parte médico, tiempo de baja y recomendación fantasy",
+      "link": "https://www.jornadaperfecta.com/blog/gerenabarrena-lesion-rodilla-athletic/",
+      "date": "Tue, 22 Dec 2026 20:55:07 +0000",
+      "img": "https://cdn.biwenger.com/i/t/1.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Beñat Prados vuelve a romperse el ligamento cruzado",
+      "link": "https://www.jornadaperfecta.com/blog/benat-prados-lesion-rodilla-athletic/",
+      "date": "Tue, 22 Dec 2026 20:50:08 +0000",
+      "img": "",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Los mejores chollos fantasy del parón navideño: PORTEROS",
+      "link": "https://www.jornadaperfecta.com/blog/chollos-fantasy-porteros-paron-navidad-26/",
+      "date": "Tue, 22 Dec 2026 20:00:43 +0000",
+      "img": "https://cdn.biwenger.com/i/t/812.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "GUÍA FANTASY del PARÓN NAVIDEÑO: qué VENDER y en quién REINVERTIR",
+      "link": "https://www.jornadaperfecta.com/blog/guia-fantasy-paron-navidad-26/",
+      "date": "Tue, 22 Dec 2026 18:00:46 +0000",
+      "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4c9.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Dimitrievski se afianza como MVP del Valencia: ¿portero TOP en fantasy?",
+      "link": "https://www.jornadaperfecta.com/blog/dimitrievski-analisis-fantasy-portero-valencia/",
+      "date": "Tue, 22 Dec 2026 16:00:51 +0000",
+      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/08/0acbeab47011e5136128457711729f76-1.webp",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Chollos LaLiga Fantasy: Fichajes TOP para el parón de Navidad",
+      "link": "https://www.jornadaperfecta.com/blog/chollos-laliga-fantasy-paron-navidad/",
+      "date": "Tue, 22 Dec 2026 14:30:17 +0000",
+      "img": "https://i.ytimg.com/vi/AgzXj89Wbp0/mqdefault.jpg",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
       "title": "Íñigo Vicente, sancionado en su mejor momento, ¿qué hacemos en fantasy?",
       "link": "https://www.jornadaperfecta.com/blog/inigo-vicente-sancion-analisis-fantasy-racing/",
       "date": "Tue, 22 Dec 2026 12:00:48 +0000",
@@ -13605,77 +13669,13 @@
       "img": "https://cdn.biwenger.com/i/t/3.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "¡Arambarri, muy cerca de regresar a LaLiga!",
-      "link": "https://www.jornadaperfecta.com/blog/arambarri-fichaje-invierno-osasuna/",
-      "date": "Tue, 22 Dec 2026 09:38:46 +0000",
-      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2024/10/Arambarri-Getafe-CF-fantasy.webp",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Terzic tranquiliza con las lesiones de Galarreta y Gerenabarrena",
-      "link": "https://www.jornadaperfecta.com/blog/gerenabarrena-lesion-rodilla-athletic/",
-      "date": "Tue, 22 Dec 2026 09:05:07 +0000",
-      "img": "https://cdn.biwenger.com/i/t/1.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Los sancionados de LaLiga para la jornada 18",
-      "link": "https://www.jornadaperfecta.com/blog/sancionados-laliga-j18-26-27/",
-      "date": "Tue, 22 Dec 2026 08:00:46 +0000",
-      "img": "https://cdn.biwenger.com/i/t/812.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Sportium lanza su Quiz Navideño: gana 1€ por cada respuesta correcta",
-      "link": "https://www.jornadaperfecta.com/blog/sportium-quiz-navideno-26/",
-      "date": "Tue, 22 Dec 2026 07:00:52 +0000",
-      "img": "https://www.jornadaperfecta.com/blog/wp-content/uploads/2026/12/sportium-quiz-navideno.webp",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Beñat Prados sufre una grave lesión de rodilla en el Athletic &#8211; Betis",
-      "link": "https://www.jornadaperfecta.com/blog/benat-prados-lesion-rodilla-athletic/",
-      "date": "Mon, 21 Dec 2026 22:07:08 +0000",
-      "img": "",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Cinco noticias fantasy para antes de irte a dormir",
-      "link": "https://www.jornadaperfecta.com/blog/noticias-fantasy-21-12-26/",
-      "date": "Mon, 21 Dec 2026 22:00:00 +0000",
-      "img": "https://cdn.biwenger.com/i/t/3.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Bellerín abandona el campo por un golpe en la cabeza",
-      "link": "https://www.jornadaperfecta.com/blog/bellerin-conmocion-golpe-cabeza-betis/",
-      "date": "Mon, 21 Dec 2026 21:44:11 +0000",
-      "img": "https://cdn.biwenger.com/i/t/87.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "De Galarreta, sustituido por molestias en la primera parte ante el Betis",
-      "link": "https://www.jornadaperfecta.com/blog/de-galarreta-lesion-isquiotibiales-athletic/",
-      "date": "Mon, 21 Dec 2026 20:38:59 +0000",
-      "img": "https://cdn.biwenger.com/i/t/1.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
     }
   ],
   "playerStats": {
     "source": "football-data",
     "league": "LaLiga",
     "season": "2025/26",
-    "updatedAt": "2026-12-22T13:03:46.958Z",
+    "updatedAt": "2026-12-22T22:34:00.895Z",
     "players": [
       {
         "id": "37428",
