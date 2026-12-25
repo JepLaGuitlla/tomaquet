@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:16:25.044Z",
+  "updatedAt": "2026-12-25T03:38:36.882Z",
   "players": [
     {
       "id": 11,
@@ -11388,28 +11388,6 @@
       "clausula": null
     },
     {
-      "id": 42571,
-      "slug": "funes",
-      "name": "Funes",
-      "position": 5,
-      "price": 250000,
-      "points": 5,
-      "trend": 0,
-      "playedHome": 7,
-      "playedAway": 8,
-      "teamName": "",
-      "teamId": null,
-      "status": "ok",
-      "jForm": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "clausula": null
-    },
-    {
       "id": 42572,
       "slug": "terzic",
       "name": "Terzić",
@@ -13445,55 +13423,55 @@
       "matchDate": "2027-01-10T15:15:00Z"
     },
     "Real Sociedad": {
-      "winProb": 0.33875218838377036,
-      "drawProb": 0.27195598222359035,
-      "loseProb": 0.3892918293926394,
-      "over25Prob": 0.5681818181818182,
+      "winProb": 0.340036563071298,
+      "drawProb": 0.26919561243144424,
+      "loseProb": 0.39076782449725783,
+      "over25Prob": 0.5714285714285714,
       "isHome": false,
       "opponent": "Alavés",
       "matchDate": "2027-01-10T13:00:00Z"
     },
     "CA Osasuna": {
-      "winProb": 0.09678994263395582,
-      "drawProb": 0.15867203710484562,
-      "loseProb": 0.7445380202611985,
+      "winProb": 0.10175328741390106,
+      "drawProb": 0.15466499686912963,
+      "loseProb": 0.7435817157169693,
       "over25Prob": 0.7575757575757576,
       "isHome": true,
       "opponent": "Barcelona",
       "matchDate": "2027-01-10T20:00:00Z"
     },
     "Espanyol": {
-      "winProb": 0.29800475928976755,
-      "drawProb": 0.26176093721398497,
-      "loseProb": 0.4402343034962475,
-      "over25Prob": 0.6097560975609756,
+      "winProb": 0.3030447717339406,
+      "drawProb": 0.2620927755536783,
+      "loseProb": 0.43486245271238116,
+      "over25Prob": 0.6134969325153374,
       "isHome": true,
       "opponent": "Real Betis",
       "matchDate": "2027-01-10T15:15:00Z"
     },
     "Barcelona": {
-      "winProb": 0.7445380202611985,
-      "drawProb": 0.15867203710484562,
-      "loseProb": 0.09678994263395582,
+      "winProb": 0.7435817157169693,
+      "drawProb": 0.15466499686912963,
+      "loseProb": 0.10175328741390106,
       "over25Prob": 0.7575757575757576,
       "isHome": false,
       "opponent": "CA Osasuna",
       "matchDate": "2027-01-10T20:00:00Z"
     },
     "Villarreal": {
-      "winProb": 0.2803831145796382,
-      "drawProb": 0.25455835402625043,
-      "loseProb": 0.46505853139411135,
-      "over25Prob": 0.6369426751592356,
+      "winProb": 0.2726517616114072,
+      "drawProb": 0.24818301377448607,
+      "loseProb": 0.4791652246141067,
+      "over25Prob": 0.641025641025641,
       "isHome": false,
       "opponent": "Athletic Bilbao",
       "matchDate": "2027-01-10T17:30:00Z"
     },
     "Sevilla": {
-      "winProb": 0.48118791672336375,
-      "drawProb": 0.28173901211049124,
-      "loseProb": 0.2370730711661451,
-      "over25Prob": 0.47619047619047616,
+      "winProb": 0.4783528025234844,
+      "drawProb": 0.2800790322021561,
+      "loseProb": 0.24156816527435962,
+      "over25Prob": 0.4716981132075471,
       "isHome": true,
       "opponent": "Celta Vigo",
       "matchDate": "2027-01-11T20:00:00Z"
@@ -13526,10 +13504,10 @@
       "matchDate": "2027-01-09T13:00:00Z"
     },
     "Athletic Bilbao": {
-      "winProb": 0.46505853139411135,
-      "drawProb": 0.25455835402625043,
-      "loseProb": 0.2803831145796382,
-      "over25Prob": 0.6369426751592356,
+      "winProb": 0.4791652246141067,
+      "drawProb": 0.24818301377448607,
+      "loseProb": 0.2726517616114072,
+      "over25Prob": 0.641025641025641,
       "isHome": true,
       "opponent": "Villarreal",
       "matchDate": "2027-01-10T17:30:00Z"
@@ -13553,10 +13531,10 @@
       "matchDate": "2027-01-08T20:00:00Z"
     },
     "Celta Vigo": {
-      "winProb": 0.2370730711661451,
-      "drawProb": 0.28173901211049124,
-      "loseProb": 0.48118791672336375,
-      "over25Prob": 0.47619047619047616,
+      "winProb": 0.24156816527435962,
+      "drawProb": 0.2800790322021561,
+      "loseProb": 0.4783528025234844,
+      "over25Prob": 0.4716981132075471,
       "isHome": false,
       "opponent": "Sevilla",
       "matchDate": "2027-01-11T20:00:00Z"
@@ -13571,19 +13549,19 @@
       "matchDate": "2027-01-09T15:15:00Z"
     },
     "Real Betis": {
-      "winProb": 0.4402343034962475,
-      "drawProb": 0.26176093721398497,
-      "loseProb": 0.29800475928976755,
-      "over25Prob": 0.6097560975609756,
+      "winProb": 0.43486245271238116,
+      "drawProb": 0.2620927755536783,
+      "loseProb": 0.3030447717339406,
+      "over25Prob": 0.6134969325153374,
       "isHome": false,
       "opponent": "Espanyol",
       "matchDate": "2027-01-10T15:15:00Z"
     },
     "Alavés": {
-      "winProb": 0.3892918293926394,
-      "drawProb": 0.27195598222359035,
-      "loseProb": 0.33875218838377036,
-      "over25Prob": 0.5681818181818182,
+      "winProb": 0.39076782449725783,
+      "drawProb": 0.26919561243144424,
+      "loseProb": 0.340036563071298,
+      "over25Prob": 0.5714285714285714,
       "isHome": true,
       "opponent": "Real Sociedad",
       "matchDate": "2027-01-10T13:00:00Z"
@@ -13675,7 +13653,7 @@
     "source": "football-data",
     "league": "LaLiga",
     "season": "2025/26",
-    "updatedAt": "2026-12-24T22:16:24.931Z",
+    "updatedAt": "2026-12-25T03:38:35.970Z",
     "players": [
       {
         "id": "37428",
