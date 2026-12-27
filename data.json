@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:14:18.696Z",
+  "updatedAt": "2026-12-27T21:38:11.788Z",
   "players": [
     {
       "id": 11,
@@ -10143,8 +10143,8 @@
       "trend": 0,
       "playedHome": 1,
       "playedAway": 4,
-      "teamName": "Racing",
-      "teamId": 812,
+      "teamName": "",
+      "teamId": null,
       "status": "ok",
       "jForm": [
         2,
@@ -12248,6 +12248,22 @@
         5
       ],
       "clausula": null
+    },
+    {
+      "id": 43986,
+      "slug": "prpic",
+      "name": "Prpic",
+      "position": 2,
+      "price": 410000,
+      "points": 0,
+      "trend": 10000,
+      "playedHome": 0,
+      "playedAway": 0,
+      "teamName": "Levante",
+      "teamId": 10,
+      "status": "ok",
+      "jForm": [],
+      "clausula": null
     }
   ],
   "league": null,
@@ -13423,9 +13439,9 @@
       "matchDate": "2027-01-10T15:15:00Z"
     },
     "Real Sociedad": {
-      "winProb": 0.33981047190581026,
-      "drawProb": 0.272805590121566,
-      "loseProb": 0.38738393797262377,
+      "winProb": 0.3220016006707572,
+      "drawProb": 0.2721140287358512,
+      "loseProb": 0.4058843705933915,
       "over25Prob": 0.5714285714285714,
       "isHome": false,
       "opponent": "Alavés",
@@ -13435,7 +13451,7 @@
       "winProb": 0.09276300266289143,
       "drawProb": 0.15218930124380625,
       "loseProb": 0.7550476960933024,
-      "over25Prob": 0.7633587786259541,
+      "over25Prob": 0.7575757575757576,
       "isHome": true,
       "opponent": "Barcelona",
       "matchDate": "2027-01-10T20:00:00Z"
@@ -13453,7 +13469,7 @@
       "winProb": 0.7550476960933024,
       "drawProb": 0.15218930124380625,
       "loseProb": 0.09276300266289143,
-      "over25Prob": 0.7633587786259541,
+      "over25Prob": 0.7575757575757576,
       "isHome": false,
       "opponent": "CA Osasuna",
       "matchDate": "2027-01-10T20:00:00Z"
@@ -13558,9 +13574,9 @@
       "matchDate": "2027-01-10T15:15:00Z"
     },
     "Alavés": {
-      "winProb": 0.38738393797262377,
-      "drawProb": 0.272805590121566,
-      "loseProb": 0.33981047190581026,
+      "winProb": 0.4058843705933915,
+      "drawProb": 0.2721140287358512,
+      "loseProb": 0.3220016006707572,
       "over25Prob": 0.5714285714285714,
       "isHome": true,
       "opponent": "Real Sociedad",
@@ -13568,6 +13584,46 @@
     }
   },
   "news": [
+    {
+      "title": "¿Quién es Anai Morales, el nuevo »fichaje» de Osasuna?",
+      "link": "https://www.jornadaperfecta.com/blog/anai-morales-analisis-fantasy-osasuna/",
+      "date": "Sun, 27 Dec 2026 16:39:57 +0000",
+      "img": "https://cdn.biwenger.com/i/t/93.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Dani Martínez, cerca de fichar por Osasuna",
+      "link": "https://www.jornadaperfecta.com/blog/dani-martinez-fichaje-invierno-osasuna/",
+      "date": "Sun, 27 Dec 2026 16:05:29 +0000",
+      "img": "https://cdn.biwenger.com/i/t/2.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Oriol Rey y Toljan comienzan a entrenar con el grupo en el Levante",
+      "link": "https://www.jornadaperfecta.com/blog/oriol-rey-toljan-estado-j18-levante/",
+      "date": "Sun, 27 Dec 2026 13:20:09 +0000",
+      "img": "https://cdn.biwenger.com/i/t/10.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "Thiago Pitarch podría jugar cedido en el Racing",
+      "link": "https://www.jornadaperfecta.com/blog/thiago-pitarch-fichaje-cesion-racing/",
+      "date": "Sun, 27 Dec 2026 12:46:13 +0000",
+      "img": "https://cdn.biwenger.com/i/t/15.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
+    {
+      "title": "¡Llegó Papá Noel! Los mejores Chollos Fantasy para fichar en Navidad",
+      "link": "https://www.jornadaperfecta.com/blog/chollos-fantasy-biwenger-paron-navidad-26/",
+      "date": "Sun, 27 Dec 2026 12:44:07 +0000",
+      "img": "https://cdn.biwenger.com/i/t/91.png",
+      "srcId": "jp",
+      "srcLabel": "Jornada Perfecta"
+    },
     {
       "title": "Dominik Prpić refuerza la zaga del Levante, ¿interesante en fantasy?",
       "link": "https://www.jornadaperfecta.com/blog/dominik-prpic-analisis-fantasy-fichaje-levante/",
@@ -13607,53 +13663,13 @@
       "img": "https://cdn.biwenger.com/i/t/15.png",
       "srcId": "jp",
       "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Iker Losada, ¿segundo fichaje invernal del Málaga?",
-      "link": "https://www.jornadaperfecta.com/blog/iker-losada-fichaje-cesion-malaga/",
-      "date": "Sat, 26 Dec 2026 12:04:02 +0000",
-      "img": "https://cdn.biwenger.com/i/t/87.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Chollos LaLiga Fantasy: Fichajes TOP para el parón de Navidad",
-      "link": "https://www.jornadaperfecta.com/blog/chollos-laliga-fantasy-paron-navidad/",
-      "date": "Sat, 26 Dec 2026 11:20:17 +0000",
-      "img": "https://i.ytimg.com/vi/AgzXj89Wbp0/mqdefault.jpg",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "¿Cuándo vuelven los lesionados del Real Betis?",
-      "link": "https://www.jornadaperfecta.com/blog/fornals-estado-j18-real-betis/",
-      "date": "Sat, 26 Dec 2026 10:20:25 +0000",
-      "img": "https://cdn.biwenger.com/i/t/87.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Lesionados a recuperar en el parón de Navidad",
-      "link": "https://www.jornadaperfecta.com/blog/lesionados-paron-diciembre-26/",
-      "date": "Sat, 26 Dec 2026 09:00:38 +0000",
-      "img": "https://cdn.biwenger.com/i/t/3.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
-    },
-    {
-      "title": "Andrés Martín, el primer fichaje invernal del Racing, ¿fichamos en fantasy?",
-      "link": "https://www.jornadaperfecta.com/blog/andres-martin-recuperacion-analisis-fantasy-racing/",
-      "date": "Fri, 25 Dec 2026 12:00:13 +0000",
-      "img": "https://cdn.biwenger.com/i/t/812.png",
-      "srcId": "jp",
-      "srcLabel": "Jornada Perfecta"
     }
   ],
   "playerStats": {
     "source": "football-data",
     "league": "LaLiga",
     "season": "2025/26",
-    "updatedAt": "2026-12-27T12:14:18.696Z",
+    "updatedAt": "2026-12-27T21:38:11.349Z",
     "players": [
       {
         "id": "37428",
